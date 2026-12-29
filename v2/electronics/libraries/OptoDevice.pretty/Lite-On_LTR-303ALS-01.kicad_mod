@@ -1,0 +1,243 @@
+(footprint "Lite-On_LTR-303ALS-01"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "ambient light sensor, i2c interface, 6-pin chipled package, http://optoelectronics.liteon.com/upload/download/DS86-2013-0004/LTR-303ALS-01_DS_V1.pdf")
+	(tags "ambient light sensor chipled")
+	(property "Reference" "REF**"
+		(at 0 -2.025 180)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "2e4c99cb-cae5-4b20-9a96-099090c77827")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "Lite-On_LTR-303ALS-01"
+		(at 0 2.025 180)
+		(layer "F.Fab")
+		(uuid "f5f02a8e-96ab-4477-8459-fe430ab24ce4")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "dfb5f958-f3e2-4dfb-8135-06e6330fc5b4")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" "ambient light sensor, i2c interface, 0.01 to 64k lux, 2.4-3.6V"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "d758f842-914a-4d18-a1a0-f190cdbad6de")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "LCSC" "C364577"
+		(at -69 -28.6 90)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "39d14720-8de3-48f2-83e0-5744465d2fac")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(sheetfile "maxbox.kicad_sch")
+	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start -1.2 -1.1)
+		(end 1 -1.1)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "d9bfc121-2295-47fe-8bca-d5ce11768ed9")
+	)
+	(fp_line
+		(start -0.98 1.1)
+		(end 0.99 1.1)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "8fcc3df1-12b3-4a2e-aa5e-472fc7c6a361")
+	)
+	(fp_line
+		(start -1.48 -1.25)
+		(end -1.48 1.25)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "371a8eec-1837-4da0-b032-7cd8b08806fc")
+	)
+	(fp_line
+		(start -1.48 1.25)
+		(end 1.48 1.25)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "b916d62c-0d7e-44ca-bd84-e24fe2d17836")
+	)
+	(fp_line
+		(start 1.48 -1.25)
+		(end -1.48 -1.25)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "34c90887-344d-405e-828b-9a670b2be421")
+	)
+	(fp_line
+		(start 1.48 1.25)
+		(end 1.48 -1.25)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "d7f89b49-0af3-4b7b-b362-e1403d5211ba")
+	)
+	(fp_line
+		(start -1 -0.5)
+		(end -0.5 -1)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "d636bafe-bcdf-4403-8c8d-db92afca31e8")
+	)
+	(fp_line
+		(start -1 1)
+		(end -1 -0.5)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "a5313e8e-1cc6-41ec-a1bd-d8e2759174b5")
+	)
+	(fp_line
+		(start -0.5 -1)
+		(end 1 -1)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "e6468c94-ee12-4622-95b3-a81d37bc18fb")
+	)
+	(fp_line
+		(start 1 -1)
+		(end 1 1)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "2a89e821-099b-4b0e-a887-bab768f7ce78")
+	)
+	(fp_line
+		(start 1 1)
+		(end -1 1)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "324fb4de-6879-44fd-87dd-40f63cb0255d")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 0 180)
+		(layer "F.Fab")
+		(uuid "8ad1c7e9-a1f7-4146-a3f1-68d58337ae32")
+		(effects
+			(font
+				(size 0.5 0.5)
+				(thickness 0.08)
+			)
+		)
+	)
+	(pad "1" smd roundrect
+		(at -0.9 -0.65)
+		(size 0.65 0.3)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.25)
+		(uuid "20da40f4-1cfb-42a1-8a18-8aab4ec18562")
+	)
+	(pad "2" smd roundrect
+		(at -0.9 0)
+		(size 0.65 0.3)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.25)
+		(uuid "d7a3b9e4-d32c-4ced-9a01-7a5b7187d45b")
+	)
+	(pad "3" smd roundrect
+		(at -0.9 0.65)
+		(size 0.65 0.3)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.25)
+		(uuid "34ba2100-de34-4683-b65d-df9d4fc6ac31")
+	)
+	(pad "4" smd roundrect
+		(at 0.9 0.65)
+		(size 0.65 0.3)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.25)
+		(uuid "fff8a723-99be-4783-9228-181c33423d2a")
+	)
+	(pad "5" smd roundrect
+		(at 0.9 0)
+		(size 0.65 0.3)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.25)
+		(uuid "b9ae382d-10c1-401c-93b7-35bb4be65bc6")
+	)
+	(pad "6" smd roundrect
+		(at 0.9 -0.65)
+		(size 0.65 0.3)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.25)
+		(uuid "6c1770d1-4480-4e52-8928-9698ec802b92")
+	)
+	(embedded_fonts no)
+	(model "${KICAD6_3DMODEL_DIR}/OptoDevice.3dshapes/Lite-On_LTR-303ALS-01.wrl"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

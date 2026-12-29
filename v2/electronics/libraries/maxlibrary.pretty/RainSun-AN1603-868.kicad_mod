@@ -1,0 +1,235 @@
+(footprint "RainSun-AN1603-868"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "RFID Transponder Coil")
+	(tags "antenna rfid coilcraft")
+	(property "Reference" "REF**"
+		(at -8.25 3.25 0)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "fb868461-7b2a-4207-a4d5-879de2355d4d")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "RainSun-AN1603-868"
+		(at -0.000001 4 0)
+		(layer "F.Fab")
+		(uuid "36e83e23-31eb-4487-ac3b-7df3c8bf46b0")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "0d7cf44f-7b6a-4c93-8f3d-8cd4890fe949")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" "Ceramic chip antenna with pin for PCB trace"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "3df9a4e5-fe16-4486-991f-e1e35ee4263d")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "LCSC" "C115720"
+		(at 12.082431 -78.930459 200)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "e22b44eb-002e-482f-a4dc-b74f391173f1")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(sheetname "Radios")
+	(sheetfile "radios.kicad_sch")
+	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start -9.500001 -2)
+		(end -9.5 2)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "d4a8461c-06fc-4c9d-b5e8-e0575c301689")
+	)
+	(fp_line
+		(start -9.5 2)
+		(end 9.500001 2)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "cc0b9db7-14de-40c3-8fc2-0466e1616d71")
+	)
+	(fp_line
+		(start 9.5 -2)
+		(end -9.500001 -2)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "00f58f00-020b-4795-a4ab-c1cca820036d")
+	)
+	(fp_line
+		(start 9.500001 2)
+		(end 9.5 -2)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "73402d9e-1ee6-4e11-98f7-3c39fe8a7bb3")
+	)
+	(fp_circle
+		(center -6 0)
+		(end -6.5 -0.5)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(fill no)
+		(layer "F.SilkS")
+		(uuid "c24a5096-d167-41e9-86f7-cef375c7da33")
+	)
+	(fp_line
+		(start -10 -2.5)
+		(end -10 2.5)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "1c472015-99ff-4ebb-8d83-70b4ed1e635d")
+	)
+	(fp_line
+		(start 10 -2.5)
+		(end -10 -2.5)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "9f32f26b-919b-49c5-8840-158346cb6e67")
+	)
+	(fp_line
+		(start 10 -2.5)
+		(end 10 2.5)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "a38aecb7-e427-4d90-a641-fdf0af13277d")
+	)
+	(fp_line
+		(start 10 2.5)
+		(end -10 2.5)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "fb0b4f45-e006-4458-b054-ba8ad1ccf730")
+	)
+	(fp_line
+		(start -9.500001 -2)
+		(end 9.5 -2)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "38bab905-f6bf-496a-aaa7-19ea163e6333")
+	)
+	(fp_line
+		(start -9.5 2)
+		(end -9.500001 -2)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "56ffe638-8787-42e4-8f6b-d36adeeda2e4")
+	)
+	(fp_line
+		(start 9.5 -2)
+		(end 9.500001 2)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "46b8a457-ba32-40da-b39a-4ed34087cb5e")
+	)
+	(fp_line
+		(start 9.500001 2)
+		(end -9.5 2)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "c9756d90-709f-4757-ada4-d0e22573a27d")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(uuid "5ae3676e-3a58-4978-82a0-c2ab32150292")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "1" smd rect
+		(at -8 0)
+		(size 2 3)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "dee1110b-0cb4-4497-9a26-bc78c09b1dfe")
+	)
+	(pad "2" smd rect
+		(at 8 0)
+		(size 2 3)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "9a922df4-1f73-47b7-b571-91eefc092789")
+	)
+	(embedded_fonts no)
+	(model "${KICAD6_3DMODEL_DIR}/RF_Antenna.3dshapes/Coilcraft_MA5532-AE_RFID.wrl"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

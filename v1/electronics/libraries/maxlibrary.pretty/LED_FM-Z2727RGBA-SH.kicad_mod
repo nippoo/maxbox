@@ -1,0 +1,258 @@
+(footprint "LED_FM-Z2727RGBA-SH"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "http://cdn.sparkfun.com/datasheets/Components/LED/5060BRG4.pdf")
+	(tags "RGB LED 5050-6")
+	(property "Reference" "REF**"
+		(at 0 -3.5 180)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "3d7d7768-e9f5-42b6-98c7-808876ded895")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "LED_FM-Z2727RGBA-SH"
+		(at 0 3.299999 0)
+		(layer "F.Fab")
+		(uuid "2db0b9f0-243d-4a75-96fc-3ca153385b1d")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "80d0cda8-999f-48f0-9b35-4e52d1e7a824")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "3f278c76-ae35-4561-ba95-d9cd4e8f8a69")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "LCSC" "C727905"
+		(at -13.39392 2.664216 337.5)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "cd3efa6b-1659-457e-8448-33905e1b1346")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(sheetfile "CanHireEV.kicad_sch")
+	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start -1.800001 -1)
+		(end -1.8 -1.8)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "5a1ce645-b337-4301-b64e-68ceb9552ba9")
+	)
+	(fp_line
+		(start -1.8 -1.8)
+		(end 1 -1.800001)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "0f868f5a-ba97-49db-bb97-2d5afc9c09aa")
+	)
+	(fp_line
+		(start 1.8 1.8)
+		(end -1.8 1.8)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "8867a3a3-4d77-472d-91e2-cc7262517865")
+	)
+	(fp_line
+		(start -1.6 -1.6)
+		(end -1.6 1.6)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "078b6488-b62f-4479-8383-08e5dc228cea")
+	)
+	(fp_line
+		(start -1.6 1.6)
+		(end 1.6 1.6)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "4f9da3d0-ea09-435c-82ad-29c1e606f821")
+	)
+	(fp_line
+		(start 1.6 -1.6)
+		(end -1.6 -1.6)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "59de889d-04e6-4a08-94fe-6c29ce804ec1")
+	)
+	(fp_line
+		(start 1.6 1.6)
+		(end 1.6 -1.6)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "75adf624-c88a-4b40-bfc9-400847def608")
+	)
+	(fp_line
+		(start -1.4 -1.35)
+		(end -1.4 1.35)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "f8a77f5c-cdd2-4a53-90b8-e39255b6e777")
+	)
+	(fp_line
+		(start -1.4 -0.85)
+		(end -0.95 -1.35)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "42c1e063-bc89-45ee-8f08-7c388dcc2952")
+	)
+	(fp_line
+		(start -1.4 1.35)
+		(end 1.4 1.35)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "0aa98939-bda1-48b7-aee9-05ff672303f2")
+	)
+	(fp_line
+		(start 1.4 -1.35)
+		(end -1.4 -1.35)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "1307e0f6-2bcd-4087-839f-3e0e5d954e60")
+	)
+	(fp_line
+		(start 1.4 1.35)
+		(end 1.4 -1.35)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "2047f66a-aa1f-4886-817c-0d74ca50000f")
+	)
+	(fp_circle
+		(center 0 0)
+		(end 0.7 0)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "e050166b-3a85-4dcc-b48b-3963becb9a3f")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(uuid "f241cd8d-5cd1-481c-b853-f8055ae85775")
+		(effects
+			(font
+				(size 0.6 0.6)
+				(thickness 0.06)
+			)
+		)
+	)
+	(pad "1" smd rect
+		(at -1.05 -0.85)
+		(size 0.9 0.45)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "b9c6173e-0317-4b06-8d65-c850a68d9634")
+	)
+	(pad "2" smd rect
+		(at -1.050001 0)
+		(size 0.9 0.45)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "c1a70563-f4ed-4a7b-b863-1407167fca6a")
+	)
+	(pad "3" smd rect
+		(at -1.05 0.85)
+		(size 0.9 0.45)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "0ccb14c8-713c-40c7-839e-6985030c14ac")
+	)
+	(pad "4" smd rect
+		(at 1.05 0.85)
+		(size 0.9 0.45)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "205b3b6f-bbbe-4bec-bb34-842cbd6eb088")
+	)
+	(pad "5" smd rect
+		(at 1.050001 0)
+		(size 0.9 0.45)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "7ff9e77e-3b32-4cf2-a179-80773644e4a9")
+	)
+	(pad "6" smd rect
+		(at 1.05 -0.85)
+		(size 0.9 0.45)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "8eb9b752-db90-4402-9108-661a16563634")
+	)
+	(embedded_fonts no)
+	(model "${KIPRJMOD}/../libraries/3dmodels/LED_RGB_5050-6.wrl"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

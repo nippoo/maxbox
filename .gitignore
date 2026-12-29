@@ -1,43 +1,67 @@
+# Local tools and experiments, anywhere in the tree
+.work/
+.ai/
+.codex/
+.claude/
+ai-artifacts/
+generated_images/
+codex_output/
+# Common legacy scratch names at the project or revision root
+/tmp/
+/output/
+/outputs/
+/review/
+/*-review/
+/v[0-9]*/tmp/
+/v[0-9]*/output/
+/v[0-9]*/outputs/
+/v[0-9]*/review/
+/v[0-9]*/*-review/
+__pycache__/
+.venv/
+*.py[cod]
+node_modules/
 .DS_Store
-
-# Temporary files
-*.000
-*.bak
-*.bck
-*.kicad_pcb-bak
-*.sch-bak
-*~
-*-backups
-
-_autosave-*
-*.tmp
-*-save.pro
-*-save.kicad_pcb
-fp-info-cache
-
-# Netlist files (exported from Eeschema)
-*.net
-
-# Autorouter files (exported from Pcbnew)
-*.dsn
-*.ses
-
-# Exported BOM files
-*.xml
-
-# IDE and editor junk
 .idea/
 .vscode/
+.env
+.env.local
+*.tmp
 *.swp
 ~*
+*~
+*.log
 
-# Build artefacts
-firmware/build/*
-firmware/main/build/*
-CMakeCache.txt
+# KiCad editor state and plugin preferences
+*.kicad_prl
+*.kicad_*.lck
+fp-info-cache
+fabrication-toolkit-options.json
+place_footprints.ini
+.history/
+*-backups/
+_autosave-*
+*auto_saved_files*
+*.kicad_*-bak
+*.sch-bak
+*.bak
+*.bck
+*-save.kicad_pcb
+
+# Draft outputs. Reviewed releases live under vN/release/.
+/v[0-9]*/build/
+/v[0-9]*/electronics/*/production/
+/v[0-9]*/electronics/*/jlcpcb/project.db
+/v[0-9]*/electronics/*/jlcpcb/production_files/
+/v[0-9]*/electronics/*/jlcpcb/gerber/
+/v[0-9]*/testing/raw/
+
+# Firmware
+**/firmware/**/build/
+.pio/
 CMakeFiles/
-
-# Secrets
+CMakeCache.txt
 sdkconfig
 sdkconfig.old
-~               
+*.elf
+*.map

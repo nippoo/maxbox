@@ -1,0 +1,33 @@
+(kicad_pcb (version 20221018) (generator pcbnew)
+
+  (general
+    (thickness 1.6)
+  )
+
+  (paper "A4")
+  (layers
+    (0 "F.Cu" signal)
+    (1 "In1.Cu" power)
+    (2 "In2.Cu" power)
+    (31 "B.Cu" signal)
+    (32 "B.Adhes" user "B.Adhesive")
+    (33 "F.Adhes" user "F.Adhesive")
+    (34 "B.Paste" user)
+    (35 "F.Paste" user)
+    (36 "B.SilkS" user "B.Silkscreen")
+    (37 "F.SilkS" user "F.Silkscreen")
+    (38 "B.Mask" user)
+    (39 "F.Mask" user)
+    (40 "Dwgs.User" user "User.Drawings")
+    (41 "Cmts.User" user "User.Comments")
+    (42 "Eco1.User" user "User.Eco1")
+    (43 "Eco2.User" user "User.Eco2")
+    (44 "Edge.Cuts" user)
+    (45 "Margin" user)
+    (46 "B.CrtYd" user "B.Courtyard")
+    (47 "F.CrtYd" user "F.Courtyard")
+    (48 "B.Fab" user)
+    (49 "F.Fab" user)
+  )
+
+(gr_line (start 0.000000 -40.000000) (end 54.000000 -40.000000)(stroke(width 0.1)(type solid))(layer "Edge.Cuts"))(gr_arc (start 54.000000 -40.000000) (mid 58.242641 -38.242641) (end 60.000000 -34.000000)(stroke(width 0.1)(type solid))(layer "Edge.Cuts"))(gr_line (start 60.000000 -34.000000) (end 60.000000 34.000000)(stroke(width 0.1)(type solid))(layer "Edge.Cuts"))(gr_arc (start 60.000000 34.000000) (mid 58.242641 38.242641) (end 54.000000 40.000000)(stroke(width 0.1)(type solid))(layer "Edge.Cuts"))(gr_line (start 54.000000 40.000000) (end -54.000000 40.000000)(stroke(width 0.1)(type solid))(layer "Edge.Cuts"))(gr_arc (start -54.000000 40.000000) (mid -58.242641 38.242641) (end -60.000000 34.000000)(stroke(width 0.1)(type solid))(layer "Edge.Cuts"))(gr_line (start -60.000000 34.000000) (end -60.000000 -34.000000)(stroke(width 0.1)(type solid))(layer "Edge.Cuts"))(gr_arc (start -60.000000 -34.000000) (mid -58.242641 -38.242641) (end -54.000000 -40.000000)(stroke(width 0.1)(type solid))(layer "Edge.Cuts"))(gr_line (start -54.000000 -40.000000) (end 0.000000 -40.000000)(stroke(width 0.1)(type solid))(layer "Edge.Cuts"))(gr_circle (center -42 35)(end -40.4 35)(stroke(width .1)(type solid))(fill none)(layer "Edge.Cuts"))(gr_circle (center -42 -35)(end -40.4 -35)(stroke(width .1)(type solid))(fill none)(layer "Edge.Cuts"))(gr_circle (center 42 35)(end 43.6 35)(stroke(width .1)(type solid))(fill none)(layer "Edge.Cuts"))(gr_circle (center 42 -35)(end 43.6 -35)(stroke(width .1)(type solid))(fill none)(layer "Edge.Cuts"))(gr_rect (start -35 -35)(end 35 35)(stroke(width .12)(type solid))(fill none)(layer "Dwgs.User"))(gr_text "Maintain shared RF ground under patch"(at 0 30)(layer "F.SilkS")(effects(font(size 0.9 0.9)(thickness .22))))(gr_rect (start -60 -17.5)(end -55 17.5)(stroke(width .12)(type solid))(fill none)(layer "F.Fab"))(gr_rect (start 52 -17.5)(end 60 17.5)(stroke(width .12)(type solid))(fill none)(layer "F.Fab"))(gr_rect (start -12.5 -12.5)(end 12.5 12.5)(stroke(width .12)(type solid))(fill none)(layer "F.Fab"))(gr_rect (start -9 -46.5)(end 9 -21)(stroke(width .12)(type solid))(fill none)(layer "F.Fab"))(zone(net 0)(net_name "")(layers "F&B.Cu" "In1.Cu" "In2.Cu")(name "LTE provisional 40x12.2 region")(hatch edge .5)(connect_pads(clearance 0))(min_thickness .25)(keepout(tracks allowed)(vias not_allowed)(pads allowed)(copperpour not_allowed)(footprints allowed))(fill(thermal_gap .3)(thermal_bridge_width .3))(polygon(pts(xy -60 -20)(xy -47.8 -20)(xy -47.8 20)(xy -60 20))))(zone(net 0)(net_name "")(layers "F&B.Cu" "In1.Cu" "In2.Cu")(name "Velox 35x9")(hatch edge .5)(connect_pads(clearance 0))(min_thickness .25)(keepout(tracks allowed)(vias not_allowed)(pads allowed)(copperpour not_allowed)(footprints allowed))(fill(thermal_gap .3)(thermal_bridge_width .3))(polygon(pts(xy 51 -17.5)(xy 60 -17.5)(xy 60 17.5)(xy 51 17.5))))(net 1 "GND")(zone(net 1)(net_name "GND")(layer "In1.Cu")(hatch edge .5)(connect_pads(clearance .2))(min_thickness .2)(fill yes(island_removal_mode 1)(thermal_gap .3)(thermal_bridge_width .3))(polygon(pts(xy -60 -40)(xy 60 -40)(xy 60 40)(xy -60 40)))))

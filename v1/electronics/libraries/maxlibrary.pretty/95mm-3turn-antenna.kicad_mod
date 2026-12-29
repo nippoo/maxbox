@@ -1,0 +1,121 @@
+(footprint "95mm-3turn-antenna"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(locked yes)
+	(layer "F.Cu")
+	(property "Reference" "REF**"
+		(at 0 0.5 180)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "1768e400-b797-483b-b51a-8016e9b5d6c5")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "95mm-3turn-antenna"
+		(at 0 -0.5 180)
+		(layer "F.Fab")
+		(uuid "20b726d2-4549-409d-9b32-673c2d861726")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "6e290fe9-8ff2-43b0-bb3e-cbb1e031ae06")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "3c05dbc6-2e2c-48da-b857-54b0af4abcc8")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(sheetfile "CanHireEV.kicad_sch")
+	(attr through_hole)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start -0.05 -47.5)
+		(end 4.220631 -48.31354)
+		(stroke
+			(width 0.5)
+			(type solid)
+		)
+		(layer "F.Cu")
+		(uuid "c2997035-ccbb-46b1-aad8-e600db259ef8")
+	)
+	(fp_line
+		(start -0.02 -46.5)
+		(end 4.133476 -47.317346)
+		(stroke
+			(width 0.5)
+			(type solid)
+		)
+		(layer "F.Cu")
+		(uuid "37e42704-05b0-462f-8278-ad03094b7fdf")
+	)
+	(fp_arc
+		(start 4.052742 -46.323053)
+		(mid -2.028311 46.455742)
+		(end 0 -46.5)
+		(stroke
+			(width 0.5)
+			(type solid)
+		)
+		(layer "F.Cu")
+		(uuid "aa910f46-6e6c-417f-b137-940e14cfbe90")
+	)
+	(fp_arc
+		(start 4.139898 -47.319248)
+		(mid -2.071925 47.45479)
+		(end 0 -47.5)
+		(stroke
+			(width 0.5)
+			(type solid)
+		)
+		(layer "F.Cu")
+		(uuid "333fed64-539b-4582-bc95-5a06e4ac7699")
+	)
+	(fp_arc
+		(start 4.227054 -48.315443)
+		(mid -2.115541 48.453839)
+		(end 0 -48.5)
+		(stroke
+			(width 0.5)
+			(type solid)
+		)
+		(layer "F.Cu")
+		(uuid "9074b0a4-2b49-4c38-9389-0e9b7adee432")
+	)
+	(pad "1" smd rect
+		(at 0.51 -48.5)
+		(size 1 0.5)
+		(layers "F.Cu")
+		(uuid "be5d231d-0223-4afe-b046-a073c7b83009")
+	)
+	(pad "2" smd rect
+		(at 3.62 -46.32)
+		(size 1 0.5)
+		(layers "F.Cu")
+		(uuid "5b9f0511-7ac9-4d26-b079-2dabb53843dd")
+	)
+	(embedded_fonts no)
+)

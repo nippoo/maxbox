@@ -1,0 +1,49 @@
+connectors:
+  V1:
+    type: OBD-II male
+    subtype: SparkFun DEV-09911
+    pinlabels: [' ',' ',' ',CHASSIS,GND,CANH,' ',RX,TX,' ','CCM GND',' ',' ',CANL,' ',+12V]
+    hide_disconnected_pins: true
+
+  V2:
+    type: OBD-II female
+    subtype: TE 179631-2
+    pinlabels: [' ',' ',' ',CHASSIS,GND,CANH,' ',RX,TX,' ','CCM GND',' ',' ',CANL,' ',+12V]
+    hide_disconnected_pins: true
+
+  BOX:
+    type: Molex PicoBlade
+    subtype: female
+    pinlabels: [GND, IBUTTON, CANH, CANL, +12V, GND]
+
+  ONEWIRE:
+    type: Molex PicoBlade
+    subtype: male
+    pinlabels: [GND, DATA]
+
+cables:
+  W1:
+    gauge: 28 AWG
+    length: 1.5
+    color_code: DIN
+    wirecount: 6
+
+  W2:
+    gauge: 0.25 mm2
+    length: 0.2
+    color_code: DIN
+    wirecount: 16
+
+connections:
+  -
+    - BOX: [3,4,5,6]
+    - W1: [3,4,5,6]
+    - V1: [6,14,16,5]
+  -
+    - BOX: [1,2]
+    - W1: [1,2]
+    - ONEWIRE: [1,2]
+  -
+    - V1: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16]
+    - W2: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16]
+    - V2: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16]

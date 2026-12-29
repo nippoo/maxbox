@@ -1,0 +1,153 @@
+source: Embedded schematic symbols and placed footprints, with existing local library definitions retained
+review:
+- Capacitor_SMD:C_0402_1005Metric alternate pad layout saved as C_0402_1005Metric__maxbox_C35
+- Capacitor_SMD:C_0805_2012Metric alternate pad layout saved as C_0805_2012Metric__maxbox_C1
+- Capacitor_SMD:C_0805_2012Metric alternate pad layout saved as C_0805_2012Metric__maxbox_C9
+- Resistor_SMD:R_0402_1005Metric alternate pad layout saved as R_0402_1005Metric__maxbox_R21
+- Resistor_SMD:R_0402_1005Metric alternate pad layout saved as R_0402_1005Metric__maxbox_R24
+- Resistor_SMD:R_0603_1608Metric alternate pad layout saved as R_0603_1608Metric__maxbox_R17
+- Resistor_SMD:R_0603_1608Metric alternate pad layout saved as R_0603_1608Metric__maxbox_R2
+models:
+  ${KISYS3DMOD}/Capacitor_SMD.3dshapes/C_0402_1005Metric.wrl:
+    local: ${KIPRJMOD}/../libraries/3dmodels/C_0402_1005Metric.wrl
+    source: 7.0.11/Capacitor_SMD.3dshapes/C_0402_1005Metric.wrl
+    sha256: edd1de5a07b3b6d903024aab93512280b5ae5ecc564adc079876b8d80168afc0
+  ${KISYS3DMOD}/Capacitor_SMD.3dshapes/C_0805_2012Metric.wrl:
+    local: ${KIPRJMOD}/../libraries/3dmodels/C_0805_2012Metric.wrl
+    source: 7.0.11/Capacitor_SMD.3dshapes/C_0805_2012Metric.wrl
+    sha256: 840481a5fd6d54a48d7a634404a9848de662816075c4569d2484b192c3fb2801
+  ${KISYS3DMOD}/Capacitor_SMD.3dshapes/C_0603_1608Metric.wrl:
+    local: ${KIPRJMOD}/../libraries/3dmodels/C_0603_1608Metric.wrl
+    source: 7.0.11/Capacitor_SMD.3dshapes/C_0603_1608Metric.wrl
+    sha256: d8b095ab562bf44b3a6bcb4059c87775c51b7c5672480f3b2fdc796f165c8505
+  ${KISYS3DMOD}/LED_SMD.3dshapes/LED_0603_1608Metric.wrl:
+    local: ${KIPRJMOD}/../libraries/3dmodels/LED_0603_1608Metric.wrl
+    source: 7.0.11/LED_SMD.3dshapes/LED_0603_1608Metric.wrl
+    sha256: 2ae6364ec5c5c4c39cb54e3edac681674f0bf0ce1d6c8b0b7e659ae0066c1ee8
+  ${KISYS3DMOD}/Resistor_SMD.3dshapes/R_0402_1005Metric.wrl:
+    local: ${KIPRJMOD}/../libraries/3dmodels/R_0402_1005Metric.wrl
+    source: 7.0.11/Resistor_SMD.3dshapes/R_0402_1005Metric.wrl
+    sha256: ce89655575a3858f28f001c08aed3f4e4a4b85833d9d3366e0902e44e8d0ebd8
+  ${KISYS3DMOD}/Package_SO.3dshapes/SOIC-8_3.9x4.9mm_P1.27mm.wrl:
+    local: ${KIPRJMOD}/../libraries/3dmodels/SOIC-8_3.9x4.9mm_P1.27mm.wrl
+    source: 7.0.11/Package_SO.3dshapes/SOIC-8_3.9x4.9mm_P1.27mm.wrl
+    sha256: 2b84645ac35f878381da69ebf467feab9e5f054922c809c1b28a1586dd4e462d
+  ${KISYS3DMOD}/Crystal.3dshapes/Crystal_SMD_3225-4Pin_3.2x2.5mm.wrl:
+    local: ${KIPRJMOD}/../libraries/3dmodels/Crystal_SMD_3225-4Pin_3.2x2.5mm.wrl
+    source: 7.0.11/Crystal.3dshapes/Crystal_SMD_3225-4Pin_3.2x2.5mm.wrl
+    sha256: 5aae8f02639acee21d6df9c617a4f12283ea353d1eac3a77fea905ab07f7b1b2
+  ${KISYS3DMOD}/Inductor_SMD.3dshapes/L_0805_2012Metric.wrl:
+    local: ${KIPRJMOD}/../libraries/3dmodels/L_0805_2012Metric.wrl
+    source: 7.0.11/Inductor_SMD.3dshapes/L_0805_2012Metric.wrl
+    sha256: 3597c1b3958738898394e779a0a2c873ad585a6484366d81ae2c279df56c1531
+  ${KISYS3DMOD}/Resistor_SMD.3dshapes/R_0603_1608Metric.wrl:
+    local: ${KIPRJMOD}/../libraries/3dmodels/R_0603_1608Metric.wrl
+    source: 7.0.11/Resistor_SMD.3dshapes/R_0603_1608Metric.wrl
+    sha256: eadfec9e71c67b1dd3910c72b45d811a06f0ab5397d0609354b10e9a3a4c1fdd
+  ${KISYS3DMOD}/Button_Switch_SMD.3dshapes/SW_SPST_B3S-1000.wrl:
+    local: ${KIPRJMOD}/../libraries/3dmodels/SW_SPST_B3S-1000.step
+    source: Support/KiCad/kicad-libraries/kicad-packages3D/Button_Switch_SMD.3dshapes/SW_SPST_B3S-1000.step
+    sha256: 0316d6e13bff90dd0e5e6f86dc10440c73ba52f7693f75e74be603ab11036f2b
+  ${KICAD6_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0805_2012Metric.wrl:
+    local: ${KIPRJMOD}/../libraries/3dmodels/C_0805_2012Metric.wrl
+    source: 7.0.11/Capacitor_SMD.3dshapes/C_0805_2012Metric.wrl
+    sha256: 840481a5fd6d54a48d7a634404a9848de662816075c4569d2484b192c3fb2801
+  ${KICAD6_3DMODEL_DIR}/LED_SMD.3dshapes/LED_RGB_5050-6.wrl:
+    local: ${KIPRJMOD}/../libraries/3dmodels/LED_RGB_5050-6.wrl
+    source: 7.0.11/LED_SMD.3dshapes/LED_RGB_5050-6.wrl
+    sha256: e5065c79a832db334b375d6c6a6f7f02bfdbf5fd8dd96daeba69847397ab46cb
+  ${KISYS3DMOD}/Package_TO_SOT_SMD.3dshapes/SOT-23.wrl:
+    local: ${KIPRJMOD}/../libraries/3dmodels/SOT-23.wrl
+    source: 7.0.11/Package_TO_SOT_SMD.3dshapes/SOT-23.wrl
+    sha256: 4a113d4d6a5f3b22024559dc16d03361e7d8154db3dc74fcd7d6736091a0bda7
+  ${KICAD6_3DMODEL_DIR}/Connector_Molex.3dshapes/Molex_PicoBlade_53261-0671_1x06-1MP_P1.25mm_Horizontal.wrl:
+    local: ${KIPRJMOD}/../libraries/3dmodels/Molex_PicoBlade_53261-0671_1x06-1MP_P1.25mm_Horizontal.wrl
+    source: 7.0.11/Connector_Molex.3dshapes/Molex_PicoBlade_53261-0671_1x06-1MP_P1.25mm_Horizontal.wrl
+    sha256: e1a8e9096a960b3f77c5376d2353b117311e1a7c63119a0e7605684cc6b74e7a
+  ${KICAD6_3DMODEL_DIR}/Inductor_SMD.3dshapes/L_Wuerth_HCM-7070.wrl:
+    local: ${KIPRJMOD}/../libraries/3dmodels/L_Wuerth_HCM-7070.step
+    source: Support/KiCad/kicad-libraries/kicad-packages3D/Inductor_SMD.3dshapes/L_Wuerth_HCM-7070.step
+    sha256: 36596e4058cb75c05b62ea2d734619924d9103f249649500c4f7b7f6d43cfb06
+  ${KICAD6_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0603_1608Metric.wrl:
+    local: ${KIPRJMOD}/../libraries/3dmodels/R_0603_1608Metric.wrl
+    source: 7.0.11/Resistor_SMD.3dshapes/R_0603_1608Metric.wrl
+    sha256: eadfec9e71c67b1dd3910c72b45d811a06f0ab5397d0609354b10e9a3a4c1fdd
+  ${KISYS3DMOD}/Capacitor_SMD.3dshapes/C_1206_3216Metric.wrl:
+    local: ${KIPRJMOD}/../libraries/3dmodels/C_1206_3216Metric.wrl
+    source: 7.0.11/Capacitor_SMD.3dshapes/C_1206_3216Metric.wrl
+    sha256: c8ce7903eeaceb189976a04f0f67070ad0fe21a7bbcd6605fe60786704368afd
+  ${KISYS3DMOD}/RF_Module.3dshapes/ESP32-WROOM-32.wrl:
+    local: ${KIPRJMOD}/../libraries/3dmodels/ESP32-WROOM-32.wrl
+    source: 7.0.11/RF_Module.3dshapes/ESP32-WROOM-32.wrl
+    sha256: 0a8a7fef1cc34722f4f30bada70c9a928febc4c90804dea15dde18d7aa6e3d65
+  ${KICAD6_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.wrl:
+    local: ${KIPRJMOD}/../libraries/3dmodels/C_0402_1005Metric.wrl
+    source: 7.0.11/Capacitor_SMD.3dshapes/C_0402_1005Metric.wrl
+    sha256: edd1de5a07b3b6d903024aab93512280b5ae5ecc564adc079876b8d80168afc0
+files:
+  3dmodels/C_0402_1005Metric.wrl: edd1de5a07b3b6d903024aab93512280b5ae5ecc564adc079876b8d80168afc0
+  3dmodels/C_0603_1608Metric.wrl: d8b095ab562bf44b3a6bcb4059c87775c51b7c5672480f3b2fdc796f165c8505
+  3dmodels/C_0805_2012Metric.wrl: 840481a5fd6d54a48d7a634404a9848de662816075c4569d2484b192c3fb2801
+  3dmodels/C_1206_3216Metric.wrl: c8ce7903eeaceb189976a04f0f67070ad0fe21a7bbcd6605fe60786704368afd
+  3dmodels/Crystal_SMD_3225-4Pin_3.2x2.5mm.wrl: 5aae8f02639acee21d6df9c617a4f12283ea353d1eac3a77fea905ab07f7b1b2
+  3dmodels/ESP32-WROOM-32.wrl: 0a8a7fef1cc34722f4f30bada70c9a928febc4c90804dea15dde18d7aa6e3d65
+  3dmodels/LED_0603_1608Metric.wrl: 2ae6364ec5c5c4c39cb54e3edac681674f0bf0ce1d6c8b0b7e659ae0066c1ee8
+  3dmodels/LED_RGB_5050-6.wrl: e5065c79a832db334b375d6c6a6f7f02bfdbf5fd8dd96daeba69847397ab46cb
+  3dmodels/L_0805_2012Metric.wrl: 3597c1b3958738898394e779a0a2c873ad585a6484366d81ae2c279df56c1531
+  3dmodels/L_Wuerth_HCM-7070.step: 36596e4058cb75c05b62ea2d734619924d9103f249649500c4f7b7f6d43cfb06
+  3dmodels/Molex_PicoBlade_53261-0671_1x06-1MP_P1.25mm_Horizontal.wrl: e1a8e9096a960b3f77c5376d2353b117311e1a7c63119a0e7605684cc6b74e7a
+  3dmodels/R_0402_1005Metric.wrl: ce89655575a3858f28f001c08aed3f4e4a4b85833d9d3366e0902e44e8d0ebd8
+  3dmodels/R_0603_1608Metric.wrl: eadfec9e71c67b1dd3910c72b45d811a06f0ab5397d0609354b10e9a3a4c1fdd
+  3dmodels/SOIC-8_3.9x4.9mm_P1.27mm.wrl: 2b84645ac35f878381da69ebf467feab9e5f054922c809c1b28a1586dd4e462d
+  3dmodels/SOT-23.wrl: 4a113d4d6a5f3b22024559dc16d03361e7d8154db3dc74fcd7d6736091a0bda7
+  3dmodels/SW_SPST_B3S-1000.step: 0316d6e13bff90dd0e5e6f86dc10440c73ba52f7693f75e74be603ab11036f2b
+  CanHireEV-rescue.kicad_sym: 7a7aca3edb87cf51f8c8beb463407c03dd9ec12dbfa3df4d75e3a2b583bfbcad
+  Capacitor_SMD.pretty/C_0402_1005Metric.kicad_mod: ca98405611b62eab418c3237467053eae4f4fe97453a9a8a58f2a176c079b259
+  Capacitor_SMD.pretty/C_0402_1005Metric__maxbox_C35.kicad_mod: a6c1b7c6b6a1adce23c8d4f08b78e2d3b88e9403b25aac57a4434c73bef867ce
+  Capacitor_SMD.pretty/C_0603_1608Metric.kicad_mod: c02fca4e7d84e07cb2d8c029c14a2aa23fe5483cac88066244ec293d33cdb4f4
+  Capacitor_SMD.pretty/C_0805_2012Metric.kicad_mod: 706711b57e791ebc1bdc3892ec779731342cc6ae1611b10ce0b8ed6162e2f530
+  Capacitor_SMD.pretty/C_0805_2012Metric__maxbox_C1.kicad_mod: 745da22c21d8f8b6a606eb19195ad0706193b3fbdafd1f86ad454c387335c2c4
+  Capacitor_SMD.pretty/C_0805_2012Metric__maxbox_C9.kicad_mod: 6946c77ec3516eb98cd21cb9bb18bb7d0d12a953ec8341781c37c534eb2bfff2
+  Capacitor_SMD.pretty/C_1206_3216Metric.kicad_mod: 4efdf7517b6b6c0a8bb67e055b51eb66337b0ebd7799f148b29ffab05115900f
+  Connector.pretty/Tag-Connect_TC2030-IDC-NL_2x03_P1.27mm_Vertical.kicad_mod: 7be79c5b396530378795218d5da922d42f3cb0fa7bd8b358c644e557d178deb6
+  Connector_Generic_MountingPin.kicad_sym: d09ceb21553382fdf482cbc28059f1e0bd180584c9e1b3b5115b6c4a2adae9ef
+  Connector_Molex.pretty/Molex_PicoBlade_53261-0671_1x06-1MP_P1.25mm_Horizontal.kicad_mod: d28ac06fea891bdbe85d54ca8244b357f92984abbc2fcaaebc46ff5ce029c83c
+  Crystal.pretty/Crystal_SMD_3225-4Pin_3.2x2.5mm.kicad_mod: 58a18934cb4759deb87367a378eaf128a251d31726864f07b8e27335256661b1
+  Device.kicad_sym: 522276d1c3bd4c343d233fde875461f8dd69290cb5b5618cb27ac11dfded7052
+  Inductor_SMD.pretty/L_0805_2012Metric.kicad_mod: 69c35b930a8fa538ead2094ab628357ac45bdb960f6ecf35cf0abe14f6ccad0f
+  Interface_CAN_LIN.kicad_sym: 3c93820843ba9c68e01101f2c53f110b0a6bb0b28876e9254e9216e5d6bd1f24
+  KiCad-LICENSE.md: 45d2bce75e5a4208f5afb01b8fb2c406e700371c4fe2b5f5cd5c443d46db4d8f
+  LED.kicad_sym: dde2497bd56f2e85528a1c0bdda9492fac2899bc8e7d51dcd4aebfebb179ebf2
+  LED_SMD.pretty/LED_0603_1608Metric.kicad_mod: 8ca86b5c84e4b8fba5ba04a89966e60c520fe759b205b01557cdbee7db9379f4
+  Package_DFN_QFN.pretty/VQFN-32-1EP_5x5mm_P0.5mm_EP3.5x3.5mm_ThermalVias.kicad_mod: 58d666afdd01af2c88ee1cd570b2bac1057aa81c7c25578f33579ebb80d0232a
+  Package_SO.pretty/SOIC-8_3.9x4.9mm_P1.27mm.kicad_mod: 2772883e66f7a4f1000215db3578fa83a7bef5e6e27adbecfa3faf4da01e2736
+  Package_TO_SOT_SMD.pretty/SOT-23.kicad_mod: 5789520b0a215709def3a66ba57ebe4e90c181f45cc013010bf898770751dc14
+  Power_Protection.kicad_sym: a5501fd0bd593f5da171a0f2bdd3903a72c5e68cca0149e346d7f6695af6be06
+  README.md: 6dd1303c2d16122d6a577824eb80fbf0a2f837f2eb4b7277ae318d2d17e4f15f
+  RF_Module.kicad_sym: 8bafb5a5f5f00e4564af3235c017eca7394423c5708ec101ccdfc526829835df
+  RF_Module.pretty/ESP32-WROOM-32.kicad_mod: 0127f752144f4b9cb247ea732de415d41303d5eca9ac5c87ef450ac51a90827e
+  Resistor_SMD.pretty/R_0402_1005Metric.kicad_mod: 716953391f06b895b6786bbcd9d1a1d4df9074bdc084a1bcf822a6a752e3a924
+  Resistor_SMD.pretty/R_0402_1005Metric__maxbox_R21.kicad_mod: f0e47d1b155d0db7d37e4dbeb1c91f9639ce5b3b9539dbc53d45b94fb9d57545
+  Resistor_SMD.pretty/R_0402_1005Metric__maxbox_R24.kicad_mod: 4b45da37f1937598102e71f2bc9d54c0a7e2ff3181fff09df5c6b81497f208d9
+  Resistor_SMD.pretty/R_0603_1608Metric.kicad_mod: 33c08e065be2e1d28257383340e47f5ca89bc254332c54e93e6f55cd92557938
+  Resistor_SMD.pretty/R_0603_1608Metric__maxbox_R17.kicad_mod: 7bca3c88c2f361f3db4cf6cd5620908503fa2d59a559eff0c5d5734e31cd7a3d
+  Resistor_SMD.pretty/R_0603_1608Metric__maxbox_R2.kicad_mod: af0e99c6f116a4d0206583c18bebeab0a86e82048bdb0b00c222f755f8d717ad
+  Switch.kicad_sym: 36ac54b2f357645d03bc9ccc592ca40b8f10165fff090e8d6a47eddf5bda7230
+  Transistor_FET.kicad_sym: 670db448562a6d2deb05e81657ab5f1afd055257e7d0506bc0d0984085b312f1
+  maxlibrary.kicad_sym: aee4068117d96fbf07f35f3b555724a13ed8fba00b45700f091b156937191baf
+  maxlibrary.pretty/95mm-3turn-antenna.kicad_mod: 37784909a84373057165287dd57a7c5e235263672c66eb9f63c3586ee4a6e79f
+  maxlibrary.pretty/LED_FM-Z2727RGBA-SH.kicad_mod: 20d15c78fde318ed90329d0dfd877065b89992a83dd6c4b110f9b813decf408c
+  maxlibrary.pretty/L_Cenker_CKST0603.kicad_mod: 9ee83590165aaff850d996a90cd9e9bda12c5f7df670824db698b210ac542973
+  maxlibrary.pretty/RNX0012B_VQFN-HR.kicad_mod: 0e7f28d2e24c707cd34872fa19f1f0f1451b71d0c9827fe66d27482f5593eb15
+  maxlibrary.pretty/XKB_TS-1187A-B-A-B.kicad_mod: 172a3b1244d4452d73d40a77e5a3111486ed69f4ad8b75bb5782b577fe90ef47
+  maxlibrary.pretty/maxbox_logo.kicad_mod: 60334cad239d382cc7c397ffc3013321047ac2f412a1a577ed7464764cbe0d17
+  maxlibrary.pretty/maxbox_picoblade.kicad_mod: 61bc7826cb6265ff11365b97f1a65c102c39391fd9894281c2ff3b0432e6947e
+  maxlibrary.pretty/maxlogo.kicad_mod: 32344ad78566445d7f73fcdd27f60e552d75718b9930d4b82350a32449296ba0
+  maxlibrary.pretty/prog header pinout.kicad_mod: abcd3d6d5f5af0d98646846ba5229961fe0bacdb2ecb3fff40d16738ed2b3582
+  maxlibrary.pretty/reset_text.kicad_mod: 5326179148464d7d971a4df8bd5fd49d6b56cf8ed3d441899ccc465d1aa1962e
+  maxlibrary.pretty/tagconnect_header.kicad_mod: a62b3004a77814ee4ad0cc84070ae880cb2ecd1e0a2227ad35cca87ffe4f9d93
+  power.kicad_sym: da99b42d0ec21acea732bd116e76beebfa7bea24a4e6efad1c3cf29ab11640f2
+  tagconnect_esp32.kicad_sym: 04a57b299607cd354339fed432abfaa89014cf2f1c59a49b005ff5bcf6e4520f
+unresolved:
+- ${KISYS3DMOD}/Package_DFN_QFN.3dshapes/Texas_RNN0018A.wrl
+- ${KISYS3DMOD}/Package_DFN_QFN.3dshapes/VQFN-32-1EP_5x5mm_P0.5mm_EP3.5x3.5mm.wrl

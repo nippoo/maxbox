@@ -1,0 +1,10 @@
+project: MaxBox
+revision: 2
+based_on: 1
+status: historical
+firmware_ref: null
+boards:
+  main:
+    revision: 2
+    project: electronics/main/maxbox.kicad_pro
+shared_stackups: []

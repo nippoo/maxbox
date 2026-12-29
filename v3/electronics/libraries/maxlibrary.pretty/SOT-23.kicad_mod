@@ -1,0 +1,134 @@
+(footprint "SOT-23"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "SOT, 3 Pin (JEDEC TO-236 Var AB https://www.jedec.org/document_search?search_api_views_fulltext=TO-236)")
+	(tags "SOT TO_SOT_SMD")
+	(property "Reference" "REF**"
+		(at 0 -2.4 0)
+		(layer "F.SilkS")
+		(uuid "4fe8131e-3983-4d72-9294-ecd777ffd009")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "SOT-23"
+		(at 0 2.4 0)
+		(layer "F.Fab")
+		(uuid "f9520dc9-5f77-46c8-affa-d3f493d1cbe3")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "636abfe2-8e94-485f-9e6e-6cf58bd358f0")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "f312b2dc-7610-4f6d-86d3-0faa21552ce1")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "KiLib_Generator" "package/gullwing"
+		(at 0 0 0)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "b9dc55ed-6719-4647-899d-6d36233fcb1a")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_poly
+		(pts
+			(xy -0.325 -1.45) (xy 0.65 -1.45) (xy 0.65 1.45) (xy -0.65 1.45) (xy -0.65 -1.125)
+		)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "b62d92f8-6523-4e94-af40-db0e01af6fdd")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 0 90)
+		(layer "F.Fab")
+		(uuid "89eb78ab-03e2-438e-9982-0555fe9feb14")
+		(effects
+			(font
+				(size 0.72 0.72)
+				(thickness 0.11)
+			)
+		)
+	)
+	(pad "1" smd roundrect
+		(at -0.9375 -0.95)
+		(size 1.475 0.6)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.25)
+		(uuid "eda00732-af72-4b6e-b143-5511184de709")
+	)
+	(pad "2" smd roundrect
+		(at -0.9375 0.95)
+		(size 1.475 0.6)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.25)
+		(uuid "c58ddd08-c336-4f35-b72f-d77641427455")
+	)
+	(pad "3" smd roundrect
+		(at 0.9375 0)
+		(size 1.475 0.6)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.25)
+		(uuid "c301410a-19a8-40c8-9adf-098eb61f783a")
+	)
+	(embedded_fonts no)
+	(model "${KIPRJMOD}/../libraries/3dmodels/SOT-23.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+
+	(fp_line (start 1.93 -1.75) (end 1.93 1.75) (stroke (width 0.05) (type solid)) (layer "F.CrtYd"))
+	(fp_line (start 1.93 1.75) (end -1.93 1.75) (stroke (width 0.05) (type solid)) (layer "F.CrtYd"))
+	(fp_line (start -1.93 1.75) (end -1.93 -1.75) (stroke (width 0.05) (type solid)) (layer "F.CrtYd"))
+	(fp_line (start -1.93 -1.75) (end 1.93 -1.75) (stroke (width 0.05) (type solid)) (layer "F.CrtYd"))
+	(fp_poly (pts (xy -0.9375 -1.6) (xy -0.6783 -2.08) (xy -1.1967 -2.08)) (stroke (width 0) (type solid)) (fill yes) (layer "F.SilkS"))
+	(fp_line (start 1.37 -1.62) (end 1.37 -0.561) (stroke (width 0.12) (type solid)) (layer "F.SilkS"))
+	(fp_line (start 1.37 0.561) (end 1.37 1.62) (stroke (width 0.12) (type solid)) (layer "F.SilkS"))
+	(fp_line (start 1.37 1.62) (end -1.37 1.62) (stroke (width 0.12) (type solid)) (layer "F.SilkS"))
+	(fp_line (start -1.37 0.389) (end -1.37 -0.389) (stroke (width 0.12) (type solid)) (layer "F.SilkS"))
+	(fp_line (start -1.37 -1.62) (end -1.09604 -1.62) (stroke (width 0.12) (type solid)) (layer "F.SilkS"))
+	(fp_line (start -0.77896 -1.62) (end 1.37 -1.62) (stroke (width 0.12) (type solid)) (layer "F.SilkS"))
+)

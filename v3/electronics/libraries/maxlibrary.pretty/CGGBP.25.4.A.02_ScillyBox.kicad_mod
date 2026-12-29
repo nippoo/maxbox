@@ -1,0 +1,237 @@
+(footprint "CGGBP.25.4.A.02_ScillyBox"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "Taoglas SPE-14-8-071-G. Single pin soldered underside through NPTH. Establish 70 x 70 mm reference ground and underside 50 ohm launch.")
+	(property "Reference" "REF**"
+		(at 0 -14.2 0)
+		(layer "F.SilkS")
+		(uuid "be073492-a29c-42f7-90cb-db151a0723e5")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "CGGBP.25.4.A.02_ScillyBox"
+		(at 0 14.2 0)
+		(layer "F.Fab")
+		(uuid "c85ecf17-b2e9-430b-a1f8-022c872e48f0")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "26a39a13-8c19-4bc7-835b-9d9db2555940")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "0cab8b33-f8ac-4c59-b658-9cbd13a623d3")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_rect
+		(start -12.5 -12.5)
+		(end 12.5 12.5)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "5fd5e8ce-adc8-4b2d-9b41-9fe890cace1f")
+	)
+
+	(pad "1" thru_hole circle
+		(at -1.5 -3.6)
+		(size 1.6 1.6)
+		(drill 1.2)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "58505a5f-cd72-4dc3-9198-b3893a4bd868")
+		(padstack
+			(mode front_inner_back)
+			(layer "Inner"
+				(shape circle)
+				(size 1.6 1.6)
+			)
+			(layer "B.Cu"
+				(shape circle)
+				(size 2.2 2.2)
+			)
+		)
+	)
+	(zone
+		(layer "F.Cu")
+		(uuid "2373b1f2-90cb-47a6-af16-516406997e5a")
+		(name "GNSS | ceramic body, preserve ground")
+		(hatch edge 0.6)
+		(connect_pads
+			(clearance 0)
+		)
+		(min_thickness 0.1)
+		(keepout
+			(tracks allowed)
+			(vias allowed)
+			(pads allowed)
+			(copperpour allowed)
+			(footprints not_allowed)
+		)
+		(placement
+			(enabled no)
+			(sheetname "")
+		)
+		(fill
+			(thermal_gap 0.5)
+			(thermal_bridge_width 0.5)
+			(island_removal_mode 0)
+		)
+		(polygon
+			(pts
+				(xy -12.5 -12.5) (xy 12.5 -12.5) (xy 12.5 12.5) (xy -12.5 12.5)
+			)
+		)
+	)
+	(zone
+		(layers "F.Cu" "B.Cu" "In1.Cu" "In2.Cu" "In3.Cu" "In4.Cu" "In5.Cu" "In6.Cu"
+			"In7.Cu" "In8.Cu" "In9.Cu" "In10.Cu" "In11.Cu" "In12.Cu" "In13.Cu" "In14.Cu"
+			"In15.Cu" "In16.Cu" "In17.Cu" "In18.Cu" "In19.Cu" "In20.Cu" "In21.Cu"
+			"In22.Cu" "In23.Cu" "In24.Cu" "In25.Cu" "In26.Cu" "In27.Cu" "In28.Cu"
+			"In29.Cu" "In30.Cu"
+		)
+		(uuid "84a52866-bdb2-4fa0-8da8-26f6ccd92ebe")
+		(name "GNSS | pin relief 3 mm")
+		(hatch edge 0.6)
+		(connect_pads
+			(clearance 0)
+		)
+		(min_thickness 0.1)
+		(keepout
+			(tracks allowed)
+			(vias not_allowed)
+			(pads allowed)
+			(copperpour not_allowed)
+			(footprints not_allowed)
+		)
+		(placement
+			(enabled no)
+			(sheetname "")
+		)
+		(fill
+			(thermal_gap 0.5)
+			(thermal_bridge_width 0.5)
+			(island_removal_mode 0)
+		)
+		(polygon
+			(pts
+				(xy 0 -3.6) (xy -0.20096 -2.85) (xy -0.75 -2.30096) (xy -1.5 -2.1) (xy -2.25 -2.30096) (xy -2.79904 -2.85)
+				(xy -3 -3.6) (xy -2.79904 -4.35) (xy -2.25 -4.89904) (xy -1.5 -5.1) (xy -0.75 -4.89904) (xy -0.20096 -4.35)
+			)
+		)
+	)
+	(zone
+		(layer "B.Cu")
+		(uuid "716995a8-e0b8-4ef4-928f-5b5ac4744b7b")
+		(name "GNSS | bottom feed and neck")
+		(hatch edge 0.6)
+		(connect_pads
+			(clearance 0)
+		)
+		(min_thickness 0.1)
+		(keepout
+			(tracks allowed)
+			(vias not_allowed)
+			(pads allowed)
+			(copperpour not_allowed)
+			(footprints not_allowed)
+		)
+		(placement
+			(enabled no)
+			(sheetname "")
+		)
+		(fill
+			(thermal_gap 0.5)
+			(thermal_bridge_width 0.5)
+			(island_removal_mode 0)
+		)
+		(polygon
+			(pts
+				(xy -3.15 -5.25) (xy 0.15 -5.25) (xy 0.15 -1.225) (xy -0.715 -1.225) (xy -0.715 -2.05) (xy -2.285 -2.05)
+				(xy -2.285 -1.225) (xy -3.15 -1.225)
+			)
+		)
+	)
+	(zone
+		(layer "B.Cu")
+		(uuid "ab81bc04-dad9-4054-8208-1a6109d5340a")
+		(name "GNSS | bottom pin relief 3.5 mm")
+		(hatch edge 0.6)
+		(connect_pads
+			(clearance 0)
+		)
+		(min_thickness 0.1)
+		(keepout
+			(tracks allowed)
+			(vias not_allowed)
+			(pads allowed)
+			(copperpour not_allowed)
+			(footprints not_allowed)
+		)
+		(placement
+			(enabled no)
+			(sheetname "")
+		)
+		(fill
+			(thermal_gap 0.5)
+			(thermal_bridge_width 0.5)
+			(island_removal_mode 0)
+		)
+		(polygon
+			(pts
+				(xy 0.25 -3.6) (xy 0.01554 -2.725) (xy -0.625 -2.08446) (xy -1.5 -1.85) (xy -2.375 -2.08446) (xy -3.01554 -2.725)
+				(xy -3.25 -3.6) (xy -3.01554 -4.475) (xy -2.375 -5.11554) (xy -1.5 -5.35) (xy -0.625 -5.11554) (xy 0.01554 -4.475)
+			)
+		)
+	)
+	(embedded_fonts no)
+	(model "${KIPRJMOD}/../libraries/maxlibrary.3dshapes/CGGBP.25.4.A.02.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+
+	(fp_line (start 12.75 -12.75) (end 12.75 12.75) (stroke (width 0.05) (type solid)) (layer "F.CrtYd"))
+	(fp_line (start 12.75 12.75) (end -12.75 12.75) (stroke (width 0.05) (type solid)) (layer "F.CrtYd"))
+	(fp_line (start -12.75 12.75) (end -12.75 -12.75) (stroke (width 0.05) (type solid)) (layer "F.CrtYd"))
+	(fp_line (start -12.75 -12.75) (end 12.75 -12.75) (stroke (width 0.05) (type solid)) (layer "F.CrtYd"))
+	(fp_line (start 12.62 -12.62) (end 12.62 12.62) (stroke (width 0.12) (type solid)) (layer "F.SilkS"))
+	(fp_line (start 12.62 12.62) (end -12.62 12.62) (stroke (width 0.12) (type solid)) (layer "F.SilkS"))
+	(fp_line (start -12.62 12.62) (end -12.62 -12.62) (stroke (width 0.12) (type solid)) (layer "F.SilkS"))
+	(fp_line (start -12.62 -12.62) (end 12.62 -12.62) (stroke (width 0.12) (type solid)) (layer "F.SilkS"))
+)

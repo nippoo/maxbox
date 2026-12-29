@@ -1,0 +1,138 @@
+(footprint "L_Cenker_CKST252012_ScillyBox"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "Inductor, Wuerth Elektronik, Wuerth_HCM-7070, 7.4mmx7.2mm")
+	(tags "inductor Wuerth hcm smd")
+	(property "Reference" "REF**"
+		(at 0 -2.1 0)
+		(layer "F.SilkS")
+		(uuid "90374a32-6b8e-4a4e-91a2-297c70bb727a")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "L_Cenker_CKST252012_ScillyBox"
+		(at 0 2.2 0)
+		(layer "F.Fab")
+		(uuid "ef239383-65b7-454d-b56b-f669b8aa5048")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "7ae41604-0106-4fe0-be58-43a2773df2ac")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "5238fd27-27ec-4349-8c9f-04c3f8e2aed8")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start -1.25 -1)
+		(end -1.25 1)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "7b5060c4-ba2e-4ebb-bf82-b0174955e44f")
+	)
+	(fp_line
+		(start -1.25 1)
+		(end 1.25 1)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "868d8a8a-41a1-4018-b211-4aba1c18a2b3")
+	)
+	(fp_line
+		(start 1.25 -1)
+		(end -1.25 -1)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "05816be5-7e40-4ad0-852a-50aa2093f16d")
+	)
+	(fp_line
+		(start 1.25 1)
+		(end 1.25 -1)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "25ae8ed9-46c2-4c73-ae8e-d2e1280b7404")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(uuid "d9a9bb84-f156-43b4-beed-639d5e1fde6a")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "1" smd rect
+		(at -1 0)
+		(size 1.2 2.2)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "284cf62d-4361-4755-a66f-46ef673995a8")
+	)
+	(pad "2" smd rect
+		(at 1 0)
+		(size 1.2 2.2)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "99daf9aa-4959-4a40-9597-a19520fcc621")
+	)
+	(embedded_fonts no)
+	(model "${KIPRJMOD}/../libraries/maxlibrary.3dshapes/L_Cenker_CKST252012.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+
+	(fp_line (start 1.85 -1.35) (end 1.85 1.35) (stroke (width 0.05) (type solid)) (layer "F.CrtYd"))
+	(fp_line (start 1.85 1.35) (end -1.85 1.35) (stroke (width 0.05) (type solid)) (layer "F.CrtYd"))
+	(fp_line (start -1.85 1.35) (end -1.85 -1.35) (stroke (width 0.05) (type solid)) (layer "F.CrtYd"))
+	(fp_line (start -1.85 -1.35) (end 1.85 -1.35) (stroke (width 0.05) (type solid)) (layer "F.CrtYd"))
+	(fp_line (start 0.13998 1.12) (end -0.13998 1.12) (stroke (width 0.12) (type solid)) (layer "F.SilkS"))
+	(fp_line (start -0.13998 -1.12) (end 0.13998 -1.12) (stroke (width 0.12) (type solid)) (layer "F.SilkS"))
+)

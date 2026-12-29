@@ -1,0 +1,131 @@
+(version 1)
+
+# Through vias: 0.45 mm land, 0.30 mm drill. Global constraints are in the project.
+(rule "Minimum via drill 0.30mm"
+    (constraint hole_size (min 0.30mm))
+    (condition "A.Type == 'Via'"))
+
+(rule "Minimum PTH drill 0.15mm"
+    (constraint hole_size (min 0.15mm))
+    (condition "A.Type == 'Pad' && A.isPlated() && A.Hole_Size_X == A.Hole_Size_Y"))
+
+(rule "Minimum PTH annular ring 0.20mm"
+    (constraint annular_width (min 0.20mm))
+    (condition "A.Type == 'Pad' && A.isPlated()"))
+
+(rule "Minimum NPTH drill 0.50mm"
+    (constraint hole_size (min 0.50mm))
+    (condition "A.Type == 'Pad' && !A.isPlated() && A.Hole_Size_X > 0mm && A.Hole_Size_X == A.Hole_Size_Y"))
+
+(rule "Minimum NPTH annular ring 0.45mm"
+    (constraint annular_width (min 0.45mm))
+    (condition "A.Type == 'Pad' && !A.isPlated()"))
+
+(rule "Minimum plated slot width 0.35mm"
+    (constraint hole_size (min 0.35mm))
+    (condition "A.Type == 'Pad' && A.isPlated() && A.Hole_Size_X != A.Hole_Size_Y"))
+
+(rule "Minimum non-plated slot width 1.00mm"
+    (constraint hole_size (min 1.00mm))
+    (condition "A.Type == 'Pad' && !A.isPlated() && A.Hole_Size_X > 0mm && A.Hole_Size_X != A.Hole_Size_Y"))
+
+# ---------------------------------------------------------------------------
+# Specific copper clearance rules
+# ---------------------------------------------------------------------------
+
+(rule "Pad to track clearance 0.10mm"
+    (constraint clearance (min 0.10mm))
+    (condition "A.Type == 'Pad' && B.Type == 'Track'"))
+
+(rule "SMD pad to SMD pad clearance different nets 0.15mm"
+    (constraint clearance (min 0.15mm))
+    (condition "A.Type == 'Pad' && B.Type == 'Pad' && A.Pad_Type == 'SMD' && B.Pad_Type == 'SMD' && A.Net != B.Net"))
+
+(rule "Via hole to track clearance 0.20mm"
+    (constraint hole_clearance (min 0.20mm))
+    (condition "A.Type == 'Via' && B.Type == 'Track'"))
+
+(rule "PTH hole to track clearance 0.28mm"
+    (constraint hole_clearance (min 0.28mm))
+    (condition "A.Type == 'Pad' && A.isPlated() && B.Type == 'Track'"))
+
+(rule "NPTH hole to track clearance 0.20mm"
+    (constraint physical_hole_clearance (min 0.20mm))
+    (condition "A.Type == 'Pad' && !A.isPlated() && B.Type == 'Track'"))
+
+(rule "Inner layer via hole to copper clearance 0.20mm"
+    (layer inner)
+    (constraint hole_clearance (min 0.20mm))
+    (condition "A.Type == 'Via'"))
+
+(rule "Inner layer PTH hole to copper clearance 0.30mm"
+    (layer inner)
+    (constraint hole_clearance (min 0.30mm))
+    (condition "A.Type == 'Pad' && A.isPlated()"))
+
+# ---------------------------------------------------------------------------
+# Hole-to-hole spacing
+# ---------------------------------------------------------------------------
+
+(rule "Via hole to via hole spacing 0.20mm"
+    (constraint hole_to_hole (min 0.20mm))
+    (condition "A.Type == 'Via' && B.Type == 'Via'"))
+
+(rule "Pad hole to pad hole spacing 0.45mm"
+    (constraint hole_to_hole (min 0.45mm))
+    (condition "A.Type == 'Pad' && B.Type == 'Pad'"))
+
+# ---------------------------------------------------------------------------
+# Board edge clearance
+# ---------------------------------------------------------------------------
+
+(rule "Copper to board edge 0.40mm"
+    (constraint edge_clearance (min 0.40mm))
+    (condition "A.Type != 'Pad' || !A.hasComponentClass('Castellated')"))
+
+# This rule is intentionally after the general board-edge rule.
+# KiCad evaluates rules in reverse order, so this overrides it.
+(rule "Allow castellated SMD pads at board edge"
+    (severity ignore)
+    (constraint edge_clearance)
+    (condition "A.Type == 'Pad' && A.Pad_Type == 'SMD' && A.hasComponentClass('Castellated')"))
+
+(rule "Through vias only" (constraint disallow micro_via blind_via buried_via))
+
+# JLC04161H-7628. The two existing outer ground pours use 0.25 mm clearance.
+(rule "RF grounded coplanar trace to outer ground pour"
+    (layer outer)
+    (condition "A.Type == 'Track' && A.hasNetclass('50R') && B.Type == 'Zone' && B.NetName == 'GND'")
+    (constraint clearance (min 0.25mm)))
+
+(rule "Outer microstrip pairs to same-layer ground pour"
+    (layer outer)
+    (condition "A.Type == 'Track' && (A.hasNetclass('USB 90 ohm') || A.hasNetclass('CAN 120 ohm')) && B.Type == 'Zone' && B.NetName == 'GND'")
+    (constraint clearance (min 0.65mm)))
+
+(rule "PA.26A ground-free area reserved for the antenna launch"
+ (condition "A.Type == 'Track' && A.intersectsArea('PA.26A | EVB ground boundary') && A.NetName != 'GND' && A.NetName != '/Cellular/LTE_FEED' && A.NetName != 'SIM_MAIN_ANT'")
+ (constraint disallow track))
+(rule "ILA.08 ground-free area reserved for the antenna launch"
+ (condition "A.Type == 'Track' && A.intersectsArea('ILA.08 | Taoglas figure 4.5') && A.NetName != 'GND' && A.NetName != '/Radios/LORA_FTE' && A.NetName != '/Radios/LORA_FEED'")
+ (constraint disallow track))
+
+# The antenna tuning network sits inside the Taoglas integration clearance.
+(rule "ILA.08 surrounding component clearance"
+ (condition "A.Type == 'Footprint' && A.intersectsArea('ILA.08 | component clearance') && A.Reference != 'AE2' && A.Reference != 'C42' && A.Reference != 'C43' && A.Reference != 'C44' && A.Reference != 'C45' && A.Reference != 'C46' && A.Reference != 'L3'")
+ (constraint disallow footprint))
+(rule "ILA.08 antenna land setback"
+ (condition "A.Type == 'Pad' && A.Reference == 'AE2'")
+ (constraint edge_clearance (min 0.32mm)))
+
+(rule "ESP antenna clearance for other components"
+    (condition "A.Type == 'Footprint' && A.Reference != 'U5' && A.intersectsArea('U5 antenna | air pocket and RF clearance 1')")
+    (constraint disallow footprint))
+
+(rule "Reserve In1.Cu for the ground plane"
+    (layer "In1.Cu")
+    (constraint disallow track))
+
+(rule "Reserve In2.Cu for the ground plane"
+    (layer "In2.Cu")
+    (constraint disallow track))

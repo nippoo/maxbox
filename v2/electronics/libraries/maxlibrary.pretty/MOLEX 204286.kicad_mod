@@ -1,0 +1,122 @@
+(footprint "MOLEX 204286"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "RFID Transponder Coil")
+	(tags "antenna rfid coilcraft")
+	(property "Reference" "REF**"
+		(at -4.5 -4.5 180)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "b1fec697-5728-4b75-a834-fabc7fc4da0a")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "MOLEX 204286"
+		(at 0 5.5 180)
+		(layer "F.Fab")
+		(uuid "89435260-b1db-441c-8d2e-25c07b03bb13")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "8156a4e1-9d36-441c-a9e0-e8dfa265c286")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" "Ceramic chip antenna with pin for PCB trace"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "31eefc65-93a5-409f-b1d0-4754d6d5d316")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "LCSC" "C841211"
+		(at 52.6 9.4 180)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "e265b04c-1d48-4b7b-8752-e219deefa176")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(sheetname "SIM7600")
+	(sheetfile "sim7600.kicad_sch")
+	(attr through_hole)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_rect
+		(start -12.5 -12.5)
+		(end 12.5 12.5)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(fill no)
+		(layer "F.SilkS")
+		(uuid "725b4d7a-3774-45d3-858d-0b6f3769b132")
+	)
+	(fp_rect
+		(start -13 -13)
+		(end 13 13)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(fill no)
+		(layer "F.Paste")
+		(uuid "0d058e2c-ae91-4fb5-a7d8-cb3f14e775d3")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 0 180)
+		(layer "F.Fab")
+		(uuid "a604c438-513b-47ba-98bc-e17fea8972ed")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "1" thru_hole circle
+		(at 0 -2.5)
+		(size 3.4 3.4)
+		(drill 1.2)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "a41fc781-ff07-4ffa-97c0-d09c10d67a41")
+	)
+	(embedded_fonts no)
+	(model "${KICAD6_3DMODEL_DIR}/RF_Antenna.3dshapes/Coilcraft_MA5532-AE_RFID.wrl"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

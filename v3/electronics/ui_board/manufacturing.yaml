@@ -1,0 +1,92 @@
+schema_version: 1
+board: ui_board
+pcb:
+  layers: 4
+  thickness_mm: 1.0516
+  finish: ENIG
+  mask: Green
+  silkscreen: White
+stackup:
+  description: 4-layer FR-4, nominal 1.0 mm, 35 um outer / 15.2 um inner copper
+  dielectric_constraints: true
+  copper_order:
+  - F.Cu
+  - In1.Cu
+  - In2.Cu
+  - B.Cu
+  construction:
+  - layer: F.Cu
+    kind: copper
+    thickness_mm: 0.035
+    material: null
+    epsilon_r: null
+    loss_tangent: null
+  - layer: dielectric 1
+    kind: prepreg
+    thickness_mm: 0.2104
+    material: FR4 7628
+    epsilon_r: 4.4
+    loss_tangent: 0.02
+  - layer: In1.Cu
+    kind: copper
+    thickness_mm: 0.0152
+    material: null
+    epsilon_r: null
+    loss_tangent: null
+  - layer: dielectric 2
+    kind: core
+    thickness_mm: 0.5
+    material: FR4
+    epsilon_r: 4.6
+    loss_tangent: 0.02
+  - layer: In2.Cu
+    kind: copper
+    thickness_mm: 0.0152
+    material: null
+    epsilon_r: null
+    loss_tangent: null
+  - layer: dielectric 3
+    kind: prepreg
+    thickness_mm: 0.2104
+    material: FR4 7628
+    epsilon_r: 4.4
+    loss_tangent: 0.02
+  - layer: B.Cu
+    kind: copper
+    thickness_mm: 0.035
+    material: null
+    epsilon_r: null
+    loss_tangent: null
+design_rules:
+  min_track_width_mm: 0.1
+  min_clearance_mm: 0.1
+  min_via_diameter_mm: 0.45
+  min_via_annular_width_mm: 0.075
+  min_through_hole_diameter_mm: 0.2
+  min_copper_edge_clearance_mm: 0.4
+  min_via_drill_mm: 0.3
+vias:
+  tent_front: true
+  tent_back: true
+  filling: false
+  capping: false
+  preferred_sizes_mm:
+  - diameter: 0.45
+    drill: 0.3
+impedance: []
+order:
+  manufacturer: JLCPCB
+  stackup_id: null
+  nominal_thickness_mm: 1.0
+  controlled_impedance: null
+  surface_finish: ENIG
+  solder_mask: Green
+  silkscreen: White
+  outer_copper_oz: null
+  inner_copper_oz: null
+  via_process: null
+  assembly: null
+  exclude_dnp: true
+  special_requirements: []
+  approved: false
+custom_rules_sha256: 6f2f1f6d7fcd2e0732e0c9eee279a192c9fd707f7efd539721af871872fed2fe

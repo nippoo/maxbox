@@ -1,0 +1,1172 @@
+(footprint "NFC_72x60_3T_ScillyBox"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "Continuous rounded rectangular spiral, 3 turns, 0.50 mm copper, 0.40 mm interturn space. Inner terminal escapes to second layer. No paste; cover winding with solder mask.")
+	(property "Reference" "REF**"
+		(at 0 -31.95 0)
+		(layer "F.SilkS")
+		(uuid "6c510b20-eaf4-491f-ae94-9974a91319bf")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "NFC_72x60_3T_ScillyBox"
+		(at 0 31.95 0)
+		(layer "F.Fab")
+		(uuid "67d104fe-6f9e-43e8-a750-da95c3d0a783")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "c3fbc15e-c4fb-4bee-9505-eef6ed33e0e6")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "8c529f70-f3f6-4d96-b3b9-e6179cd6935c")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(attr smd)
+	(net_tie_pad_groups "1,2")
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_rect
+		(start -36.25 -30.25)
+		(end 36.25 30.25)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "56847e55-3a93-47f7-b2af-91e08d2a3ac6")
+	)
+	(pad "1" smd custom
+		(at 1 -30)
+		(size 0.5 0.5)
+		(layers "F.Cu")
+		(options
+			(clearance outline)
+			(anchor circle)
+		)
+		(primitives
+			(gr_line
+				(start 0 0)
+				(end 29 0)
+				(width 0.5)
+			)
+			(gr_line
+				(start 29 0)
+				(end 29.783157 0.051331)
+				(width 0.5)
+			)
+			(gr_line
+				(start 29.783157 0.051331)
+				(end 30.552914 0.204445)
+				(width 0.5)
+			)
+			(gr_line
+				(start 30.552914 0.204445)
+				(end 31.296101 0.456723)
+				(width 0.5)
+			)
+			(gr_line
+				(start 31.296101 0.456723)
+				(end 32 0.803848)
+				(width 0.5)
+			)
+			(gr_line
+				(start 32 0.803848)
+				(end 32.652569 1.23988)
+				(width 0.5)
+			)
+			(gr_line
+				(start 32.652569 1.23988)
+				(end 33.242641 1.757359)
+				(width 0.5)
+			)
+			(gr_line
+				(start 33.242641 1.757359)
+				(end 33.76012 2.347431)
+				(width 0.5)
+			)
+			(gr_line
+				(start 33.76012 2.347431)
+				(end 34.196152 3)
+				(width 0.5)
+			)
+			(gr_line
+				(start 34.196152 3)
+				(end 34.543277 3.703899)
+				(width 0.5)
+			)
+			(gr_line
+				(start 34.543277 3.703899)
+				(end 34.795555 4.447086)
+				(width 0.5)
+			)
+			(gr_line
+				(start 34.795555 4.447086)
+				(end 34.948669 5.216843)
+				(width 0.5)
+			)
+			(gr_line
+				(start 34.948669 5.216843)
+				(end 35 6)
+				(width 0.5)
+			)
+			(gr_line
+				(start 35 6)
+				(end 35 54)
+				(width 0.5)
+			)
+			(gr_line
+				(start 35 54)
+				(end 34.948669 54.783157)
+				(width 0.5)
+			)
+			(gr_line
+				(start 34.948669 54.783157)
+				(end 34.795555 55.552914)
+				(width 0.5)
+			)
+			(gr_line
+				(start 34.795555 55.552914)
+				(end 34.543277 56.296101)
+				(width 0.5)
+			)
+			(gr_line
+				(start 34.543277 56.296101)
+				(end 34.196152 57)
+				(width 0.5)
+			)
+			(gr_line
+				(start 34.196152 57)
+				(end 33.76012 57.652569)
+				(width 0.5)
+			)
+			(gr_line
+				(start 33.76012 57.652569)
+				(end 33.242641 58.242641)
+				(width 0.5)
+			)
+			(gr_line
+				(start 33.242641 58.242641)
+				(end 32.652569 58.76012)
+				(width 0.5)
+			)
+			(gr_line
+				(start 32.652569 58.76012)
+				(end 32 59.196152)
+				(width 0.5)
+			)
+			(gr_line
+				(start 32 59.196152)
+				(end 31.296101 59.543277)
+				(width 0.5)
+			)
+			(gr_line
+				(start 31.296101 59.543277)
+				(end 30.552914 59.795555)
+				(width 0.5)
+			)
+			(gr_line
+				(start 30.552914 59.795555)
+				(end 29.783157 59.948669)
+				(width 0.5)
+			)
+			(gr_line
+				(start 29.783157 59.948669)
+				(end 29 60)
+				(width 0.5)
+			)
+			(gr_line
+				(start 29 60)
+				(end -31 60)
+				(width 0.5)
+			)
+			(gr_line
+				(start -31 60)
+				(end -31.783157 59.948669)
+				(width 0.5)
+			)
+			(gr_line
+				(start -31.783157 59.948669)
+				(end -32.552914 59.795555)
+				(width 0.5)
+			)
+			(gr_line
+				(start -32.552914 59.795555)
+				(end -33.296101 59.543277)
+				(width 0.5)
+			)
+			(gr_line
+				(start -33.296101 59.543277)
+				(end -34 59.196152)
+				(width 0.5)
+			)
+			(gr_line
+				(start -34 59.196152)
+				(end -34.652569 58.76012)
+				(width 0.5)
+			)
+			(gr_line
+				(start -34.652569 58.76012)
+				(end -35.242641 58.242641)
+				(width 0.5)
+			)
+			(gr_line
+				(start -35.242641 58.242641)
+				(end -35.76012 57.652569)
+				(width 0.5)
+			)
+			(gr_line
+				(start -35.76012 57.652569)
+				(end -36.196152 57)
+				(width 0.5)
+			)
+			(gr_line
+				(start -36.196152 57)
+				(end -36.543277 56.296101)
+				(width 0.5)
+			)
+			(gr_line
+				(start -36.543277 56.296101)
+				(end -36.795555 55.552914)
+				(width 0.5)
+			)
+			(gr_line
+				(start -36.795555 55.552914)
+				(end -36.948669 54.783157)
+				(width 0.5)
+			)
+			(gr_line
+				(start -36.948669 54.783157)
+				(end -37 54)
+				(width 0.5)
+			)
+			(gr_line
+				(start -37 54)
+				(end -37 6)
+				(width 0.5)
+			)
+			(gr_line
+				(start -37 6)
+				(end -36.948669 5.216843)
+				(width 0.5)
+			)
+			(gr_line
+				(start -36.948669 5.216843)
+				(end -36.795555 4.447086)
+				(width 0.5)
+			)
+			(gr_line
+				(start -36.795555 4.447086)
+				(end -36.543277 3.703899)
+				(width 0.5)
+			)
+			(gr_line
+				(start -36.543277 3.703899)
+				(end -36.196152 3)
+				(width 0.5)
+			)
+			(gr_line
+				(start -36.196152 3)
+				(end -35.76012 2.347431)
+				(width 0.5)
+			)
+			(gr_line
+				(start -35.76012 2.347431)
+				(end -35.242641 1.757359)
+				(width 0.5)
+			)
+			(gr_line
+				(start -35.242641 1.757359)
+				(end -34.652569 1.23988)
+				(width 0.5)
+			)
+			(gr_line
+				(start -34.652569 1.23988)
+				(end -34 0.803848)
+				(width 0.5)
+			)
+			(gr_line
+				(start -34 0.803848)
+				(end -33.296101 0.456723)
+				(width 0.5)
+			)
+			(gr_line
+				(start -33.296101 0.456723)
+				(end -32.552914 0.204445)
+				(width 0.5)
+			)
+			(gr_line
+				(start -32.552914 0.204445)
+				(end -31.783157 0.051331)
+				(width 0.5)
+			)
+			(gr_line
+				(start -31.783157 0.051331)
+				(end -31 0)
+				(width 0.5)
+			)
+			(gr_line
+				(start -31 0)
+				(end -2 0)
+				(width 0.5)
+			)
+			(gr_line
+				(start -2 0)
+				(end 0 0.9)
+				(width 0.5)
+			)
+			(gr_line
+				(start 0 0.9)
+				(end 29 0.9)
+				(width 0.5)
+			)
+			(gr_line
+				(start 29 0.9)
+				(end 29.665684 0.943631)
+				(width 0.5)
+			)
+			(gr_line
+				(start 29.665684 0.943631)
+				(end 30.319977 1.073778)
+				(width 0.5)
+			)
+			(gr_line
+				(start 30.319977 1.073778)
+				(end 30.951686 1.288214)
+				(width 0.5)
+			)
+			(gr_line
+				(start 30.951686 1.288214)
+				(end 31.55 1.58327)
+				(width 0.5)
+			)
+			(gr_line
+				(start 31.55 1.58327)
+				(end 32.104683 1.953898)
+				(width 0.5)
+			)
+			(gr_line
+				(start 32.104683 1.953898)
+				(end 32.606245 2.393755)
+				(width 0.5)
+			)
+			(gr_line
+				(start 32.606245 2.393755)
+				(end 33.046102 2.895317)
+				(width 0.5)
+			)
+			(gr_line
+				(start 33.046102 2.895317)
+				(end 33.41673 3.45)
+				(width 0.5)
+			)
+			(gr_line
+				(start 33.41673 3.45)
+				(end 33.711786 4.048314)
+				(width 0.5)
+			)
+			(gr_line
+				(start 33.711786 4.048314)
+				(end 33.926222 4.680023)
+				(width 0.5)
+			)
+			(gr_line
+				(start 33.926222 4.680023)
+				(end 34.056369 5.334316)
+				(width 0.5)
+			)
+			(gr_line
+				(start 34.056369 5.334316)
+				(end 34.1 6)
+				(width 0.5)
+			)
+			(gr_line
+				(start 34.1 6)
+				(end 34.1 54)
+				(width 0.5)
+			)
+			(gr_line
+				(start 34.1 54)
+				(end 34.056369 54.665684)
+				(width 0.5)
+			)
+			(gr_line
+				(start 34.056369 54.665684)
+				(end 33.926222 55.319977)
+				(width 0.5)
+			)
+			(gr_line
+				(start 33.926222 55.319977)
+				(end 33.711786 55.951686)
+				(width 0.5)
+			)
+			(gr_line
+				(start 33.711786 55.951686)
+				(end 33.41673 56.55)
+				(width 0.5)
+			)
+			(gr_line
+				(start 33.41673 56.55)
+				(end 33.046102 57.104683)
+				(width 0.5)
+			)
+			(gr_line
+				(start 33.046102 57.104683)
+				(end 32.606245 57.606245)
+				(width 0.5)
+			)
+			(gr_line
+				(start 32.606245 57.606245)
+				(end 32.104683 58.046102)
+				(width 0.5)
+			)
+			(gr_line
+				(start 32.104683 58.046102)
+				(end 31.55 58.41673)
+				(width 0.5)
+			)
+			(gr_line
+				(start 31.55 58.41673)
+				(end 30.951686 58.711786)
+				(width 0.5)
+			)
+			(gr_line
+				(start 30.951686 58.711786)
+				(end 30.319977 58.926222)
+				(width 0.5)
+			)
+			(gr_line
+				(start 30.319977 58.926222)
+				(end 29.665684 59.056369)
+				(width 0.5)
+			)
+			(gr_line
+				(start 29.665684 59.056369)
+				(end 29 59.1)
+				(width 0.5)
+			)
+			(gr_line
+				(start 29 59.1)
+				(end -31 59.1)
+				(width 0.5)
+			)
+			(gr_line
+				(start -31 59.1)
+				(end -31.665684 59.056369)
+				(width 0.5)
+			)
+			(gr_line
+				(start -31.665684 59.056369)
+				(end -32.319977 58.926222)
+				(width 0.5)
+			)
+			(gr_line
+				(start -32.319977 58.926222)
+				(end -32.951686 58.711786)
+				(width 0.5)
+			)
+			(gr_line
+				(start -32.951686 58.711786)
+				(end -33.55 58.41673)
+				(width 0.5)
+			)
+			(gr_line
+				(start -33.55 58.41673)
+				(end -34.104683 58.046102)
+				(width 0.5)
+			)
+			(gr_line
+				(start -34.104683 58.046102)
+				(end -34.606245 57.606245)
+				(width 0.5)
+			)
+			(gr_line
+				(start -34.606245 57.606245)
+				(end -35.046102 57.104683)
+				(width 0.5)
+			)
+			(gr_line
+				(start -35.046102 57.104683)
+				(end -35.41673 56.55)
+				(width 0.5)
+			)
+			(gr_line
+				(start -35.41673 56.55)
+				(end -35.711786 55.951686)
+				(width 0.5)
+			)
+			(gr_line
+				(start -35.711786 55.951686)
+				(end -35.926222 55.319977)
+				(width 0.5)
+			)
+			(gr_line
+				(start -35.926222 55.319977)
+				(end -36.056369 54.665684)
+				(width 0.5)
+			)
+			(gr_line
+				(start -36.056369 54.665684)
+				(end -36.1 54)
+				(width 0.5)
+			)
+			(gr_line
+				(start -36.1 54)
+				(end -36.1 6)
+				(width 0.5)
+			)
+			(gr_line
+				(start -36.1 6)
+				(end -36.056369 5.334316)
+				(width 0.5)
+			)
+			(gr_line
+				(start -36.056369 5.334316)
+				(end -35.926222 4.680023)
+				(width 0.5)
+			)
+			(gr_line
+				(start -35.926222 4.680023)
+				(end -35.711786 4.048314)
+				(width 0.5)
+			)
+			(gr_line
+				(start -35.711786 4.048314)
+				(end -35.41673 3.45)
+				(width 0.5)
+			)
+			(gr_line
+				(start -35.41673 3.45)
+				(end -35.046102 2.895317)
+				(width 0.5)
+			)
+			(gr_line
+				(start -35.046102 2.895317)
+				(end -34.606245 2.393755)
+				(width 0.5)
+			)
+			(gr_line
+				(start -34.606245 2.393755)
+				(end -34.104683 1.953898)
+				(width 0.5)
+			)
+			(gr_line
+				(start -34.104683 1.953898)
+				(end -33.55 1.58327)
+				(width 0.5)
+			)
+			(gr_line
+				(start -33.55 1.58327)
+				(end -32.951686 1.288214)
+				(width 0.5)
+			)
+			(gr_line
+				(start -32.951686 1.288214)
+				(end -32.319977 1.073778)
+				(width 0.5)
+			)
+			(gr_line
+				(start -32.319977 1.073778)
+				(end -31.665684 0.943631)
+				(width 0.5)
+			)
+			(gr_line
+				(start -31.665684 0.943631)
+				(end -31 0.9)
+				(width 0.5)
+			)
+			(gr_line
+				(start -31 0.9)
+				(end -2 0.9)
+				(width 0.5)
+			)
+			(gr_line
+				(start -2 0.9)
+				(end 0 1.8)
+				(width 0.5)
+			)
+			(gr_line
+				(start 0 1.8)
+				(end 29 1.8)
+				(width 0.5)
+			)
+			(gr_line
+				(start 29 1.8)
+				(end 29.54821 1.835932)
+				(width 0.5)
+			)
+			(gr_line
+				(start 29.54821 1.835932)
+				(end 30.08704 1.943112)
+				(width 0.5)
+			)
+			(gr_line
+				(start 30.08704 1.943112)
+				(end 30.60727 2.119706)
+				(width 0.5)
+			)
+			(gr_line
+				(start 30.60727 2.119706)
+				(end 31.1 2.362693)
+				(width 0.5)
+			)
+			(gr_line
+				(start 31.1 2.362693)
+				(end 31.556798 2.667916)
+				(width 0.5)
+			)
+			(gr_line
+				(start 31.556798 2.667916)
+				(end 31.969848 3.030152)
+				(width 0.5)
+			)
+			(gr_line
+				(start 31.969848 3.030152)
+				(end 32.332084 3.443202)
+				(width 0.5)
+			)
+			(gr_line
+				(start 32.332084 3.443202)
+				(end 32.637307 3.9)
+				(width 0.5)
+			)
+			(gr_line
+				(start 32.637307 3.9)
+				(end 32.880294 4.39273)
+				(width 0.5)
+			)
+			(gr_line
+				(start 32.880294 4.39273)
+				(end 33.056888 4.91296)
+				(width 0.5)
+			)
+			(gr_line
+				(start 33.056888 4.91296)
+				(end 33.164068 5.45179)
+				(width 0.5)
+			)
+			(gr_line
+				(start 33.164068 5.45179)
+				(end 33.2 6)
+				(width 0.5)
+			)
+			(gr_line
+				(start 33.2 6)
+				(end 33.2 54)
+				(width 0.5)
+			)
+			(gr_line
+				(start 33.2 54)
+				(end 33.164068 54.54821)
+				(width 0.5)
+			)
+			(gr_line
+				(start 33.164068 54.54821)
+				(end 33.056888 55.08704)
+				(width 0.5)
+			)
+			(gr_line
+				(start 33.056888 55.08704)
+				(end 32.880294 55.60727)
+				(width 0.5)
+			)
+			(gr_line
+				(start 32.880294 55.60727)
+				(end 32.637307 56.1)
+				(width 0.5)
+			)
+			(gr_line
+				(start 32.637307 56.1)
+				(end 32.332084 56.556798)
+				(width 0.5)
+			)
+			(gr_line
+				(start 32.332084 56.556798)
+				(end 31.969848 56.969848)
+				(width 0.5)
+			)
+			(gr_line
+				(start 31.969848 56.969848)
+				(end 31.556798 57.332084)
+				(width 0.5)
+			)
+			(gr_line
+				(start 31.556798 57.332084)
+				(end 31.1 57.637307)
+				(width 0.5)
+			)
+			(gr_line
+				(start 31.1 57.637307)
+				(end 30.60727 57.880294)
+				(width 0.5)
+			)
+			(gr_line
+				(start 30.60727 57.880294)
+				(end 30.08704 58.056888)
+				(width 0.5)
+			)
+			(gr_line
+				(start 30.08704 58.056888)
+				(end 29.54821 58.164068)
+				(width 0.5)
+			)
+			(gr_line
+				(start 29.54821 58.164068)
+				(end 29 58.2)
+				(width 0.5)
+			)
+			(gr_line
+				(start 29 58.2)
+				(end -31 58.2)
+				(width 0.5)
+			)
+			(gr_line
+				(start -31 58.2)
+				(end -31.54821 58.164068)
+				(width 0.5)
+			)
+			(gr_line
+				(start -31.54821 58.164068)
+				(end -32.08704 58.056888)
+				(width 0.5)
+			)
+			(gr_line
+				(start -32.08704 58.056888)
+				(end -32.60727 57.880294)
+				(width 0.5)
+			)
+			(gr_line
+				(start -32.60727 57.880294)
+				(end -33.1 57.637307)
+				(width 0.5)
+			)
+			(gr_line
+				(start -33.1 57.637307)
+				(end -33.556798 57.332084)
+				(width 0.5)
+			)
+			(gr_line
+				(start -33.556798 57.332084)
+				(end -33.969848 56.969848)
+				(width 0.5)
+			)
+			(gr_line
+				(start -33.969848 56.969848)
+				(end -34.332084 56.556798)
+				(width 0.5)
+			)
+			(gr_line
+				(start -34.332084 56.556798)
+				(end -34.637307 56.1)
+				(width 0.5)
+			)
+			(gr_line
+				(start -34.637307 56.1)
+				(end -34.880294 55.60727)
+				(width 0.5)
+			)
+			(gr_line
+				(start -34.880294 55.60727)
+				(end -35.056888 55.08704)
+				(width 0.5)
+			)
+			(gr_line
+				(start -35.056888 55.08704)
+				(end -35.164068 54.54821)
+				(width 0.5)
+			)
+			(gr_line
+				(start -35.164068 54.54821)
+				(end -35.2 54)
+				(width 0.5)
+			)
+			(gr_line
+				(start -35.2 54)
+				(end -35.2 6)
+				(width 0.5)
+			)
+			(gr_line
+				(start -35.2 6)
+				(end -35.164068 5.45179)
+				(width 0.5)
+			)
+			(gr_line
+				(start -35.164068 5.45179)
+				(end -35.056888 4.91296)
+				(width 0.5)
+			)
+			(gr_line
+				(start -35.056888 4.91296)
+				(end -34.880294 4.39273)
+				(width 0.5)
+			)
+			(gr_line
+				(start -34.880294 4.39273)
+				(end -34.637307 3.9)
+				(width 0.5)
+			)
+			(gr_line
+				(start -34.637307 3.9)
+				(end -34.332084 3.443202)
+				(width 0.5)
+			)
+			(gr_line
+				(start -34.332084 3.443202)
+				(end -33.969848 3.030152)
+				(width 0.5)
+			)
+			(gr_line
+				(start -33.969848 3.030152)
+				(end -33.556798 2.667916)
+				(width 0.5)
+			)
+			(gr_line
+				(start -33.556798 2.667916)
+				(end -33.1 2.362693)
+				(width 0.5)
+			)
+			(gr_line
+				(start -33.1 2.362693)
+				(end -32.60727 2.119706)
+				(width 0.5)
+			)
+			(gr_line
+				(start -32.60727 2.119706)
+				(end -32.08704 1.943112)
+				(width 0.5)
+			)
+			(gr_line
+				(start -32.08704 1.943112)
+				(end -31.54821 1.835932)
+				(width 0.5)
+			)
+			(gr_line
+				(start -31.54821 1.835932)
+				(end -31 1.8)
+				(width 0.5)
+			)
+			(gr_line
+				(start -31 1.8)
+				(end -2 1.8)
+				(width 0.5)
+			)
+		)
+		(uuid "1777bd53-cfa8-4bb1-b41d-a6766b20c787")
+	)
+	(pad "2" smd rect
+		(at -1 -28.2)
+		(size 0.5 0.5)
+		(layers "F.Cu")
+		(uuid "de3a4bc3-2f64-47f3-9917-47d900059b30")
+	)
+	(zone
+		(layers "F.Cu" "B.Cu" "In1.Cu" "In2.Cu" "In3.Cu" "In4.Cu" "In5.Cu" "In6.Cu"
+			"In7.Cu" "In8.Cu" "In9.Cu" "In10.Cu" "In11.Cu" "In12.Cu" "In13.Cu" "In14.Cu"
+			"In15.Cu" "In16.Cu" "In17.Cu" "In18.Cu" "In19.Cu" "In20.Cu" "In21.Cu"
+			"In22.Cu" "In23.Cu" "In24.Cu" "In25.Cu" "In26.Cu" "In27.Cu" "In28.Cu"
+			"In29.Cu" "In30.Cu"
+		)
+		(uuid "7d3fc2e0-d6cb-4279-b705-0d3b57a676b5")
+		(name "NFC | winding clearance 4")
+		(hatch edge 0.6)
+		(connect_pads
+			(clearance 0)
+		)
+		(min_thickness 0.1)
+		(keepout
+			(tracks allowed)
+			(vias not_allowed)
+			(pads allowed)
+			(copperpour not_allowed)
+			(footprints not_allowed)
+		)
+		(placement
+			(enabled no)
+			(sheetname "")
+		)
+		(fill
+			(thermal_gap 0.5)
+			(thermal_bridge_width 0.5)
+			(island_removal_mode 0)
+		)
+		(polygon
+			(pts
+				(xy -38.2 0) (xy -38.2 -24) (xy -38.12985 -25.07031) (xy -37.92059 -26.12232) (xy -37.57581 -27.138)
+				(xy -37.10141 -28.1) (xy -36.5055 -28.99184) (xy -35.79828 -29.79828) (xy -34.99184 -30.5055) (xy -34.1 -31.10141)
+				(xy -33.138 -31.57581) (xy -32.12232 -31.92059) (xy -31.07031 -32.12985) (xy -30 -32.2) (xy 0 -32.2)
+				(xy 0 -27.3) (xy -30 -27.3) (xy -30.43074 -27.27177) (xy -30.8541 -27.18756) (xy -31.26286 -27.0488)
+				(xy -31.65 -26.85788) (xy -32.00891 -26.61807) (xy -32.33345 -26.33345) (xy -32.61807 -26.00891)
+				(xy -32.85788 -25.65) (xy -33.0488 -25.26286) (xy -33.18756 -24.8541) (xy -33.27177 -24.43074) (xy -33.3 -24)
+				(xy -33.3 0)
+			)
+		)
+	)
+	(zone
+		(layers "F.Cu" "B.Cu" "In1.Cu" "In2.Cu" "In3.Cu" "In4.Cu" "In5.Cu" "In6.Cu"
+			"In7.Cu" "In8.Cu" "In9.Cu" "In10.Cu" "In11.Cu" "In12.Cu" "In13.Cu" "In14.Cu"
+			"In15.Cu" "In16.Cu" "In17.Cu" "In18.Cu" "In19.Cu" "In20.Cu" "In21.Cu"
+			"In22.Cu" "In23.Cu" "In24.Cu" "In25.Cu" "In26.Cu" "In27.Cu" "In28.Cu"
+			"In29.Cu" "In30.Cu"
+		)
+		(uuid "f6838f0c-e3e4-4763-98eb-61c53ffd4597")
+		(name "NFC | winding clearance 1")
+		(hatch edge 0.6)
+		(connect_pads
+			(clearance 0)
+		)
+		(min_thickness 0.1)
+		(keepout
+			(tracks allowed)
+			(vias allowed)
+			(pads allowed)
+			(copperpour not_allowed)
+			(footprints not_allowed)
+		)
+		(placement
+			(enabled no)
+			(sheetname "")
+		)
+		(fill
+			(thermal_gap 0.5)
+			(thermal_bridge_width 0.5)
+			(island_removal_mode 0)
+		)
+		(polygon
+			(pts
+				(xy 0 -32.2) (xy 30 -32.2) (xy 31.07031 -32.12985) (xy 32.12232 -31.92059) (xy 33.138 -31.57581)
+				(xy 34.1 -31.10141) (xy 34.99184 -30.5055) (xy 35.79828 -29.79828) (xy 36.5055 -28.99184) (xy 37.10141 -28.1)
+				(xy 37.57581 -27.138) (xy 37.92059 -26.12232) (xy 38.12985 -25.07031) (xy 38.2 -24) (xy 38.2 0)
+				(xy 33.3 0) (xy 33.3 -24) (xy 33.27177 -24.43074) (xy 33.18756 -24.8541) (xy 33.0488 -25.26286)
+				(xy 32.85788 -25.65) (xy 32.61807 -26.00891) (xy 32.33345 -26.33345) (xy 32.00891 -26.61807) (xy 31.65 -26.85788)
+				(xy 31.26286 -27.0488) (xy 30.8541 -27.18756) (xy 30.43074 -27.27177) (xy 30 -27.3) (xy 0 -27.3)
+			)
+		)
+	)
+(zone (layers "F.Cu" "B.Cu" "In1.Cu" "In2.Cu" "In3.Cu" "In4.Cu" "In5.Cu" "In6.Cu" "In7.Cu" "In8.Cu" "In9.Cu" "In10.Cu" "In11.Cu" "In12.Cu" "In13.Cu" "In14.Cu" "In15.Cu" "In16.Cu" "In17.Cu" "In18.Cu" "In19.Cu" "In20.Cu" "In21.Cu" "In22.Cu" "In23.Cu" "In24.Cu" "In25.Cu" "In26.Cu" "In27.Cu" "In28.Cu" "In29.Cu" "In30.Cu") (uuid "6954b372-d394-46ad-b107-b5f38ded0363") (name "NFC | winding via clearance 1") (hatch edge 0.6) (connect_pads (clearance 0)) (min_thickness 0.1) (keepout (tracks allowed) (vias not_allowed) (pads allowed) (copperpour allowed) (footprints allowed)) (placement (enabled no) (sheetname "")) (fill (thermal_gap 0.5) (thermal_bridge_width 0.5) (island_removal_mode 0)) (polygon (pts (xy 0 -32.2) (xy 0.6 -32.2) (xy 0.6 -29.6) (xy 1.4 -29.6) (xy 1.4 -32.2) (xy 30 -32.2) (xy 31.07031 -32.12985) (xy 32.12232 -31.92059) (xy 33.138 -31.57581) (xy 34.1 -31.10141) (xy 34.99184 -30.5055) (xy 35.79828 -29.79828) (xy 36.5055 -28.99184) (xy 37.10141 -28.1) (xy 37.57581 -27.138) (xy 37.92059 -26.12232) (xy 38.12985 -25.07031) (xy 38.2 -24) (xy 38.2 0) (xy 33.3 0) (xy 33.3 -24) (xy 33.27177 -24.43074) (xy 33.18756 -24.8541) (xy 33.0488 -25.26286) (xy 32.85788 -25.65) (xy 32.61807 -26.00891) (xy 32.33345 -26.33345) (xy 32.00891 -26.61807) (xy 31.65 -26.85788) (xy 31.26286 -27.0488) (xy 30.8541 -27.18756) (xy 30.43074 -27.27177) (xy 30 -27.3) (xy 0 -27.3))))
+	(zone
+		(layers "F.Cu" "B.Cu" "In1.Cu" "In2.Cu" "In3.Cu" "In4.Cu" "In5.Cu" "In6.Cu"
+			"In7.Cu" "In8.Cu" "In9.Cu" "In10.Cu" "In11.Cu" "In12.Cu" "In13.Cu" "In14.Cu"
+			"In15.Cu" "In16.Cu" "In17.Cu" "In18.Cu" "In19.Cu" "In20.Cu" "In21.Cu"
+			"In22.Cu" "In23.Cu" "In24.Cu" "In25.Cu" "In26.Cu" "In27.Cu" "In28.Cu"
+			"In29.Cu" "In30.Cu"
+		)
+		(uuid "a2329eff-96c8-4175-8fa2-b46a7eecd408")
+		(name "NFC | winding clearance 3")
+		(hatch edge 0.6)
+		(connect_pads
+			(clearance 0)
+		)
+		(min_thickness 0.1)
+		(keepout
+			(tracks allowed)
+			(vias not_allowed)
+			(pads allowed)
+			(copperpour not_allowed)
+			(footprints not_allowed)
+		)
+		(placement
+			(enabled no)
+			(sheetname "")
+		)
+		(fill
+			(thermal_gap 0.5)
+			(thermal_bridge_width 0.5)
+			(island_removal_mode 0)
+		)
+		(polygon
+			(pts
+				(xy 0 32.2) (xy -30 32.2) (xy -31.07031 32.12985) (xy -32.12232 31.92059) (xy -33.138 31.57581)
+				(xy -34.1 31.10141) (xy -34.99184 30.5055) (xy -35.79828 29.79828) (xy -36.5055 28.99184) (xy -37.10141 28.1)
+				(xy -37.57581 27.138) (xy -37.92059 26.12232) (xy -38.12985 25.07031) (xy -38.2 24) (xy -38.2 0)
+				(xy -33.3 0) (xy -33.3 24) (xy -33.27177 24.43074) (xy -33.18756 24.8541) (xy -33.0488 25.26286)
+				(xy -32.85788 25.65) (xy -32.61807 26.00891) (xy -32.33345 26.33345) (xy -32.00891 26.61807) (xy -31.65 26.85788)
+				(xy -31.26286 27.0488) (xy -30.8541 27.18756) (xy -30.43074 27.27177) (xy -30 27.3) (xy 0 27.3)
+			)
+		)
+	)
+	(zone
+		(layers "F.Cu" "B.Cu" "In1.Cu" "In2.Cu" "In3.Cu" "In4.Cu" "In5.Cu" "In6.Cu"
+			"In7.Cu" "In8.Cu" "In9.Cu" "In10.Cu" "In11.Cu" "In12.Cu" "In13.Cu" "In14.Cu"
+			"In15.Cu" "In16.Cu" "In17.Cu" "In18.Cu" "In19.Cu" "In20.Cu" "In21.Cu"
+			"In22.Cu" "In23.Cu" "In24.Cu" "In25.Cu" "In26.Cu" "In27.Cu" "In28.Cu"
+			"In29.Cu" "In30.Cu"
+		)
+		(uuid "0868cef0-bec8-4279-85ba-b8fe3530feba")
+		(name "NFC | winding clearance 2")
+		(hatch edge 0.6)
+		(connect_pads
+			(clearance 0)
+		)
+		(min_thickness 0.1)
+		(keepout
+			(tracks allowed)
+			(vias not_allowed)
+			(pads allowed)
+			(copperpour not_allowed)
+			(footprints not_allowed)
+		)
+		(placement
+			(enabled no)
+			(sheetname "")
+		)
+		(fill
+			(thermal_gap 0.5)
+			(thermal_bridge_width 0.5)
+			(island_removal_mode 0)
+		)
+		(polygon
+			(pts
+				(xy 38.2 0) (xy 38.2 24) (xy 38.12985 25.07031) (xy 37.92059 26.12232) (xy 37.57581 27.138) (xy 37.10141 28.1)
+				(xy 36.5055 28.99184) (xy 35.79828 29.79828) (xy 34.99184 30.5055) (xy 34.1 31.10141) (xy 33.138 31.57581)
+				(xy 32.12232 31.92059) (xy 31.07031 32.12985) (xy 30 32.2) (xy 0 32.2) (xy 0 27.3) (xy 30 27.3)
+				(xy 30.43074 27.27177) (xy 30.8541 27.18756) (xy 31.26286 27.0488) (xy 31.65 26.85788) (xy 32.00891 26.61807)
+				(xy 32.33345 26.33345) (xy 32.61807 26.00891) (xy 32.85788 25.65) (xy 33.0488 25.26286) (xy 33.18756 24.8541)
+				(xy 33.27177 24.43074) (xy 33.3 24) (xy 33.3 0)
+			)
+		)
+	)
+	(embedded_fonts no)
+	(model "${KIPRJMOD}/../libraries/maxlibrary.3dshapes/NFC_72x60_3T.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+
+	(fp_line (start -30 -30.5) (end -30.84842 -30.44439) (stroke (width 0.05) (type solid)) (layer "F.CrtYd"))
+	(fp_line (start -30.84842 -30.44439) (end -31.68232 -30.27852) (stroke (width 0.05) (type solid)) (layer "F.CrtYd"))
+	(fp_line (start -31.68232 -30.27852) (end -32.48744 -30.00522) (stroke (width 0.05) (type solid)) (layer "F.CrtYd"))
+	(fp_line (start -32.48744 -30.00522) (end -33.25 -29.62917) (stroke (width 0.05) (type solid)) (layer "F.CrtYd"))
+	(fp_line (start -33.25 -29.62917) (end -33.95695 -29.1568) (stroke (width 0.05) (type solid)) (layer "F.CrtYd"))
+	(fp_line (start -33.95695 -29.1568) (end -34.59619 -28.59619) (stroke (width 0.05) (type solid)) (layer "F.CrtYd"))
+	(fp_line (start -34.59619 -28.59619) (end -35.1568 -27.95695) (stroke (width 0.05) (type solid)) (layer "F.CrtYd"))
+	(fp_line (start -35.1568 -27.95695) (end -35.62917 -27.25) (stroke (width 0.05) (type solid)) (layer "F.CrtYd"))
+	(fp_line (start -35.62917 -27.25) (end -36.00522 -26.48744) (stroke (width 0.05) (type solid)) (layer "F.CrtYd"))
+	(fp_line (start -36.00522 -26.48744) (end -36.27852 -25.68232) (stroke (width 0.05) (type solid)) (layer "F.CrtYd"))
+	(fp_line (start -36.27852 -25.68232) (end -36.44439 -24.84842) (stroke (width 0.05) (type solid)) (layer "F.CrtYd"))
+	(fp_line (start -36.44439 -24.84842) (end -36.5 -24) (stroke (width 0.05) (type solid)) (layer "F.CrtYd"))
+	(fp_line (start -36.5 -24) (end -36.5 24) (stroke (width 0.05) (type solid)) (layer "F.CrtYd"))
+	(fp_line (start -36.5 24) (end -36.44439 24.84842) (stroke (width 0.05) (type solid)) (layer "F.CrtYd"))
+	(fp_line (start -36.44439 24.84842) (end -36.27852 25.68232) (stroke (width 0.05) (type solid)) (layer "F.CrtYd"))
+	(fp_line (start -36.27852 25.68232) (end -36.00522 26.48744) (stroke (width 0.05) (type solid)) (layer "F.CrtYd"))
+	(fp_line (start -36.00522 26.48744) (end -35.62917 27.25) (stroke (width 0.05) (type solid)) (layer "F.CrtYd"))
+	(fp_line (start -35.62917 27.25) (end -35.1568 27.95695) (stroke (width 0.05) (type solid)) (layer "F.CrtYd"))
+	(fp_line (start -35.1568 27.95695) (end -34.59619 28.59619) (stroke (width 0.05) (type solid)) (layer "F.CrtYd"))
+	(fp_line (start -34.59619 28.59619) (end -33.95695 29.1568) (stroke (width 0.05) (type solid)) (layer "F.CrtYd"))
+	(fp_line (start -33.95695 29.1568) (end -33.25 29.62917) (stroke (width 0.05) (type solid)) (layer "F.CrtYd"))
+	(fp_line (start -33.25 29.62917) (end -32.48744 30.00522) (stroke (width 0.05) (type solid)) (layer "F.CrtYd"))
+	(fp_line (start -32.48744 30.00522) (end -31.68232 30.27852) (stroke (width 0.05) (type solid)) (layer "F.CrtYd"))
+	(fp_line (start -31.68232 30.27852) (end -30.84842 30.44439) (stroke (width 0.05) (type solid)) (layer "F.CrtYd"))
+	(fp_line (start -30.84842 30.44439) (end -30 30.5) (stroke (width 0.05) (type solid)) (layer "F.CrtYd"))
+	(fp_line (start -30 30.5) (end 30 30.5) (stroke (width 0.05) (type solid)) (layer "F.CrtYd"))
+	(fp_line (start 30 30.5) (end 30.84842 30.44439) (stroke (width 0.05) (type solid)) (layer "F.CrtYd"))
+	(fp_line (start 30.84842 30.44439) (end 31.68232 30.27852) (stroke (width 0.05) (type solid)) (layer "F.CrtYd"))
+	(fp_line (start 31.68232 30.27852) (end 32.48744 30.00522) (stroke (width 0.05) (type solid)) (layer "F.CrtYd"))
+	(fp_line (start 32.48744 30.00522) (end 33.25 29.62917) (stroke (width 0.05) (type solid)) (layer "F.CrtYd"))
+	(fp_line (start 33.25 29.62917) (end 33.95695 29.1568) (stroke (width 0.05) (type solid)) (layer "F.CrtYd"))
+	(fp_line (start 33.95695 29.1568) (end 34.59619 28.59619) (stroke (width 0.05) (type solid)) (layer "F.CrtYd"))
+	(fp_line (start 34.59619 28.59619) (end 35.1568 27.95695) (stroke (width 0.05) (type solid)) (layer "F.CrtYd"))
+	(fp_line (start 35.1568 27.95695) (end 35.62917 27.25) (stroke (width 0.05) (type solid)) (layer "F.CrtYd"))
+	(fp_line (start 35.62917 27.25) (end 36.00522 26.48744) (stroke (width 0.05) (type solid)) (layer "F.CrtYd"))
+	(fp_line (start 36.00522 26.48744) (end 36.27852 25.68232) (stroke (width 0.05) (type solid)) (layer "F.CrtYd"))
+	(fp_line (start 36.27852 25.68232) (end 36.44439 24.84842) (stroke (width 0.05) (type solid)) (layer "F.CrtYd"))
+	(fp_line (start 36.44439 24.84842) (end 36.5 24) (stroke (width 0.05) (type solid)) (layer "F.CrtYd"))
+	(fp_line (start 36.5 24) (end 36.5 -24) (stroke (width 0.05) (type solid)) (layer "F.CrtYd"))
+	(fp_line (start 36.5 -24) (end 36.44439 -24.84842) (stroke (width 0.05) (type solid)) (layer "F.CrtYd"))
+	(fp_line (start 36.44439 -24.84842) (end 36.27852 -25.68232) (stroke (width 0.05) (type solid)) (layer "F.CrtYd"))
+	(fp_line (start 36.27852 -25.68232) (end 36.00522 -26.48744) (stroke (width 0.05) (type solid)) (layer "F.CrtYd"))
+	(fp_line (start 36.00522 -26.48744) (end 35.62917 -27.25) (stroke (width 0.05) (type solid)) (layer "F.CrtYd"))
+	(fp_line (start 35.62917 -27.25) (end 35.1568 -27.95695) (stroke (width 0.05) (type solid)) (layer "F.CrtYd"))
+	(fp_line (start 35.1568 -27.95695) (end 34.59619 -28.59619) (stroke (width 0.05) (type solid)) (layer "F.CrtYd"))
+	(fp_line (start 34.59619 -28.59619) (end 33.95695 -29.1568) (stroke (width 0.05) (type solid)) (layer "F.CrtYd"))
+	(fp_line (start 33.95695 -29.1568) (end 33.25 -29.62917) (stroke (width 0.05) (type solid)) (layer "F.CrtYd"))
+	(fp_line (start 33.25 -29.62917) (end 32.48744 -30.00522) (stroke (width 0.05) (type solid)) (layer "F.CrtYd"))
+	(fp_line (start 32.48744 -30.00522) (end 31.68232 -30.27852) (stroke (width 0.05) (type solid)) (layer "F.CrtYd"))
+	(fp_line (start 31.68232 -30.27852) (end 30.84842 -30.44439) (stroke (width 0.05) (type solid)) (layer "F.CrtYd"))
+	(fp_line (start 30.84842 -30.44439) (end 30 -30.5) (stroke (width 0.05) (type solid)) (layer "F.CrtYd"))
+	(fp_line (start 30 -30.5) (end -30 -30.5) (stroke (width 0.05) (type solid)) (layer "F.CrtYd"))
+	(fp_line (start 30.48295 -27.66835) (end 30.95763 -27.57393) (stroke (width 0.05) (type solid)) (layer "F.CrtYd"))
+	(fp_line (start 30.95763 -27.57393) (end 31.41593 -27.41835) (stroke (width 0.05) (type solid)) (layer "F.CrtYd"))
+	(fp_line (start 31.41593 -27.41835) (end 31.85 -27.20429) (stroke (width 0.05) (type solid)) (layer "F.CrtYd"))
+	(fp_line (start 31.85 -27.20429) (end 32.25242 -26.93541) (stroke (width 0.05) (type solid)) (layer "F.CrtYd"))
+	(fp_line (start 32.25242 -26.93541) (end 32.6163 -26.6163) (stroke (width 0.05) (type solid)) (layer "F.CrtYd"))
+	(fp_line (start 32.6163 -26.6163) (end 32.93541 -26.25242) (stroke (width 0.05) (type solid)) (layer "F.CrtYd"))
+	(fp_line (start 32.93541 -26.25242) (end 33.20429 -25.85) (stroke (width 0.05) (type solid)) (layer "F.CrtYd"))
+	(fp_line (start 33.20429 -25.85) (end 33.41835 -25.41593) (stroke (width 0.05) (type solid)) (layer "F.CrtYd"))
+	(fp_line (start 33.41835 -25.41593) (end 33.57393 -24.95763) (stroke (width 0.05) (type solid)) (layer "F.CrtYd"))
+	(fp_line (start 33.57393 -24.95763) (end 33.66835 -24.48295) (stroke (width 0.05) (type solid)) (layer "F.CrtYd"))
+	(fp_line (start 33.66835 -24.48295) (end 33.7 -24) (stroke (width 0.05) (type solid)) (layer "F.CrtYd"))
+	(fp_line (start 33.7 -24) (end 33.7 24) (stroke (width 0.05) (type solid)) (layer "F.CrtYd"))
+	(fp_line (start 33.7 24) (end 33.66835 24.48295) (stroke (width 0.05) (type solid)) (layer "F.CrtYd"))
+	(fp_line (start 33.66835 24.48295) (end 33.57393 24.95763) (stroke (width 0.05) (type solid)) (layer "F.CrtYd"))
+	(fp_line (start 33.57393 24.95763) (end 33.41835 25.41593) (stroke (width 0.05) (type solid)) (layer "F.CrtYd"))
+	(fp_line (start 33.41835 25.41593) (end 33.20429 25.85) (stroke (width 0.05) (type solid)) (layer "F.CrtYd"))
+	(fp_line (start 33.20429 25.85) (end 32.93541 26.25242) (stroke (width 0.05) (type solid)) (layer "F.CrtYd"))
+	(fp_line (start 32.93541 26.25242) (end 32.6163 26.6163) (stroke (width 0.05) (type solid)) (layer "F.CrtYd"))
+	(fp_line (start 32.6163 26.6163) (end 32.25242 26.93541) (stroke (width 0.05) (type solid)) (layer "F.CrtYd"))
+	(fp_line (start 32.25242 26.93541) (end 31.85 27.20429) (stroke (width 0.05) (type solid)) (layer "F.CrtYd"))
+	(fp_line (start 31.85 27.20429) (end 31.41593 27.41835) (stroke (width 0.05) (type solid)) (layer "F.CrtYd"))
+	(fp_line (start 31.41593 27.41835) (end 30.95763 27.57393) (stroke (width 0.05) (type solid)) (layer "F.CrtYd"))
+	(fp_line (start 30.95763 27.57393) (end 30.48295 27.66835) (stroke (width 0.05) (type solid)) (layer "F.CrtYd"))
+	(fp_line (start 30.48295 27.66835) (end 30 27.7) (stroke (width 0.05) (type solid)) (layer "F.CrtYd"))
+	(fp_line (start 30 27.7) (end -30 27.7) (stroke (width 0.05) (type solid)) (layer "F.CrtYd"))
+	(fp_line (start -30 27.7) (end -30.48295 27.66835) (stroke (width 0.05) (type solid)) (layer "F.CrtYd"))
+	(fp_line (start -30.48295 27.66835) (end -30.95763 27.57393) (stroke (width 0.05) (type solid)) (layer "F.CrtYd"))
+	(fp_line (start -30.95763 27.57393) (end -31.41593 27.41835) (stroke (width 0.05) (type solid)) (layer "F.CrtYd"))
+	(fp_line (start -31.41593 27.41835) (end -31.85 27.20429) (stroke (width 0.05) (type solid)) (layer "F.CrtYd"))
+	(fp_line (start -31.85 27.20429) (end -32.25242 26.93541) (stroke (width 0.05) (type solid)) (layer "F.CrtYd"))
+	(fp_line (start -32.25242 26.93541) (end -32.6163 26.6163) (stroke (width 0.05) (type solid)) (layer "F.CrtYd"))
+	(fp_line (start -32.6163 26.6163) (end -32.93541 26.25242) (stroke (width 0.05) (type solid)) (layer "F.CrtYd"))
+	(fp_line (start -32.93541 26.25242) (end -33.20429 25.85) (stroke (width 0.05) (type solid)) (layer "F.CrtYd"))
+	(fp_line (start -33.20429 25.85) (end -33.41835 25.41593) (stroke (width 0.05) (type solid)) (layer "F.CrtYd"))
+	(fp_line (start -33.41835 25.41593) (end -33.57393 24.95763) (stroke (width 0.05) (type solid)) (layer "F.CrtYd"))
+	(fp_line (start -33.57393 24.95763) (end -33.66835 24.48295) (stroke (width 0.05) (type solid)) (layer "F.CrtYd"))
+	(fp_line (start -33.66835 24.48295) (end -33.7 24) (stroke (width 0.05) (type solid)) (layer "F.CrtYd"))
+	(fp_line (start -33.7 24) (end -33.7 -24) (stroke (width 0.05) (type solid)) (layer "F.CrtYd"))
+	(fp_line (start -33.7 -24) (end -33.66835 -24.48295) (stroke (width 0.05) (type solid)) (layer "F.CrtYd"))
+	(fp_line (start -33.66835 -24.48295) (end -33.57393 -24.95763) (stroke (width 0.05) (type solid)) (layer "F.CrtYd"))
+	(fp_line (start -33.57393 -24.95763) (end -33.41835 -25.41593) (stroke (width 0.05) (type solid)) (layer "F.CrtYd"))
+	(fp_line (start -33.41835 -25.41593) (end -33.20429 -25.85) (stroke (width 0.05) (type solid)) (layer "F.CrtYd"))
+	(fp_line (start -33.20429 -25.85) (end -32.93541 -26.25242) (stroke (width 0.05) (type solid)) (layer "F.CrtYd"))
+	(fp_line (start -32.93541 -26.25242) (end -32.6163 -26.6163) (stroke (width 0.05) (type solid)) (layer "F.CrtYd"))
+	(fp_line (start -32.6163 -26.6163) (end -32.25242 -26.93541) (stroke (width 0.05) (type solid)) (layer "F.CrtYd"))
+	(fp_line (start -32.25242 -26.93541) (end -31.85 -27.20429) (stroke (width 0.05) (type solid)) (layer "F.CrtYd"))
+	(fp_line (start -31.85 -27.20429) (end -31.41593 -27.41835) (stroke (width 0.05) (type solid)) (layer "F.CrtYd"))
+	(fp_line (start -31.41593 -27.41835) (end -30.95763 -27.57393) (stroke (width 0.05) (type solid)) (layer "F.CrtYd"))
+	(fp_line (start -30.95763 -27.57393) (end -30.48295 -27.66835) (stroke (width 0.05) (type solid)) (layer "F.CrtYd"))
+	(fp_line (start -30.48295 -27.66835) (end -30 -27.7) (stroke (width 0.05) (type solid)) (layer "F.CrtYd"))
+	(fp_line (start -30 -27.7) (end 30 -27.7) (stroke (width 0.05) (type solid)) (layer "F.CrtYd"))
+	(fp_line (start 30 -27.7) (end 30.48295 -27.66835) (stroke (width 0.05) (type solid)) (layer "F.CrtYd"))
+	(fp_line (start -1 -30.55) (end 1 -30.55) (stroke (width 0.12) (type solid)) (layer "F.SilkS"))
+)

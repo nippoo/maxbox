@@ -1,0 +1,113 @@
+schema_version: 1
+board: main_board
+pcb:
+  layers: 4
+  thickness_mm: 1.6166
+  finish: ENIG
+  mask: Green
+  silkscreen: White
+stackup:
+  description: JLC04161H-7628
+  dielectric_constraints: true
+  copper_order:
+  - F.Cu
+  - In1.Cu
+  - In2.Cu
+  - B.Cu
+  construction:
+  - layer: F.Cu
+    kind: copper
+    thickness_mm: 0.035
+    material: null
+    epsilon_r: null
+    loss_tangent: null
+  - layer: dielectric 1
+    kind: prepreg
+    thickness_mm: 0.2104
+    material: FR4 7628
+    epsilon_r: 4.4
+    loss_tangent: 0.02
+  - layer: In1.Cu
+    kind: copper
+    thickness_mm: 0.0152
+    material: null
+    epsilon_r: null
+    loss_tangent: null
+  - layer: dielectric 2
+    kind: core
+    thickness_mm: 1.065
+    material: FR4
+    epsilon_r: 4.5
+    loss_tangent: 0.02
+  - layer: In2.Cu
+    kind: copper
+    thickness_mm: 0.0152
+    material: null
+    epsilon_r: null
+    loss_tangent: null
+  - layer: dielectric 3
+    kind: prepreg
+    thickness_mm: 0.2104
+    material: FR4 7628
+    epsilon_r: 4.4
+    loss_tangent: 0.02
+  - layer: B.Cu
+    kind: copper
+    thickness_mm: 0.035
+    material: null
+    epsilon_r: null
+    loss_tangent: null
+design_rules:
+  min_track_width_mm: 0.09
+  min_clearance_mm: 0.09
+  min_via_diameter_mm: 0.45
+  min_via_annular_width_mm: 0.075
+  min_through_hole_diameter_mm: 0.15
+  min_copper_edge_clearance_mm: 0.4
+  min_via_drill_mm: 0.3
+vias:
+  tent_front: true
+  tent_back: true
+  filling: false
+  capping: false
+  preferred_sizes_mm:
+  - diameter: 0.45
+    drill: 0.3
+impedance:
+- netclass: 50R
+  type: single-ended
+  target_ohms: 50
+  width_mm: 0.3129
+  gap_mm: null
+  tolerance_percent: null
+  reference_layers: []
+- netclass: CAN 120 ohm
+  type: differential
+  target_ohms: 120
+  width_mm: 0.2
+  gap_mm: 0.48
+  tolerance_percent: null
+  reference_layers: []
+- netclass: USB 90 ohm
+  type: differential
+  target_ohms: 90
+  width_mm: 0.3134
+  gap_mm: 0.25
+  tolerance_percent: null
+  reference_layers: []
+order:
+  manufacturer: JLCPCB
+  stackup_id: JLC04161H-7628
+  nominal_thickness_mm: null
+  controlled_impedance: null
+  surface_finish: ENIG
+  solder_mask: Green
+  silkscreen: White
+  outer_copper_oz: null
+  inner_copper_oz: null
+  via_process: null
+  assembly: null
+  exclude_dnp: true
+  special_requirements: []
+  approved: false
+custom_rules_sha256: e63e702a9f2302a1fa42a3a4cfff906ecad1f9458749bbb509f31f7864fe4488

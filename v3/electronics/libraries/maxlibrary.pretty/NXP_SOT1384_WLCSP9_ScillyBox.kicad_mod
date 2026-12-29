@@ -1,0 +1,216 @@
+(footprint "NXP_SOT1384_WLCSP9_ScillyBox"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "NXP SOT1384 WLCSP9, 1.24 mm square, 0.4 mm pitch")
+	(tags "CSP 9 0.4")
+	(property "Reference" "REF**"
+		(at 0 -1.61 0)
+		(layer "F.SilkS")
+		(uuid "995805b7-a393-4755-a14b-b29bffb68087")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "NXP_SOT1384_WLCSP9_ScillyBox"
+		(at 0 1.61 0)
+		(layer "F.Fab")
+		(uuid "9e495ad8-86af-446b-91ba-ee138385e072")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "7ae08fa0-2411-4fb4-9dd4-97cb845da8a6")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "958e1e25-6c1c-43d5-a0e2-eb04cdd5fdbb")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "KiLib_Generator" "package/grid_array"
+		(at 0 0 0)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "efb8d107-347c-489a-8989-322517e0919d")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start -0.62 -0.31254)
+		(end -0.31 -0.62)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "a5d87c50-6a0f-4677-a39e-6cba95d56ff5")
+	)
+	(fp_line
+		(start -0.62 0.62)
+		(end -0.62 -0.31254)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "8f61e255-d940-4a8c-91ca-42c69ff7269e")
+	)
+	(fp_line
+		(start -0.31 -0.62)
+		(end 0.62 -0.62)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "54368f77-ceed-4c84-a69e-c5fb772c176d")
+	)
+	(fp_line
+		(start 0.62 -0.62)
+		(end 0.62 0.62)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "cd913877-cabd-43a5-8fd1-29737fc40e1e")
+	)
+	(fp_line
+		(start 0.62 0.62)
+		(end -0.62 0.62)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "018aed8f-3c8f-470d-91b6-c8af455fcb31")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 0 270)
+		(layer "F.Fab")
+		(uuid "53d20dec-1a7d-4d7a-8fe1-9f8741ea195c")
+		(effects
+			(font
+				(size 0.28 0.28)
+				(thickness 0.042)
+			)
+		)
+	)
+	(pad "A1" smd circle
+		(at -0.4 -0.4)
+		(size 0.2 0.2)
+		(property pad_prop_bga)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "b72a8660-1ac1-4d86-ac11-041c1b0e2cd6")
+	)
+	(pad "A2" smd circle
+		(at 0 -0.4)
+		(size 0.2 0.2)
+		(property pad_prop_bga)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "3372724e-9508-46e1-a9ea-c1f0d14eea13")
+	)
+	(pad "A3" smd circle
+		(at 0.4 -0.4)
+		(size 0.2 0.2)
+		(property pad_prop_bga)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "fac0df76-fdde-4da3-b0ca-d8ed5f1fcbae")
+	)
+	(pad "B1" smd circle
+		(at -0.4 0)
+		(size 0.2 0.2)
+		(property pad_prop_bga)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "de94d529-1204-47de-92fc-b1219be6708a")
+	)
+	(pad "B2" smd circle
+		(at 0 0)
+		(size 0.2 0.2)
+		(property pad_prop_bga)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "d7847082-c4b2-40b8-b584-d907d8f66bfd")
+	)
+	(pad "B3" smd circle
+		(at 0.4 0)
+		(size 0.2 0.2)
+		(property pad_prop_bga)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "118316ef-6de5-4bbf-a330-03149cae0124")
+	)
+	(pad "C1" smd circle
+		(at -0.4 0.4)
+		(size 0.2 0.2)
+		(property pad_prop_bga)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "bab8cd7a-4904-40f1-bb24-fa8c5dbe6a74")
+	)
+	(pad "C2" smd circle
+		(at 0 0.4)
+		(size 0.2 0.2)
+		(property pad_prop_bga)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "a8b7c4e3-ce18-497c-b52b-66bb526b8440")
+	)
+	(pad "C3" smd circle
+		(at 0.4 0.4)
+		(size 0.2 0.2)
+		(property pad_prop_bga)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "baa9f66c-b895-4278-a174-04057413a348")
+	)
+	(embedded_fonts no)
+	(model "${KIPRJMOD}/../libraries/3dmodels/WLCSP-9_1.21x1.22mm_Layout3x3_P0.4mm.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1.02479 1.01639 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+
+	(fp_line (start 1.62 -1.62) (end 1.62 1.62) (stroke (width 0.05) (type solid)) (layer "F.CrtYd"))
+	(fp_line (start 1.62 1.62) (end -1.62 1.62) (stroke (width 0.05) (type solid)) (layer "F.CrtYd"))
+	(fp_line (start -1.62 1.62) (end -1.62 -1.62) (stroke (width 0.05) (type solid)) (layer "F.CrtYd"))
+	(fp_line (start -1.62 -1.62) (end 1.62 -1.62) (stroke (width 0.05) (type solid)) (layer "F.CrtYd"))
+	(fp_poly (pts (xy -0.75 -0.4) (xy -1.13 -0.6052) (xy -1.13 -0.1948)) (stroke (width 0) (type solid)) (fill yes) (layer "F.SilkS"))
+	(fp_line (start 0.74 -0.74) (end 0.74 -0.60227) (stroke (width 0.12) (type solid)) (layer "F.SilkS"))
+	(fp_line (start 0.74 0.60227) (end 0.74 0.74) (stroke (width 0.12) (type solid)) (layer "F.SilkS"))
+	(fp_line (start 0.74 0.74) (end 0.60227 0.74) (stroke (width 0.12) (type solid)) (layer "F.SilkS"))
+	(fp_line (start -0.60227 0.74) (end -0.74 0.74) (stroke (width 0.12) (type solid)) (layer "F.SilkS"))
+	(fp_line (start -0.74 0.74) (end -0.74 0.60227) (stroke (width 0.12) (type solid)) (layer "F.SilkS"))
+	(fp_line (start -0.74 -0.60227) (end -0.74 -0.74) (stroke (width 0.12) (type solid)) (layer "F.SilkS"))
+	(fp_line (start -0.74 -0.74) (end -0.60227 -0.74) (stroke (width 0.12) (type solid)) (layer "F.SilkS"))
+	(fp_line (start 0.60227 -0.74) (end 0.74 -0.74) (stroke (width 0.12) (type solid)) (layer "F.SilkS"))
+)

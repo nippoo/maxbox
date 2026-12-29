@@ -1,0 +1,35 @@
+MaxBox 3G Rev 3 | PN7161 differential TX matching network
+* ngspice AC analysis. V(txp,txn) / 1 A gives differential input impedance.
+* Lcoil from CAD winding and two finite GND sheets. RF loss and RX loading assumed.
+.param Lcoil=1.66193162u Rcoil=1.5 Cpar=5p
+.param Cs=56p Cp=51p Lf=160n Cf=750p Rq=2.7
+.param Resr={2*3.14159265359*13.56Meg*Lf/45}
+Iport txn txp DC 0 AC 1
+Rrefp txp 0 1T
+Rrefn txn 0 1T
+RL10 txp l10a {Resr}
+L10 l10a emcp {Lf}
+RL11 txn l11a {Resr}
+L11 l11a emcn {Lf}
+C114 emcp 0 {Cf}
+C115 emcn 0 {Cf}
+C112 emcp matchp {Cs}
+C113 emcn matchn {Cs}
+C118 matchp matchn {Cp}
+R91 matchp loop1 {Rq}
+R92 matchn loop2 {Rq}
+Ra loop1 a1 {Rcoil}
+La a1 loop2 {Lcoil}
+Ca loop1 loop2 {Cpar}
+R93 emcp cp 2.2k
+R94 emcn cn 2.2k
+C116 cp rxp 1n
+C117 cn rxn 1n
+Rrxp rxp 0 1.5k
+Rrxn rxn 0 1.5k
+Crxp rxp 0 6p
+Crxn rxn 0 6p
+* C134, C135 and C136 are DNP. VMID is AC ground in differential mode.
+.ac lin 2001 5Meg 25Meg
+.print ac vr(txp,txn) vi(txp,txn)
+.end

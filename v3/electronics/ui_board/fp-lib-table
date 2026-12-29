@@ -1,0 +1,11 @@
+(fp_lib_table
+	(version 7)
+	(lib (name "maxlibrary") (type "KiCad") (uri "${KIPRJMOD}/../libraries/maxlibrary.pretty") (options "") (descr "ScillyBox rev3"))
+ (lib (name "Capacitor_SMD") (type "KiCad") (uri "${KIPRJMOD}/../libraries/Capacitor_SMD.pretty") (options "") (descr ""))
+ (lib (name "Capacitor_Tantalum_SMD") (type "KiCad") (uri "${KIPRJMOD}/../libraries/Capacitor_Tantalum_SMD.pretty") (options "") (descr ""))
+ (lib (name "Connector") (type "KiCad") (uri "${KIPRJMOD}/../libraries/Connector.pretty") (options "") (descr ""))
+ (lib (name "Inductor_SMD") (type "KiCad") (uri "${KIPRJMOD}/../libraries/Inductor_SMD.pretty") (options "") (descr ""))
+ (lib (name "Package_TO_SOT_SMD") (type "KiCad") (uri "${KIPRJMOD}/../libraries/Package_TO_SOT_SMD.pretty") (options "") (descr ""))
+ (lib (name "Resistor_SMD") (type "KiCad") (uri "${KIPRJMOD}/../libraries/Resistor_SMD.pretty") (options "") (descr ""))
+ (lib (name "TestPoint") (type "KiCad") (uri "${KIPRJMOD}/../libraries/TestPoint.pretty") (options "") (descr ""))
+)

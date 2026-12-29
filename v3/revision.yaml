@@ -1,0 +1,13 @@
+project: MaxBox
+revision: 3
+based_on: 2
+status: in-development
+firmware_ref: null
+boards:
+  main_board:
+    revision: 3
+    project: electronics/main_board/main_board.kicad_pro
+  ui_board:
+    revision: 3
+    project: electronics/ui_board/ui_board.kicad_pro
+shared_stackups: []

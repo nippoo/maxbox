@@ -1,0 +1,99 @@
+schema_version: 1
+board: maxbox
+pcb:
+  layers: 4
+  thickness_mm: 1.6
+  finish: None
+  mask: null
+  silkscreen: null
+stackup:
+  description: null
+  dielectric_constraints: false
+  copper_order:
+  - F.Cu
+  - In1.Cu
+  - In2.Cu
+  - B.Cu
+  construction:
+  - layer: F.Cu
+    kind: copper
+    thickness_mm: 0.035
+    material: null
+    epsilon_r: null
+    loss_tangent: null
+  - layer: dielectric 1
+    kind: core
+    thickness_mm: 0.48
+    material: FR4
+    epsilon_r: 4.5
+    loss_tangent: 0.02
+  - layer: In1.Cu
+    kind: copper
+    thickness_mm: 0.035
+    material: null
+    epsilon_r: null
+    loss_tangent: null
+  - layer: dielectric 2
+    kind: prepreg
+    thickness_mm: 0.48
+    material: FR4
+    epsilon_r: 4.5
+    loss_tangent: 0.02
+  - layer: In2.Cu
+    kind: copper
+    thickness_mm: 0.035
+    material: null
+    epsilon_r: null
+    loss_tangent: null
+  - layer: dielectric 3
+    kind: core
+    thickness_mm: 0.48
+    material: FR4
+    epsilon_r: 4.5
+    loss_tangent: 0.02
+  - layer: B.Cu
+    kind: copper
+    thickness_mm: 0.035
+    material: null
+    epsilon_r: null
+    loss_tangent: null
+design_rules:
+  min_track_width_mm: 0.09
+  min_clearance_mm: 0.09
+  min_via_diameter_mm: 0.4
+  min_via_annular_width_mm: 0.05
+  min_through_hole_diameter_mm: 0.2
+  min_copper_edge_clearance_mm: 0.075
+  min_via_drill_mm: 0.2
+vias:
+  tent_front: null
+  tent_back: null
+  filling: null
+  capping: null
+  preferred_sizes_mm:
+  - diameter: 0.4
+    drill: 0.3
+impedance:
+- netclass: 50R
+  type: single-ended
+  target_ohms: 50
+  width_mm: 0.29337
+  gap_mm: null
+  tolerance_percent: null
+  reference_layers: []
+order:
+  manufacturer: null
+  stackup_id: null
+  nominal_thickness_mm: null
+  controlled_impedance: null
+  surface_finish: null
+  solder_mask: null
+  silkscreen: null
+  outer_copper_oz: null
+  inner_copper_oz: null
+  via_process: null
+  assembly: null
+  exclude_dnp: null
+  special_requirements: []
+  approved: false
+custom_rules_sha256: 9ee561de83d19e40bd9a2893a1c4bfd827e13b8c8337375feba26698087a9e10
