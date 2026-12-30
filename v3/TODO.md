@@ -1,5 +1,11 @@
 # MaxBox v3 checklist
 
+## JLCPCB submission
+
+- [x] Submit both boards for quotation and preserve the [uploaded files and draft settings](release/submitted-2026-12-30/).
+- [ ] Confirm via fill and capping with JLCPCB, including the plated 0.20 mm component drills under AE3, U3 and U4.
+- [ ] Check the placement proof for D17 cathode on pad 1 and Q5 source and tab on ground.
+
 ## Design changes
 
 - [ ] Verify the main JLC04161H-7628 and nominal 1.0 mm UI constructions independently against the supplier order.

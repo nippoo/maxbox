@@ -1460,10 +1460,34 @@
 		(uuid "eaec5eb6-4b7b-430c-af3a-3e1f83ae0aba")
 	)
 	(junction
+		(at 110.49 114.3)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "0828fa43-a971-48dc-96fe-4e76cd713cda")
+	)
+	(junction
+		(at 198.12 114.3)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "40c0bccc-7b19-44c6-a873-60d28cd7b937")
+	)
+	(junction
+		(at 158.75 114.3)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "433507df-327b-409e-8406-e87068d7bb1a")
+	)
+	(junction
 		(at 107.95 45.72)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "5b768fd4-63e2-4de4-8f75-4f3732072c15")
+	)
+	(junction
+		(at 78.74 114.3)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "7e25d86e-5048-46ad-9fbe-f9dd9f067b16")
 	)
 	(junction
 		(at 107.95 63.5)
@@ -1573,6 +1597,36 @@
 	)
 	(wire
 		(pts
+			(xy 78.74 123.19) (xy 78.74 130.81)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "03ce4356-690f-41f5-8c8d-6b769eaf4da0")
+	)
+	(wire
+		(pts
+			(xy 110.49 114.3) (xy 158.75 114.3)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "04766d61-a835-4d1d-b0c4-3bc6071e50fa")
+	)
+	(wire
+		(pts
+			(xy 26.67 114.3) (xy 63.5 114.3)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0630ec20-f74b-4c38-982d-3cd85adbd155")
+	)
+	(wire
+		(pts
 			(xy 50.8 35.56) (xy 44.45 35.56)
 		)
 		(stroke
@@ -1583,6 +1637,16 @@
 	)
 	(wire
 		(pts
+			(xy 99.06 114.3) (xy 110.49 114.3)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0ee65e0f-ce3b-440e-86c2-850f18f1c7ab")
+	)
+	(wire
+		(pts
 			(xy 107.95 45.72) (xy 107.95 50.8)
 		)
 		(stroke
@@ -1590,6 +1654,26 @@
 			(type default)
 		)
 		(uuid "18691b00-8ea0-48a0-98e1-1b1f5b6bc11e")
+	)
+	(wire
+		(pts
+			(xy 68.58 114.3) (xy 78.74 114.3)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1d128aba-62a2-45ec-b599-80f450ffe934")
+	)
+	(wire
+		(pts
+			(xy 110.49 114.3) (xy 110.49 118.11)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1d3953ac-9132-4cd7-a5de-76948ce4f4d5")
 	)
 	(wire
 		(pts
@@ -1613,6 +1697,26 @@
 	)
 	(wire
 		(pts
+			(xy 158.75 101.6) (xy 179.07 101.6)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "31180720-13bd-4a31-95d2-87984546ccf9")
+	)
+	(wire
+		(pts
+			(xy 158.75 114.3) (xy 158.75 101.6)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "33c26c91-23f7-434a-9b89-7ca0aba34e02")
+	)
+	(wire
+		(pts
 			(xy 86.36 38.1) (xy 107.95 38.1)
 		)
 		(stroke
@@ -1620,6 +1724,36 @@
 			(type default)
 		)
 		(uuid "3b4a5404-84af-4b51-bad3-3f0756c19d4a")
+	)
+	(wire
+		(pts
+			(xy 78.74 114.3) (xy 78.74 118.11)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5cc2ed45-2407-4bb5-a218-70c06b403b1a")
+	)
+	(wire
+		(pts
+			(xy 198.12 114.3) (xy 205.74 114.3)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "629bc5b6-49e1-4e69-b00e-a95af9ebebea")
+	)
+	(wire
+		(pts
+			(xy 158.75 114.3) (xy 173.99 114.3)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7059a726-0562-445a-b7e9-188cbf53d50b")
 	)
 	(wire
 		(pts
@@ -1643,6 +1777,16 @@
 	)
 	(wire
 		(pts
+			(xy 78.74 114.3) (xy 93.98 114.3)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "797545f9-d0cc-4a23-b7bc-aab22a86b0bc")
+	)
+	(wire
+		(pts
 			(xy 107.95 38.1) (xy 107.95 45.72)
 		)
 		(stroke
@@ -1650,6 +1794,26 @@
 			(type default)
 		)
 		(uuid "79ddb3ca-bf9f-473f-8a3c-f428d3cb1284")
+	)
+	(wire
+		(pts
+			(xy 205.74 123.19) (xy 205.74 130.81)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7e71edd4-491b-48ff-9153-1c78365cb50e")
+	)
+	(wire
+		(pts
+			(xy 184.15 101.6) (xy 198.12 101.6)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7f9978d0-d48e-49f7-9a8a-c99bc847bbce")
 	)
 	(wire
 		(pts
@@ -1743,6 +1907,16 @@
 	)
 	(wire
 		(pts
+			(xy 170.18 116.84) (xy 170.18 125.73)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d8586451-b2a4-49bb-973c-9a67c67ca0b0")
+	)
+	(wire
+		(pts
 			(xy 107.95 35.56) (xy 107.95 38.1)
 		)
 		(stroke
@@ -1750,6 +1924,56 @@
 			(type default)
 		)
 		(uuid "dba464c5-587c-4861-b83c-eea137c62d9c")
+	)
+	(wire
+		(pts
+			(xy 198.12 101.6) (xy 198.12 114.3)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e88cfa4a-f6d1-4a9e-9e72-bcb629113b94")
+	)
+	(wire
+		(pts
+			(xy 110.49 123.19) (xy 110.49 130.81)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f5bc0b26-782e-40b7-b303-ab5030b250c0")
+	)
+	(wire
+		(pts
+			(xy 205.74 114.3) (xy 205.74 118.11)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f927f254-7be8-4fdc-b521-3033ca5d5001")
+	)
+	(wire
+		(pts
+			(xy 173.99 116.84) (xy 170.18 116.84)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fce8b40a-86f2-4d33-a336-16fd645f1597")
+	)
+	(wire
+		(pts
+			(xy 189.23 114.3) (xy 198.12 114.3)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ffa3b2d7-409b-48fe-9a1c-9c1612bcb899")
 	)
 	(label "LORA_RF"
 		(at 26.67 114.3 0)
@@ -1760,6 +1984,16 @@
 			(justify left bottom)
 		)
 		(uuid "181618bc-fa2e-4e32-813b-ff5fb8b23d62")
+	)
+	(label "LORA_FTE"
+		(at 198.12 101.6 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "af85ad58-b27d-4513-ac52-221833b236ba")
 	)
 	(label "LORA_FEED"
 		(at 148.59 114.3 0)
@@ -1899,19 +2133,9 @@
 				)
 			)
 		)
-		(property "MPN" "0402CG220J500NT"
+		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_FH--Guangdong-Fenghua-Advanced-Tech-0402CG220J500NT_C1555.pdf"
 			(at 66.04 114.3 0)
 			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_FH--Guangdong-Fenghua-Advanced-Tech-0402CG220J500NT_C1555.pdf" (hide yes)
-			(at 66.04 114.3 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1927,6 +2151,17 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0402CG220J500NT"
+			(at 66.04 114.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
 				)
 			)
 		)
@@ -1998,17 +2233,6 @@
 				)
 			)
 		)
-		(property "MPN" "ILA.08"
-			(at 181.61 115.57 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
 		(property "Datasheet" "https://www.taoglas.com/datasheets/ILA.08.pdf"
 			(at 181.61 115.57 0)
 			(hide yes)
@@ -2027,6 +2251,17 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "ILA.08"
+			(at 181.61 115.57 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
 				)
 			)
 		)
@@ -2104,17 +2339,6 @@
 				)
 			)
 		)
-		(property "MPN" "RAK3172-8-SM-NI"
-			(at 68.58 54.61 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
 		(property "Datasheet" "https://docs.rakwireless.com/product-categories/wisduo/rak3172-module/datasheet/"
 			(at 68.58 54.61 0)
 			(hide yes)
@@ -2133,6 +2357,17 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "RAK3172-8-SM-NI"
+			(at 68.58 54.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
 				)
 			)
 		)
@@ -2296,19 +2531,9 @@
 				)
 			)
 		)
-		(property "MPN" "TCC0402COG1R6C500AT"
+		(property "Datasheet" "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2309191359_CCTC-TCC0402COG1R6C500AT_C2904123.pdf"
 			(at 78.74 120.65 0)
 			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "Datasheet" "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2309191359_CCTC-TCC0402COG1R6C500AT_C2904123.pdf" (hide yes)
-			(at 78.74 120.65 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2324,6 +2549,17 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "TCC0402COG1R6C500AT"
+			(at 78.74 120.65 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
 				)
 			)
 		)
@@ -2395,19 +2631,9 @@
 				)
 			)
 		)
-		(property "MPN" "LQG15HN4N3S02D"
+		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_Murata-Electronics-LQG15HN4N3S02D_C113056.pdf"
 			(at 96.52 114.3 0)
 			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_Murata-Electronics-LQG15HN4N3S02D_C113056.pdf" (hide yes)
-			(at 96.52 114.3 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2423,6 +2649,17 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "LQG15HN4N3S02D"
+			(at 96.52 114.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
 				)
 			)
 		)
@@ -2496,8 +2733,9 @@
 				)
 			)
 		)
-		(property "Datasheet" "" (hide yes)
+		(property "Datasheet" ""
 			(at 110.49 120.65 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3107,7 +3345,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "maxlibrary:C_0402_1005Metric"
+		(property "Footprint" "maxlibrary:C_0402_ILA08"
 			(at 205.74 120.65 0)
 			(hide yes)
 			(show_name no)
@@ -3118,19 +3356,9 @@
 				)
 			)
 		)
-		(property "MPN" "VJ0402D3R3DXCAJ"
+		(property "Datasheet" "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8590475012948848640"
 			(at 205.74 120.65 0)
 			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "Datasheet" "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2304140030_Vishay-Intertech-VJ0402D3R3DXCAJ_C2253440.pdf" (hide yes)
-			(at 205.74 120.65 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3149,7 +3377,18 @@
 				)
 			)
 		)
-		(property "LCSC" "C2253440"
+		(property "MPN" "GQM1555C2D3R3BB01D"
+			(at 205.74 120.65 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "LCSC" "C3836430"
 			(at 205.74 120.65 0)
 			(hide yes)
 			(show_name no)
@@ -3371,19 +3610,9 @@
 				)
 			)
 		)
-		(property "MPN" "CL05A106MQ5NUNC"
+		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2208231630_Samsung-Electro-Mechanics-CL05A106MQ5NUNC_C15525.pdf"
 			(at 116.84 71.12 0)
 			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2208231630_Samsung-Electro-Mechanics-CL05A106MQ5NUNC_C15525.pdf" (hide yes)
-			(at 116.84 71.12 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3399,6 +3628,17 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CL05A106MQ5NUNC"
+			(at 116.84 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
 				)
 			)
 		)
@@ -3461,7 +3701,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "maxlibrary:C_0402_1005Metric"
+		(property "Footprint" "maxlibrary:C_0402_ILA08"
 			(at 181.61 101.6 0)
 			(hide yes)
 			(show_name no)
@@ -3472,19 +3712,9 @@
 				)
 			)
 		)
-		(property "MPN" "VJ0402D3R9CLAAJ"
+		(property "Datasheet" "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8559520089248075776"
 			(at 181.61 101.6 0)
 			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "Datasheet" "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2304140030_Vishay-Intertech-VJ0402D3R9CLAAJ_C2314692.pdf" (hide yes)
-			(at 181.61 101.6 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3503,7 +3733,18 @@
 				)
 			)
 		)
-		(property "LCSC" "C2314692"
+		(property "MPN" "GJM1555C1H3R9WB01D"
+			(at 181.61 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "LCSC" "C88893"
 			(at 181.61 101.6 0)
 			(hide yes)
 			(show_name no)
@@ -3529,29 +3770,4 @@
 			)
 		)
 	)
-	(wire (pts (xy 26.67 114.3) (xy 63.5 114.3)) (stroke (width 0) (type default)) (uuid "0630ec20-f74b-4c38-982d-3cd85adbd155"))
-	(wire (pts (xy 68.58 114.3) (xy 78.74 114.3)) (stroke (width 0) (type default)) (uuid "1d128aba-62a2-45ec-b599-80f450ffe934"))
-	(wire (pts (xy 78.74 114.3) (xy 93.98 114.3)) (stroke (width 0) (type default)) (uuid "797545f9-d0cc-4a23-b7bc-aab22a86b0bc"))
-	(wire (pts (xy 99.06 114.3) (xy 110.49 114.3)) (stroke (width 0) (type default)) (uuid "0ee65e0f-ce3b-440e-86c2-850f18f1c7ab"))
-	(wire (pts (xy 110.49 114.3) (xy 158.75 114.3)) (stroke (width 0) (type default)) (uuid "04766d61-a835-4d1d-b0c4-3bc6071e50fa"))
-	(wire (pts (xy 158.75 114.3) (xy 173.99 114.3)) (stroke (width 0) (type default)) (uuid "7059a726-0562-445a-b7e9-188cbf53d50b"))
-	(wire (pts (xy 158.75 114.3) (xy 158.75 101.6)) (stroke (width 0) (type default)) (uuid "33c26c91-23f7-434a-9b89-7ca0aba34e02"))
-	(wire (pts (xy 158.75 101.6) (xy 179.07 101.6)) (stroke (width 0) (type default)) (uuid "31180720-13bd-4a31-95d2-87984546ccf9"))
-	(wire (pts (xy 184.15 101.6) (xy 198.12 101.6)) (stroke (width 0) (type default)) (uuid "7f9978d0-d48e-49f7-9a8a-c99bc847bbce"))
-	(wire (pts (xy 198.12 101.6) (xy 198.12 114.3)) (stroke (width 0) (type default)) (uuid "e88cfa4a-f6d1-4a9e-9e72-bcb629113b94"))
-	(wire (pts (xy 198.12 114.3) (xy 205.74 114.3)) (stroke (width 0) (type default)) (uuid "629bc5b6-49e1-4e69-b00e-a95af9ebebea"))
-	(wire (pts (xy 205.74 114.3) (xy 205.74 118.11)) (stroke (width 0) (type default)) (uuid "f927f254-7be8-4fdc-b521-3033ca5d5001"))
-	(wire (pts (xy 189.23 114.3) (xy 198.12 114.3)) (stroke (width 0) (type default)) (uuid "ffa3b2d7-409b-48fe-9a1c-9c1612bcb899"))
-	(wire (pts (xy 78.74 114.3) (xy 78.74 118.11)) (stroke (width 0) (type default)) (uuid "5cc2ed45-2407-4bb5-a218-70c06b403b1a"))
-	(junction (at 78.74 114.3) (diameter 0) (color 0 0 0 0) (uuid "7e25d86e-5048-46ad-9fbe-f9dd9f067b16"))
-	(wire (pts (xy 110.49 114.3) (xy 110.49 118.11)) (stroke (width 0) (type default)) (uuid "1d3953ac-9132-4cd7-a5de-76948ce4f4d5"))
-	(junction (at 110.49 114.3) (diameter 0) (color 0 0 0 0) (uuid "0828fa43-a971-48dc-96fe-4e76cd713cda"))
-	(wire (pts (xy 78.74 123.19) (xy 78.74 130.81)) (stroke (width 0) (type default)) (uuid "03ce4356-690f-41f5-8c8d-6b769eaf4da0"))
-	(wire (pts (xy 110.49 123.19) (xy 110.49 130.81)) (stroke (width 0) (type default)) (uuid "f5bc0b26-782e-40b7-b303-ab5030b250c0"))
-	(wire (pts (xy 205.74 123.19) (xy 205.74 130.81)) (stroke (width 0) (type default)) (uuid "7e71edd4-491b-48ff-9153-1c78365cb50e"))
-	(wire (pts (xy 173.99 116.84) (xy 170.18 116.84)) (stroke (width 0) (type default)) (uuid "fce8b40a-86f2-4d33-a336-16fd645f1597"))
-	(wire (pts (xy 170.18 116.84) (xy 170.18 125.73)) (stroke (width 0) (type default)) (uuid "d8586451-b2a4-49bb-973c-9a67c67ca0b0"))
-	(junction (at 158.75 114.3) (diameter 0) (color 0 0 0 0) (uuid "433507df-327b-409e-8406-e87068d7bb1a"))
-	(junction (at 198.12 114.3) (diameter 0) (color 0 0 0 0) (uuid "40c0bccc-7b19-44c6-a873-60d28cd7b937"))
-	(label "LORA_FTE" (at 198.12 101.6 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "af85ad58-b27d-4513-ac52-221833b236ba"))
 )

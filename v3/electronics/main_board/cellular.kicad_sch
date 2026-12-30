@@ -11,6 +11,129 @@
 		(company "Max Hunter")
 	)
 	(lib_symbols
+		(symbol "Connector:TestPoint"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0.762)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "TP"
+				(at 0 6.858 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "TestPoint"
+				(at 0 5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 5.08 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 5.08 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "test point"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "test point tp"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "Pin* Test*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "TestPoint_0_1"
+				(circle
+					(center 0 3.302)
+					(radius 0.762)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "TestPoint_1_1"
+				(pin passive line
+					(at 0 0 90)
+					(length 2.54)
+					(name "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "Device:C_Polarized_Small"
 			(pin_numbers
 				(hide yes)
@@ -179,129 +302,6 @@
 						)
 					)
 					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
-		(symbol "Connector:TestPoint"
-			(pin_numbers
-				(hide yes)
-			)
-			(pin_names
-				(offset 0.762)
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "TP"
-				(at 0 6.858 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "TestPoint"
-				(at 0 5.08 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" ""
-				(at 5.08 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" ""
-				(at 5.08 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "test point"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "test point tp"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_fp_filters" "Pin* Test*"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "TestPoint_0_1"
-				(circle
-					(center 0 3.302)
-					(radius 0.762)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "TestPoint_1_1"
-				(pin passive line
-					(at 0 0 90)
-					(length 2.54)
-					(name "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -1680,505 +1680,6 @@
 						)
 					)
 					(number "20"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
-		(symbol "maxlibrary:PESD5V0L5UY"
-			(pin_names
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "D"
-				(at 7.62 2.54 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left)
-				)
-			)
-			(property "Value" "PESD5V0L5UY"
-				(at 7.62 0.635 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left)
-				)
-			)
-			(property "Footprint" "maxlibrary:SOT-363_SC-70-6"
-				(at 7.62 -1.27 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left)
-				)
-			)
-			(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/PESDXL5UF_V_Y.pdf"
-				(at 3.175 3.175 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "Five-line unidirectional ESD array, SOT-363, common anode on pin 2"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "usb esd protection suppression transient"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_fp_filters" "maxlibrary:SOT-363_SC-70-6"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "PESD5V0L5UY_0_0"
-				(pin passive line
-					(at 0 -5.08 90)
-					(length 2.54)
-					(name "A"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(symbol "PESD5V0L5UY_0_1"
-				(rectangle
-					(start -6.985 2.54)
-					(end 6.985 -2.54)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type background)
-					)
-				)
-				(polyline
-					(pts
-						(xy -5.842 1.016) (xy -5.842 1.27) (xy -4.445 1.27) (xy -4.318 1.27)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -5.08 2.54) (xy -5.08 1.27)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -5.08 1.27) (xy -5.08 -1.27) (xy -2.54 -1.27)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -5.08 1.27) (xy -4.445 0) (xy -5.715 0) (xy -5.08 1.27)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -3.302 1.016) (xy -3.302 1.27) (xy -1.905 1.27) (xy -1.778 1.27)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -2.54 2.54) (xy -2.54 1.27)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -2.54 1.27) (xy -2.54 -1.27) (xy 2.54 -1.27) (xy 2.54 1.27)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -2.54 1.27) (xy -1.905 0) (xy -3.175 0) (xy -2.54 1.27)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(circle
-					(center -2.54 -1.27)
-					(radius 0.254)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type outline)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0 2.54) (xy 0 1.27)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0 -1.27) (xy 0 1.27)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0 -1.27) (xy 0 -2.54)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(circle
-					(center 0 -1.27)
-					(radius 0.254)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type outline)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0.635 1.27) (xy 0.762 1.27)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0.635 1.27) (xy -0.762 1.27) (xy -0.762 1.016)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0.635 0) (xy -0.635 0) (xy 0 1.27) (xy 0.635 0)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 1.778 1.016) (xy 1.778 1.27) (xy 3.175 1.27) (xy 3.302 1.27)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 2.54 2.54) (xy 2.54 1.27)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 2.54 1.27) (xy 1.905 0) (xy 3.175 0) (xy 2.54 1.27)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(circle
-					(center 2.54 -1.27)
-					(radius 0.254)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type outline)
-					)
-				)
-				(polyline
-					(pts
-						(xy 4.318 1.016) (xy 4.318 1.27) (xy 5.715 1.27) (xy 5.842 1.27)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 5.08 2.54) (xy 5.08 1.27)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 5.08 1.27) (xy 5.08 -1.27) (xy 2.54 -1.27)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 5.08 1.27) (xy 4.445 0) (xy 5.715 0) (xy 5.08 1.27)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "PESD5V0L5UY_1_1"
-				(pin passive line
-					(at -5.08 5.08 270)
-					(length 2.54)
-					(name "K"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -2.54 5.08 270)
-					(length 2.54)
-					(name "K"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "3"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 0 5.08 270)
-					(length 2.54)
-					(name "K"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "4"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 2.54 5.08 270)
-					(length 2.54)
-					(name "K"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "5"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 5.08 5.08 270)
-					(length 2.54)
-					(name "K"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "6"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -5562,6 +5063,505 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "maxlibrary:PESD5V0L5UY"
+			(pin_names
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "D"
+				(at 7.62 2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Value" "PESD5V0L5UY"
+				(at 7.62 0.635 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Footprint" "maxlibrary:SOT-363_SC-70-6"
+				(at 7.62 -1.27 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/PESDXL5UF_V_Y.pdf"
+				(at 3.175 3.175 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Five-line unidirectional ESD array, SOT-363, common anode on pin 2"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "usb esd protection suppression transient"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "maxlibrary:SOT-363_SC-70-6"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "PESD5V0L5UY_0_0"
+				(pin passive line
+					(at 0 -5.08 90)
+					(length 2.54)
+					(name "A"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(symbol "PESD5V0L5UY_0_1"
+				(rectangle
+					(start -6.985 2.54)
+					(end 6.985 -2.54)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(polyline
+					(pts
+						(xy -5.842 1.016) (xy -5.842 1.27) (xy -4.445 1.27) (xy -4.318 1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -5.08 2.54) (xy -5.08 1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -5.08 1.27) (xy -5.08 -1.27) (xy -2.54 -1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -5.08 1.27) (xy -4.445 0) (xy -5.715 0) (xy -5.08 1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -3.302 1.016) (xy -3.302 1.27) (xy -1.905 1.27) (xy -1.778 1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -2.54 2.54) (xy -2.54 1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -2.54 1.27) (xy -2.54 -1.27) (xy 2.54 -1.27) (xy 2.54 1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -2.54 1.27) (xy -1.905 0) (xy -3.175 0) (xy -2.54 1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center -2.54 -1.27)
+					(radius 0.254)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 2.54) (xy 0 1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 -1.27) (xy 0 1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 -1.27) (xy 0 -2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 0 -1.27)
+					(radius 0.254)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.635 1.27) (xy 0.762 1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.635 1.27) (xy -0.762 1.27) (xy -0.762 1.016)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.635 0) (xy -0.635 0) (xy 0 1.27) (xy 0.635 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.778 1.016) (xy 1.778 1.27) (xy 3.175 1.27) (xy 3.302 1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.54 2.54) (xy 2.54 1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.54 1.27) (xy 1.905 0) (xy 3.175 0) (xy 2.54 1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 2.54 -1.27)
+					(radius 0.254)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(polyline
+					(pts
+						(xy 4.318 1.016) (xy 4.318 1.27) (xy 5.715 1.27) (xy 5.842 1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 5.08 2.54) (xy 5.08 1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 5.08 1.27) (xy 5.08 -1.27) (xy 2.54 -1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 5.08 1.27) (xy 4.445 0) (xy 5.715 0) (xy 5.08 1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "PESD5V0L5UY_1_1"
+				(pin passive line
+					(at -5.08 5.08 270)
+					(length 2.54)
+					(name "K"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -2.54 5.08 270)
+					(length 2.54)
+					(name "K"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 5.08 270)
+					(length 2.54)
+					(name "K"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 2.54 5.08 270)
+					(length 2.54)
+					(name "K"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 5.08 5.08 270)
+					(length 2.54)
+					(name "K"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "6"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "maxlibrary:SN74LVC2G06DCKR"
 			(pin_names
 				(offset 0.635)
@@ -6759,17 +6759,6 @@
 		)
 		(uuid "043355ba-8a13-4181-be30-20a8fdd35d74")
 	)
-	(text "PA.26A orientation: verify EVB Figs. 6.3 and 6.9 against Fig. 6.1."
-		(exclude_from_sim no)
-		(at 220.98 57.404 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "45908d0b-e251-4cde-af3a-29169b1a49fd")
-	)
 	(text "LTE Cat 1 and GNSS"
 		(exclude_from_sim no)
 		(at 18.415 19.05 0)
@@ -6791,17 +6780,6 @@
 			(justify left bottom)
 		)
 		(uuid "65eb7b56-7231-4281-b514-fe4666f80563")
-	)
-	(text "Test: open R32, fit R34 = 0 Ω."
-		(exclude_from_sim no)
-		(at 220.98 54.61 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "8d9cb94b-fa11-4c1f-b466-7c3e0034b2b2")
 	)
 	(text "GNSS Antenna"
 		(exclude_from_sim no)
@@ -6837,7 +6815,12 @@
 		(color 0 0 0 0)
 		(uuid "06c9d5b4-92e1-476f-8680-f13e021e6372")
 	)
-
+	(junction
+		(at 378.46 189.23)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "170c9888-13db-5a58-b7a4-d17f485deeb3")
+	)
 	(junction
 		(at 50.8 243.84)
 		(diameter 0)
@@ -6862,7 +6845,6 @@
 		(color 0 0 0 0)
 		(uuid "27a95b9c-1700-4ddc-a2dc-95514fcd5279")
 	)
-
 	(junction
 		(at 71.12 33.655)
 		(diameter 0)
@@ -6910,6 +6892,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "78c9e370-6035-4b33-a059-505eb54962a5")
+	)
+	(junction
+		(at 353.06 191.77)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "7ea9bb39-b86a-5da1-9a41-08031a86bec3")
 	)
 	(junction
 		(at 331.47 102.87)
@@ -6960,10 +6948,22 @@
 		(uuid "b0042420-5042-49eb-b546-d8646a306dd5")
 	)
 	(junction
+		(at 353.06 189.23)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "b74bb7b3-e64a-5371-aec9-7368bae09112")
+	)
+	(junction
 		(at 347.98 156.845)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "b75b52cb-91cc-427b-acbe-816ddf5cbc7e")
+	)
+	(junction
+		(at 378.46 191.77)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "ba3ea797-2df6-5061-a2e7-f6425126b354")
 	)
 	(junction
 		(at 150.495 104.775)
@@ -7152,10 +7152,6 @@
 		(uuid "5283c4e8-0ebe-494c-9885-872065bf4c6e")
 	)
 	(no_connect
-		(at 355.6 189.23)
-		(uuid "5736c865-953d-464a-aa77-e5c5c466ea8c")
-	)
-	(no_connect
 		(at 182.88 96.52)
 		(uuid "59ce1503-e199-47de-8f22-ad9d40e583f3")
 	)
@@ -7182,10 +7178,6 @@
 	(no_connect
 		(at 86.36 127)
 		(uuid "740dd20c-a1dc-45b7-bfc5-12e8011e03b1")
-	)
-	(no_connect
-		(at 355.6 186.69)
-		(uuid "772266a4-8312-489d-a69d-191e0644cb80")
 	)
 	(no_connect
 		(at 86.36 99.06)
@@ -7244,10 +7236,6 @@
 		(uuid "ae68e7a4-a2a8-44bb-a969-c52f0f6eac13")
 	)
 	(no_connect
-		(at 375.92 189.23)
-		(uuid "b2bd79ec-6032-4a3d-a224-caf5fe348be3")
-	)
-	(no_connect
 		(at 40.64 142.24)
 		(uuid "bd26de73-10e9-4287-863c-9d433120fa6b")
 	)
@@ -7256,20 +7244,8 @@
 		(uuid "bf2c46b9-03fd-42cd-94a6-4012464b7741")
 	)
 	(no_connect
-		(at 375.92 186.69)
-		(uuid "d2a06d90-af8d-4bec-835c-a3cc2b61f534")
-	)
-	(no_connect
 		(at 40.64 149.86)
 		(uuid "d6f7a9e0-a2c9-48d1-8f50-941c0674f976")
-	)
-	(no_connect
-		(at 355.6 191.77)
-		(uuid "e968132e-b26a-4fb2-aa1a-5bd4ec865fc0")
-	)
-	(no_connect
-		(at 375.92 191.77)
-		(uuid "f1463998-f076-4d32-a9ba-2d8a25aeae0b")
 	)
 	(no_connect
 		(at 40.64 157.48)
@@ -7505,7 +7481,7 @@
 	)
 	(wire
 		(pts
-			(xy 182.88 139.7) (xy 177.8 139.7)
+			(xy 177.8 139.7) (xy 187.96 139.7)
 		)
 		(stroke
 			(width 0)
@@ -7635,6 +7611,16 @@
 	)
 	(wire
 		(pts
+			(xy 378.46 186.69) (xy 375.92 186.69)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "37014d0b-e20a-5d20-ac75-a7fce791f4c5")
+	)
+	(wire
+		(pts
 			(xy 273.685 162.56) (xy 281.94 162.56)
 		)
 		(stroke
@@ -7642,6 +7628,16 @@
 			(type default)
 		)
 		(uuid "3a7a1d25-90d6-409e-b56e-0e0cc8b68216")
+	)
+	(wire
+		(pts
+			(xy 378.46 186.69) (xy 378.46 189.23)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3d280ede-41d2-5ceb-85d9-4613a6dfb6ca")
 	)
 	(wire
 		(pts
@@ -7755,6 +7751,26 @@
 	)
 	(wire
 		(pts
+			(xy 378.46 189.23) (xy 378.46 191.77)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "521b0064-ca31-53b5-8215-2adff6be5240")
+	)
+	(wire
+		(pts
+			(xy 353.06 189.23) (xy 355.6 189.23)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "53537e93-e21c-50fc-bf51-2e42ea8cb5ad")
+	)
+	(wire
+		(pts
 			(xy 50.165 33.655) (xy 60.96 33.655)
 		)
 		(stroke
@@ -7772,6 +7788,16 @@
 			(type default)
 		)
 		(uuid "5b8c0fe9-489a-4627-ad17-548cb1adab86")
+	)
+	(wire
+		(pts
+			(xy 182.88 156.21) (xy 176.53 156.21)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5c438a5e-e43c-452e-a56d-020d02532f44")
 	)
 	(wire
 		(pts
@@ -7815,16 +7841,6 @@
 	)
 	(wire
 		(pts
-			(xy 187.96 139.7) (xy 182.88 139.7)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "62c0e841-6528-41c1-b54d-24f66721741c")
-	)
-	(wire
-		(pts
 			(xy 190.5 93.345) (xy 190.5 96.52)
 		)
 		(stroke
@@ -7833,7 +7849,16 @@
 		)
 		(uuid "638713cd-1092-4215-8870-082cb50bdc62")
 	)
-
+	(wire
+		(pts
+			(xy 378.46 189.23) (xy 375.92 189.23)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "64fb2e55-826e-5baf-b0d4-2155a958d451")
+	)
 	(wire
 		(pts
 			(xy 219.71 173.355) (xy 219.71 173.99)
@@ -7903,6 +7928,16 @@
 			(type default)
 		)
 		(uuid "73ff676c-5653-4c7c-b980-3a1807cb40b1")
+	)
+	(wire
+		(pts
+			(xy 353.06 186.69) (xy 355.6 186.69)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "78fc62b4-c27e-5adb-a6b8-232506c6ed88")
 	)
 	(wire
 		(pts
@@ -8254,7 +8289,6 @@
 		)
 		(uuid "a5be6fda-3d97-492b-bacc-941c5e6ac5ea")
 	)
-
 	(wire
 		(pts
 			(xy 71.12 33.655) (xy 81.28 33.655)
@@ -8315,7 +8349,6 @@
 		)
 		(uuid "b01d9204-4be2-44fc-b4c4-6364b2609d15")
 	)
-
 	(wire
 		(pts
 			(xy 68.58 238.76) (xy 68.58 240.03)
@@ -8538,6 +8571,16 @@
 	)
 	(wire
 		(pts
+			(xy 378.46 191.77) (xy 375.92 191.77)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "daa904d8-8c51-5d7e-945e-8bc1ef5e700a")
+	)
+	(wire
+		(pts
 			(xy 162.56 83.185) (xy 185.42 83.185)
 		)
 		(stroke
@@ -8555,6 +8598,16 @@
 			(type default)
 		)
 		(uuid "ddffa72a-c0b9-4f30-b910-40b33e1d7557")
+	)
+	(wire
+		(pts
+			(xy 378.46 191.77) (xy 378.46 194.31)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "deac1f13-fd3f-589d-a61f-f7a021ebc071")
 	)
 	(wire
 		(pts
@@ -8625,6 +8678,26 @@
 			(type default)
 		)
 		(uuid "e2e45066-4359-4114-b01c-f7c5fc5cf5d6")
+	)
+	(wire
+		(pts
+			(xy 353.06 191.77) (xy 355.6 191.77)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e4dcb997-33aa-56ee-bc7b-de431235c184")
+	)
+	(wire
+		(pts
+			(xy 353.06 186.69) (xy 353.06 189.23)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e75e007e-14d2-5dd6-b92e-e0f6d9cd6403")
 	)
 	(wire
 		(pts
@@ -8748,6 +8821,16 @@
 	)
 	(wire
 		(pts
+			(xy 353.06 191.77) (xy 353.06 194.31)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f6f092ed-724e-5ab1-9c92-331894fc34c5")
+	)
+	(wire
+		(pts
 			(xy 81.28 32.385) (xy 81.28 33.655)
 		)
 		(stroke
@@ -8755,6 +8838,16 @@
 			(type default)
 		)
 		(uuid "f811aa11-ce5f-4ebb-b8ea-daf02e2d7b43")
+	)
+	(wire
+		(pts
+			(xy 353.06 189.23) (xy 353.06 191.77)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f85f7055-fdd6-5e55-b466-aad94ce0bd2c")
 	)
 	(wire
 		(pts
@@ -8775,6 +8868,16 @@
 			(type default)
 		)
 		(uuid "fd180646-175d-46d1-8806-be570a2bf1b0")
+	)
+	(label "GNSS_LNA_EN"
+		(at 29.21 195.58 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "01963f07-fc00-4697-b83d-cc171b7ad34e")
 	)
 	(label "VDD_EXT"
 		(at 86.36 182.88 0)
@@ -8926,6 +9029,16 @@
 		)
 		(uuid "b76c0ae8-69e7-43ac-b18b-da11df4f4726")
 	)
+	(label "GNSS_LNA_EN"
+		(at 176.53 156.21 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "bb1edf5d-aaa6-48da-af2e-de9ab04a4349")
+	)
 	(label "SIM-USB-D-"
 		(at 320.04 45.72 0)
 		(effects
@@ -8965,6 +9078,16 @@
 			(justify left bottom)
 		)
 		(uuid "d4144ab3-e198-45d9-84cd-90e9c68d4ad9")
+	)
+	(label "VDD_EXT"
+		(at 177.8 139.7 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "f2921f01-6b77-49cf-bf4e-a7e8135ced84")
 	)
 	(label "USB_VBUS"
 		(at 320.04 30.48 0)
@@ -9936,17 +10059,6 @@
 				)
 			)
 		)
-		(property "MPN" "CL05A106MQ5NUNC"
-			(at 40.005 29.845 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2208231630_Samsung-Electro-Mechanics-CL05A106MQ5NUNC_C15525.pdf"
 			(at 40.005 29.845 0)
 			(hide yes)
@@ -9960,6 +10072,17 @@
 		)
 		(property "Description" ""
 			(at 40.005 29.845 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CL05A106MQ5NUNC"
+			(at 40.005 29.845 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10192,19 +10315,6 @@
 				(justify left)
 			)
 		)
-		(property "MPN" "SN74LVC2G06DCKR"
-			(at 73.66 254.635 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(italic yes)
-				)
-				(justify left)
-			)
-		)
 		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/sn74lvc2g06.pdf"
 			(at 68.58 252.73 0)
 			(hide yes)
@@ -10226,6 +10336,19 @@
 				(font
 					(size 1.27 1.27)
 				)
+			)
+		)
+		(property "MPN" "SN74LVC2G06DCKR"
+			(at 73.66 254.635 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+				(justify left)
 			)
 		)
 		(property "LCSC" "C105252"
@@ -10350,9 +10473,9 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "0f204f1f-2901-49ff-89bb-39c5945e57dc")
@@ -10464,17 +10587,6 @@
 				)
 			)
 		)
-		(property "MPN" "PA.26A"
-			(at 270.51 33.02 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
 		(property "Datasheet" "https://www.taoglas.com/datasheets/PA.26A.pdf"
 			(at 270.51 33.02 0)
 			(hide yes)
@@ -10493,6 +10605,17 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "PA.26A"
+			(at 270.51 33.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
 				)
 			)
 		)
@@ -10572,17 +10695,6 @@
 				)
 			)
 		)
-		(property "MPN" "0402WGF1001TCE"
-			(at 29.21 185.42 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2206010216_UNI-ROYAL-Uniroyal-Elec-0402WGF1001TCE_C11702.pdf"
 			(at 29.21 185.42 0)
 			(hide yes)
@@ -10596,6 +10708,17 @@
 		)
 		(property "Description" ""
 			(at 29.21 185.42 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0402WGF1001TCE"
+			(at 29.21 185.42 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10673,17 +10796,6 @@
 				)
 			)
 		)
-		(property "MPN" "B39162B8813P810"
-			(at 223.52 165.1 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "Datasheet" "https://media.digikey.com/pdf/Data%20Sheets/Epcos%20PDFs/B39162B8813P810.pdf"
 			(at 223.52 165.1 0)
 			(hide yes)
@@ -10697,6 +10809,17 @@
 		)
 		(property "Description" ""
 			(at 223.52 165.1 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "B39162B8813P810"
+			(at 223.52 165.1 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11014,17 +11137,6 @@
 				)
 			)
 		)
-		(property "MPN" "FRC0402F4322TS"
-			(at 50.8 267.97 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "Datasheet" "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2308241947_FOJAN-FRC0402F4322TS_C2906870.pdf"
 			(at 50.8 267.97 0)
 			(hide yes)
@@ -11038,6 +11150,17 @@
 		)
 		(property "Description" ""
 			(at 50.8 267.97 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "FRC0402F4322TS"
+			(at 50.8 267.97 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11116,17 +11239,6 @@
 				)
 			)
 		)
-		(property "MPN" "FRC0402F4322TS"
-			(at 50.8 250.19 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "Datasheet" "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2308241947_FOJAN-FRC0402F4322TS_C2906870.pdf"
 			(at 50.8 250.19 0)
 			(hide yes)
@@ -11140,6 +11252,17 @@
 		)
 		(property "Description" ""
 			(at 50.8 250.19 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "FRC0402F4322TS"
+			(at 50.8 250.19 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11174,7 +11297,6 @@
 			)
 		)
 	)
-
 	(symbol
 		(lib_id "Device:C_Small")
 		(at 379.095 160.02 180)
@@ -11219,17 +11341,6 @@
 				)
 			)
 		)
-		(property "MPN" "CL05A106MQ5NUNC"
-			(at 379.095 160.02 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2208231630_Samsung-Electro-Mechanics-CL05A106MQ5NUNC_C15525.pdf"
 			(at 379.095 160.02 0)
 			(hide yes)
@@ -11243,6 +11354,17 @@
 		)
 		(property "Description" ""
 			(at 379.095 160.02 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CL05A106MQ5NUNC"
+			(at 379.095 160.02 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11397,17 +11519,6 @@
 				)
 			)
 		)
-		(property "MPN" "CL05B104KB54PNC"
-			(at 347.98 160.02 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_Samsung-Electro-Mechanics-CL05B104KB54PNC_C307331.pdf"
 			(at 347.98 160.02 0)
 			(hide yes)
@@ -11421,6 +11532,17 @@
 		)
 		(property "Description" ""
 			(at 347.98 160.02 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CL05B104KB54PNC"
+			(at 347.98 160.02 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11461,9 +11583,9 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "24e3fa13-3e62-4806-9dff-9f7f85e005ba")
@@ -11610,14 +11732,91 @@
 		)
 	)
 	(symbol
-		(lib_id "Connector:TestPoint")
-		(at 334.01 38.1 270)
+		(lib_id "power:GND")
+		(at 378.46 194.31 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "33f77e1b-b1c1-5cb9-a438-917b7d0fae86")
+		(property "Reference" "#PWR0943"
+			(at 378.46 200.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 378.46 199.39 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 378.46 194.31 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 378.46 194.31 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 378.46 194.31 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "a841fe37-53f0-5cbb-a913-c5b24f0cc4be")
+		)
+		(instances
+			(project "main_board"
+				(path "/076a0aaa-1d30-43c3-9472-1077ab32d96d/2a0dc632-177d-4f5f-b409-6f7f822f397c"
+					(reference "#PWR0943")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 334.01 38.1 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files no)
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "343bf603-e27b-4be4-9f2e-6053873f2b5b")
@@ -11731,17 +11930,6 @@
 				)
 			)
 		)
-		(property "MPN" "0402WGF1002TCE"
-			(at 29.21 198.12 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2411221126_UNI-ROYAL-Uniroyal-Elec-0402WGF1002TCE_C25744.pdf"
 			(at 29.21 198.12 0)
 			(hide yes)
@@ -11755,6 +11943,17 @@
 		)
 		(property "Description" ""
 			(at 29.21 198.12 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0402WGF1002TCE"
+			(at 29.21 198.12 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11909,17 +12108,6 @@
 				)
 			)
 		)
-		(property "MPN" "CL05B104KB54PNC"
-			(at 50.165 29.845 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_Samsung-Electro-Mechanics-CL05B104KB54PNC_C307331.pdf"
 			(at 50.165 29.845 0)
 			(hide yes)
@@ -11933,6 +12121,17 @@
 		)
 		(property "Description" ""
 			(at 50.165 29.845 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CL05B104KB54PNC"
+			(at 50.165 29.845 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11973,9 +12172,9 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "3c27a143-c758-4ded-9ca0-dd7a77ce0459")
@@ -12166,17 +12365,6 @@
 				)
 			)
 		)
-		(property "MPN" "CL05A105KA5NQNC"
-			(at 100.33 218.44 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_Samsung-Electro-Mechanics-CL05A105KA5NQNC_C52923.pdf"
 			(at 100.33 218.44 0)
 			(hide yes)
@@ -12190,6 +12378,17 @@
 		)
 		(property "Description" ""
 			(at 100.33 218.44 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CL05A105KA5NQNC"
+			(at 100.33 218.44 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12422,8 +12621,9 @@
 				)
 			)
 		)
-		(property "Datasheet" "" (hide yes)
+		(property "Datasheet" ""
 			(at 187.96 38.1 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13065,17 +13265,6 @@
 				)
 			)
 		)
-		(property "MPN" "CL31A107MQHNNNE"
-			(at 60.96 29.845 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_Samsung-Electro-Mechanics-CL31A107MQHNNNE_C15008.pdf"
 			(at 60.96 29.845 0)
 			(hide yes)
@@ -13089,6 +13278,17 @@
 		)
 		(property "Description" ""
 			(at 60.96 29.845 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CL31A107MQHNNNE"
+			(at 60.96 29.845 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13167,17 +13367,6 @@
 				)
 			)
 		)
-		(property "MPN" "0402WGF4703TCE"
-			(at 331.47 107.95 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2206010100_UNI-ROYAL-Uniroyal-Elec-0402WGF4703TCE_C25790.pdf"
 			(at 331.47 107.95 0)
 			(hide yes)
@@ -13191,6 +13380,17 @@
 		)
 		(property "Description" ""
 			(at 331.47 107.95 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0402WGF4703TCE"
+			(at 331.47 107.95 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13269,17 +13469,6 @@
 				)
 			)
 		)
-		(property "MPN" "0402WGF1001TCE"
-			(at 29.21 172.72 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2206010216_UNI-ROYAL-Uniroyal-Elec-0402WGF1001TCE_C11702.pdf"
 			(at 29.21 172.72 0)
 			(hide yes)
@@ -13293,6 +13482,17 @@
 		)
 		(property "Description" ""
 			(at 29.21 172.72 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0402WGF1001TCE"
+			(at 29.21 172.72 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13372,17 +13572,6 @@
 				)
 			)
 		)
-		(property "MPN" "CL05A105KA5NQNC"
-			(at 102.87 175.26 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_Samsung-Electro-Mechanics-CL05A105KA5NQNC_C52923.pdf"
 			(at 102.87 175.26 0)
 			(hide yes)
@@ -13396,6 +13585,17 @@
 		)
 		(property "Description" ""
 			(at 102.87 175.26 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CL05A105KA5NQNC"
+			(at 102.87 175.26 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13553,17 +13753,6 @@
 				)
 			)
 		)
-		(property "MPN" "0402CG102J500NT"
-			(at 346.71 107.95 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "Datasheet" "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2304140030_FH--Guangdong-Fenghua-Advanced-Tech-0402CG102J500NT_C53547.pdf"
 			(at 346.71 107.95 0)
 			(hide yes)
@@ -13577,6 +13766,17 @@
 		)
 		(property "Description" ""
 			(at 346.71 107.95 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0402CG102J500NT"
+			(at 346.71 107.95 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13653,17 +13853,6 @@
 				)
 			)
 		)
-		(property "MPN" "0402WGF220JTCE"
-			(at 196.85 83.185 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2205311900_UNI-ROYAL-Uniroyal-Elec-0402WGF220JTCE_C25092.pdf"
 			(at 196.85 83.185 0)
 			(hide yes)
@@ -13677,6 +13866,17 @@
 		)
 		(property "Description" ""
 			(at 196.85 83.185 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0402WGF220JTCE"
+			(at 196.85 83.185 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13755,17 +13955,6 @@
 				)
 			)
 		)
-		(property "MPN" "CL05A106MQ5NUNC"
-			(at 109.22 257.81 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2208231630_Samsung-Electro-Mechanics-CL05A106MQ5NUNC_C15525.pdf"
 			(at 109.22 257.81 0)
 			(hide yes)
@@ -13779,6 +13968,17 @@
 		)
 		(property "Description" ""
 			(at 109.22 257.81 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CL05A106MQ5NUNC"
+			(at 109.22 257.81 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13855,17 +14055,6 @@
 				)
 			)
 		)
-		(property "MPN" "0402WGF220JTCE"
-			(at 196.85 88.265 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2205311900_UNI-ROYAL-Uniroyal-Elec-0402WGF220JTCE_C25092.pdf"
 			(at 196.85 88.265 0)
 			(hide yes)
@@ -13879,6 +14068,17 @@
 		)
 		(property "Description" ""
 			(at 196.85 88.265 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0402WGF220JTCE"
+			(at 196.85 88.265 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -14021,7 +14221,7 @@
 				)
 			)
 		)
-		(property "Footprint" "maxlibrary:Taoglas_PA26A_match_0402"
+		(property "Footprint" "maxlibrary:R_0402_1005Metric_Taoglas_PA26A_match"
 			(at 201.93 31.75 0)
 			(hide yes)
 			(show_name no)
@@ -14032,19 +14232,9 @@
 				)
 			)
 		)
-		(property "MPN" "0402WGF0000TCE"
+		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2206010216_UNI-ROYAL-Uniroyal-Elec-0402WGF0000TCE_C17168.pdf"
 			(at 201.93 31.75 0)
 			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2206010216_UNI-ROYAL-Uniroyal-Elec-0402WGF0000TCE_C17168.pdf" (hide yes)
-			(at 201.93 31.75 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -14060,6 +14250,17 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0402WGF0000TCE"
+			(at 201.93 31.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
 				)
 			)
 		)
@@ -14132,17 +14333,6 @@
 				)
 			)
 		)
-		(property "MPN" "GJM1555C1H430FB01D"
-			(at 158.75 162.56 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2412232005_Murata-Electronics-GJM1555C1H430FB01D_C415393.pdf"
 			(at 158.75 162.56 0)
 			(hide yes)
@@ -14156,6 +14346,17 @@
 		)
 		(property "Description" ""
 			(at 158.75 162.56 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "GJM1555C1H430FB01D"
+			(at 158.75 162.56 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -14232,17 +14433,6 @@
 				)
 			)
 		)
-		(property "MPN" "CGGBP.25.4.A.02"
-			(at 289.56 149.845 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
 		(property "Datasheet" "https://www.taoglas.com/datasheets/CGGBP.25.4.A.02.pdf"
 			(at 289.56 149.845 0)
 			(hide yes)
@@ -14261,6 +14451,17 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CGGBP.25.4.A.02"
+			(at 289.56 149.845 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
 				)
 			)
 		)
@@ -14484,17 +14685,6 @@
 				)
 			)
 		)
-		(property "MPN" "CL05A105KA5NQNC"
-			(at 96.52 193.04 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_Samsung-Electro-Mechanics-CL05A105KA5NQNC_C52923.pdf"
 			(at 96.52 193.04 0)
 			(hide yes)
@@ -14508,6 +14698,17 @@
 		)
 		(property "Description" ""
 			(at 96.52 193.04 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CL05A105KA5NQNC"
+			(at 96.52 193.04 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -14587,17 +14788,6 @@
 				)
 			)
 		)
-		(property "MPN" "TXB0108PWR"
-			(at 365.76 200.66 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/txb0108.pdf"
 			(at 365.76 184.15 0)
 			(hide yes)
@@ -14611,6 +14801,17 @@
 		)
 		(property "Description" ""
 			(at 365.76 181.61 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "TXB0108PWR"
+			(at 365.76 200.66 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -14743,18 +14944,6 @@
 				(justify bottom)
 			)
 		)
-		(property "MPN" "1042240820"
-			(at 147.32 88.9 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-			)
-		)
 		(property "Datasheet" "https://www.molex.com/en-us/products/part-detail/1042240820"
 			(at 147.32 88.9 0)
 			(hide yes)
@@ -14774,6 +14963,18 @@
 				(font
 					(size 1.27 1.27)
 				)
+			)
+		)
+		(property "MPN" "1042240820"
+			(at 147.32 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
 			)
 		)
 		(property "LCSC" "C585349"
@@ -14905,17 +15106,6 @@
 				)
 			)
 		)
-		(property "MPN" "0402WGF0000TCE"
-			(at 248.285 162.56 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2206010216_UNI-ROYAL-Uniroyal-Elec-0402WGF0000TCE_C17168.pdf"
 			(at 248.285 162.56 0)
 			(hide yes)
@@ -14929,6 +15119,17 @@
 		)
 		(property "Description" ""
 			(at 248.285 162.56 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0402WGF0000TCE"
+			(at 248.285 162.56 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -15198,9 +15399,9 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "95098df4-19da-439a-9a72-032d10fbf626")
@@ -15314,17 +15515,6 @@
 				)
 			)
 		)
-		(property "MPN" "CL05B104KB54PNC"
-			(at 210.82 100.33 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_Samsung-Electro-Mechanics-CL05B104KB54PNC_C307331.pdf"
 			(at 210.82 100.33 0)
 			(hide yes)
@@ -15338,6 +15528,17 @@
 		)
 		(property "Description" ""
 			(at 210.82 100.33 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CL05B104KB54PNC"
+			(at 210.82 100.33 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -15724,17 +15925,6 @@
 				)
 			)
 		)
-		(property "MPN" "ESD9B5.0ST5G"
-			(at 86.36 250.19 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "Datasheet" "https://www.onsemi.com/pdf/datasheet/esd9b-d.pdf"
 			(at 86.36 250.19 0)
 			(hide yes)
@@ -15748,6 +15938,17 @@
 		)
 		(property "Description" ""
 			(at 86.36 250.19 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "ESD9B5.0ST5G"
+			(at 86.36 250.19 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -15904,17 +16105,6 @@
 				)
 			)
 		)
-		(property "MPN" "ESD9L5.0ST5G"
-			(at 233.045 170.815 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "Datasheet" "https://www.onsemi.com/pdf/datasheet/esd9l-d.pdf"
 			(at 233.045 170.815 90)
 			(hide yes)
@@ -15928,6 +16118,17 @@
 		)
 		(property "Description" ""
 			(at 233.045 170.815 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "ESD9L5.0ST5G"
+			(at 233.045 170.815 90)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -16154,6 +16355,83 @@
 	)
 	(symbol
 		(lib_id "power:GND")
+		(at 353.06 194.31 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "afe8d22b-9562-5ec4-9ae1-0e0e5a7f7364")
+		(property "Reference" "#PWR0942"
+			(at 353.06 200.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 353.06 199.39 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 353.06 194.31 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 353.06 194.31 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 353.06 194.31 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "7ca1cda3-bd16-5b52-9958-9de7dca34fd5")
+		)
+		(instances
+			(project "main_board"
+				(path "/076a0aaa-1d30-43c3-9472-1077ab32d96d/2a0dc632-177d-4f5f-b409-6f7f822f397c"
+					(reference "#PWR0942")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
 		(at 257.81 41.91 0)
 		(unit 1)
 		(body_style 1)
@@ -16272,8 +16550,9 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2304140030_Murata-Electronics-LQG15WH8N7J02D_C1857871.pdf" (hide yes)
+		(property "Datasheet" "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2304140030_Murata-Electronics-LQG15WH8N7J02D_C1857871.pdf"
 			(at 224.79 38.1 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -16373,18 +16652,6 @@
 				(justify bottom)
 			)
 		)
-		(property "MPN" "A7672E-FASE"
-			(at 63.5 106.68 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-			)
-		)
 		(property "Datasheet" "https://www.rbtronic.com.ua/simcom/LTE/A7672/A7672X%20Series_Hardware_Design_V1.10%20%20.pdf"
 			(at 63.5 106.68 0)
 			(hide yes)
@@ -16405,6 +16672,18 @@
 				(font
 					(size 1.27 1.27)
 				)
+			)
+		)
+		(property "MPN" "A7672E-FASE"
+			(at 63.5 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
 			)
 		)
 		(property "MANUFACTURER" "SIMCom"
@@ -16856,17 +17135,6 @@
 				)
 			)
 		)
-		(property "MPN" "CL05A105KA5NQNC"
-			(at 177.8 144.145 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_Samsung-Electro-Mechanics-CL05A105KA5NQNC_C52923.pdf"
 			(at 177.8 144.145 0)
 			(hide yes)
@@ -16880,6 +17148,17 @@
 		)
 		(property "Description" ""
 			(at 177.8 144.145 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CL05A105KA5NQNC"
+			(at 177.8 144.145 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -16958,17 +17237,6 @@
 				)
 			)
 		)
-		(property "MPN" "CL31A107MQHNNNE"
-			(at 71.12 29.845 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_Samsung-Electro-Mechanics-CL31A107MQHNNNE_C15008.pdf"
 			(at 71.12 29.845 0)
 			(hide yes)
@@ -16982,6 +17250,17 @@
 		)
 		(property "Description" ""
 			(at 71.12 29.845 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CL31A107MQHNNNE"
+			(at 71.12 29.845 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -17136,17 +17415,6 @@
 				)
 			)
 		)
-		(property "MPN" "RC0402FR-072R2L"
-			(at 106.68 58.42 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "Datasheet" "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/1811141233_YAGEO-RC0402FR-072R2L_C327251.pdf"
 			(at 106.68 58.42 0)
 			(hide yes)
@@ -17160,6 +17428,17 @@
 		)
 		(property "Description" ""
 			(at 106.68 58.42 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "RC0402FR-072R2L"
+			(at 106.68 58.42 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -17316,17 +17595,6 @@
 				)
 			)
 		)
-		(property "MPN" "T520D477M006ATE025"
-			(at 81.28 29.845 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_KEMET-T520D477M006ATE025_C156460.pdf"
 			(at 81.28 29.845 0)
 			(hide yes)
@@ -17340,6 +17608,17 @@
 		)
 		(property "Description" ""
 			(at 81.28 29.845 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "T520D477M006ATE025"
+			(at 81.28 29.845 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -17570,18 +17849,6 @@
 				(justify bottom)
 			)
 		)
-		(property "MPN" "BGA 524N6 E6327"
-			(at 168.275 170.815 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-			)
-		)
 		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2005291333_Infineon-Technologies-BGA-524N6-E6327_C534158.pdf"
 			(at 182.88 162.56 0)
 			(hide yes)
@@ -17601,6 +17868,18 @@
 				(font
 					(size 1.27 1.27)
 				)
+			)
+		)
+		(property "MPN" "BGA 524N6 E6327"
+			(at 168.275 170.815 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
 			)
 		)
 		(property "LCSC" "C534158"
@@ -17647,9 +17926,9 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "d7c89b07-2a87-4c8a-8f58-b224d9fe229a")
@@ -17855,17 +18134,6 @@
 				)
 			)
 		)
-		(property "MPN" "0402WGF6803TCE"
-			(at 331.47 97.79 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2206010230_UNI-ROYAL-Uniroyal-Elec-0402WGF6803TCE_C4131.pdf"
 			(at 331.47 97.79 0)
 			(hide yes)
@@ -17879,6 +18147,17 @@
 		)
 		(property "Description" ""
 			(at 331.47 97.79 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0402WGF6803TCE"
+			(at 331.47 97.79 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -18035,18 +18314,6 @@
 				(justify left)
 			)
 		)
-		(property "MPN" "PESD5V0L5UY,115"
-			(at 193.04 102.87 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
 		(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/PESDXL5UF_V_Y.pdf"
 			(at 188.595 98.425 0)
 			(hide yes)
@@ -18066,6 +18333,18 @@
 				(font
 					(size 1.27 1.27)
 				)
+			)
+		)
+		(property "MPN" "PESD5V0L5UY,115"
+			(at 193.04 102.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
 			)
 		)
 		(property "LCSC" "C179747"
@@ -18149,17 +18428,6 @@
 				)
 			)
 		)
-		(property "MPN" "0402WGF0000TCE"
-			(at 266.065 162.56 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2206010216_UNI-ROYAL-Uniroyal-Elec-0402WGF0000TCE_C17168.pdf"
 			(at 266.065 162.56 0)
 			(hide yes)
@@ -18173,6 +18441,17 @@
 		)
 		(property "Description" ""
 			(at 266.065 162.56 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0402WGF0000TCE"
+			(at 266.065 162.56 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -18328,17 +18607,6 @@
 				)
 			)
 		)
-		(property "MPN" "ESD9B5.0ST5G"
-			(at 86.36 267.97 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "Datasheet" "https://www.onsemi.com/pdf/datasheet/esd9b-d.pdf"
 			(at 86.36 267.97 0)
 			(hide yes)
@@ -18352,6 +18620,17 @@
 		)
 		(property "Description" ""
 			(at 86.36 267.97 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "ESD9B5.0ST5G"
+			(at 86.36 267.97 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -18506,17 +18785,6 @@
 				)
 			)
 		)
-		(property "MPN" "LQW15AN8N2G80D"
-			(at 203.2 162.56 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "Datasheet" "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2304140030_Murata-Electronics-LQW15AN8N2G80D_C307610.pdf"
 			(at 203.2 162.56 0)
 			(hide yes)
@@ -18530,6 +18798,17 @@
 		)
 		(property "Description" ""
 			(at 203.2 162.56 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "LQW15AN8N2G80D"
+			(at 203.2 162.56 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -18834,17 +19113,6 @@
 				)
 			)
 		)
-		(property "MPN" "0402WGF220JTCE"
-			(at 196.85 90.805 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2205311900_UNI-ROYAL-Uniroyal-Elec-0402WGF220JTCE_C25092.pdf"
 			(at 196.85 90.805 0)
 			(hide yes)
@@ -18858,6 +19126,17 @@
 		)
 		(property "Description" ""
 			(at 196.85 90.805 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0402WGF220JTCE"
+			(at 196.85 90.805 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -18892,9 +19171,4 @@
 			)
 		)
 	)
-
-	(label "VDD_EXT" (at 177.8 139.7 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "f2921f01-6b77-49cf-bf4e-a7e8135ced84"))
-	(wire (pts (xy 182.88 156.21) (xy 176.53 156.21)) (stroke (width 0) (type default)) (uuid "5c438a5e-e43c-452e-a56d-020d02532f44"))
-	(label "GNSS_LNA_EN" (at 176.53 156.21 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "bb1edf5d-aaa6-48da-af2e-de9ab04a4349"))
-	(label "GNSS_LNA_EN" (at 29.21 195.58 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "01963f07-fc00-4697-b83d-cc171b7ad34e"))
 )

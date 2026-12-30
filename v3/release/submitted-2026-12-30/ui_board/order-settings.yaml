@@ -1,0 +1,17 @@
+manufacturer: JLCPCB
+stackup_id: JLC04101H-7628
+nominal_thickness_mm: 1.0
+controlled_impedance: null
+surface_finish: ENIG
+solder_mask: Green
+silkscreen: White
+outer_copper_oz: 1
+inner_copper_oz: 0.5
+via_process: plugged
+assembly: both
+exclude_dnp: true
+special_requirements:
+- Submitted for JLCPCB quotation on 2026-12-30. Five PCBs with three Standard PCBA assemblies.
+- Review the placement proof and via filling before fabrication. The quote uses plugged vias with tenting disabled.
+- Confirm the fill process for U3, U4 and U9 thermal pads including the 18 plated 0.20 mm holes.
+approved: false

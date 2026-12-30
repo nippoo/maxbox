@@ -98,16 +98,20 @@ impedance:
 order:
   manufacturer: JLCPCB
   stackup_id: JLC04161H-7628
-  nominal_thickness_mm: null
+  nominal_thickness_mm: 1.6
   controlled_impedance: null
   surface_finish: ENIG
   solder_mask: Green
   silkscreen: White
-  outer_copper_oz: null
-  inner_copper_oz: null
-  via_process: null
-  assembly: null
+  outer_copper_oz: 1
+  inner_copper_oz: 0.5
+  via_process: plugged
+  assembly: top
   exclude_dnp: true
-  special_requirements: []
+  special_requirements:
+  - Submitted for JLCPCB quotation on 2026-12-30. Five PCBs with three Standard PCBA assemblies.
+  - Review the placement proof and via filling before fabrication. The quote uses plugged vias with tenting disabled.
+  - Confirm flat nonconductive fill for the 24 AE3 anchor holes and review U5 and U10 pad vias. Leave J1 and AE4 lead holes open.
+  - Place the D17 cathode on grounded board pad 1. Confirm Q5 source and tab on ground.
   approved: false
 custom_rules_sha256: e63e702a9f2302a1fa42a3a4cfff906ecad1f9458749bbb509f31f7864fe4488

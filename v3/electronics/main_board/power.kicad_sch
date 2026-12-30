@@ -1563,6 +1563,12 @@
 		(uuid "2f787c3c-1959-4201-b609-f8c3948fbf52")
 	)
 	(junction
+		(at 43.18 90.17)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "33be0d2c-a64c-4b05-a6f9-af1ba9e0d6a9")
+	)
+	(junction
 		(at 102.235 125.73)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -1599,6 +1605,18 @@
 		(uuid "517ba530-b52a-4f39-b2f3-cb848492c358")
 	)
 	(junction
+		(at 30.48 82.55)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "5453961b-350a-4dd3-8222-514baef08313")
+	)
+	(junction
+		(at 43.18 118.11)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "5585ba92-018e-4408-aa5b-1c38564e9235")
+	)
+	(junction
 		(at 186.69 128.27)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -1609,6 +1627,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "5743e08c-ea59-40a7-aeb0-68800259a69b")
+	)
+	(junction
+		(at 59.055 90.17)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "584d2df9-0d65-449e-8015-a19ce59c7bdc")
 	)
 	(junction
 		(at 213.995 120.65)
@@ -1633,6 +1657,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "681fe49b-e174-4218-9c5a-6d8ec0179f37")
+	)
+	(junction
+		(at 43.18 125.73)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "713f06c9-9def-4475-bd37-dc1ffaee1468")
 	)
 	(junction
 		(at 224.155 128.27)
@@ -1725,6 +1755,12 @@
 		(uuid "a99ba52c-bf8e-46d8-b404-b105873fffff")
 	)
 	(junction
+		(at 43.18 82.55)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "aa712317-fd66-4d2f-b6af-fdd9d75d250e")
+	)
+	(junction
 		(at 178.435 85.09)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -1755,6 +1791,12 @@
 		(uuid "bec7d97a-c816-42a3-8d7b-7b160463844b")
 	)
 	(junction
+		(at 30.48 118.11)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "c4a52d69-1f9e-41ea-acf3-d02a7693e798")
+	)
+	(junction
 		(at 73.66 90.17)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -1765,6 +1807,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "cdddea5f-d9cb-4b7a-bd37-b2b31c9a62a1")
+	)
+	(junction
+		(at 58.42 125.73)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "d00af13c-b795-4490-85c5-c444f6c2f279")
 	)
 	(junction
 		(at 205.74 85.09)
@@ -1853,6 +1901,16 @@
 			(type default)
 		)
 		(uuid "0508a81f-3a71-4c5b-a25c-c39cb71ddba3")
+	)
+	(wire
+		(pts
+			(xy 43.18 90.17) (xy 59.055 90.17)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "05c239db-2c84-4e0f-8b2a-326cc11b8a29")
 	)
 	(wire
 		(pts
@@ -1976,6 +2034,16 @@
 	)
 	(wire
 		(pts
+			(xy 30.48 124.46) (xy 30.48 125.73)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1f25eab6-9ef0-4f55-a925-04f8a9393edc")
+	)
+	(wire
+		(pts
 			(xy 58.42 118.11) (xy 58.42 119.38)
 		)
 		(stroke
@@ -2024,7 +2092,6 @@
 		)
 		(uuid "2f05537c-5322-4f5a-aef0-79191d890bc4")
 	)
-
 	(wire
 		(pts
 			(xy 140.335 120.65) (xy 145.415 120.65)
@@ -2034,6 +2101,26 @@
 			(type default)
 		)
 		(uuid "32d2973b-4353-4e45-95fe-f987308a65db")
+	)
+	(wire
+		(pts
+			(xy 27.94 82.55) (xy 30.48 82.55)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "390633df-c8be-4ec5-976e-b640f83ec449")
+	)
+	(wire
+		(pts
+			(xy 30.48 118.11) (xy 43.18 118.11)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3a90dcc9-7caa-4ffb-a381-ddb3a905eb4b")
 	)
 	(wire
 		(pts
@@ -2065,7 +2152,6 @@
 		)
 		(uuid "3dcdd088-85da-4eec-b003-a329967b9e06")
 	)
-
 	(wire
 		(pts
 			(xy 146.05 85.09) (xy 156.21 85.09)
@@ -2205,6 +2291,16 @@
 			(type default)
 		)
 		(uuid "586e8438-53f7-4086-8598-8a43d42ea94e")
+	)
+	(wire
+		(pts
+			(xy 43.18 118.11) (xy 43.18 119.38)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5c6e2760-d5f9-484a-93e2-77eb1c011a60")
 	)
 	(wire
 		(pts
@@ -2548,6 +2644,16 @@
 	)
 	(wire
 		(pts
+			(xy 30.48 125.73) (xy 43.18 125.73)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "982ecba5-454f-4ebf-af04-96a3596bb5a0")
+	)
+	(wire
+		(pts
 			(xy 227.33 85.09) (xy 224.79 85.09)
 		)
 		(stroke
@@ -2655,6 +2761,26 @@
 			(type default)
 		)
 		(uuid "a9a1654d-3d1e-4456-b0b2-b346ac4f3838")
+	)
+	(wire
+		(pts
+			(xy 30.48 90.17) (xy 43.18 90.17)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "abce9b22-904f-4a35-b2f7-6726dc236c80")
+	)
+	(wire
+		(pts
+			(xy 27.94 118.11) (xy 30.48 118.11)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "af746f73-9007-4c9c-907a-c4f5c200c57a")
 	)
 	(wire
 		(pts
@@ -2768,6 +2894,36 @@
 	)
 	(wire
 		(pts
+			(xy 43.18 125.73) (xy 58.42 125.73)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c1645cf1-6c9f-4f64-9c79-f637ecf899ec")
+	)
+	(wire
+		(pts
+			(xy 30.48 82.55) (xy 30.48 83.82)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c1d74e71-667c-4eb6-b6d0-66e5fcc96aa0")
+	)
+	(wire
+		(pts
+			(xy 43.18 88.9) (xy 43.18 90.17)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c2cccfb6-b84a-43f6-af97-d3c19a6f1552")
+	)
+	(wire
+		(pts
 			(xy 117.475 123.19) (xy 117.475 118.11)
 		)
 		(stroke
@@ -2868,6 +3024,16 @@
 	)
 	(wire
 		(pts
+			(xy 43.18 124.46) (xy 43.18 125.73)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d036341e-153e-43a3-821e-64706c1082d0")
+	)
+	(wire
+		(pts
 			(xy 120.65 92.71) (xy 116.84 92.71)
 		)
 		(stroke
@@ -2875,6 +3041,16 @@
 			(type default)
 		)
 		(uuid "d1ba2285-cb10-4782-bf71-bc88b4a978aa")
+	)
+	(wire
+		(pts
+			(xy 30.48 88.9) (xy 30.48 90.17)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d8036fdb-fd92-49f3-ab80-e1112ffd9bfc")
 	)
 	(wire
 		(pts
@@ -2888,6 +3064,16 @@
 	)
 	(wire
 		(pts
+			(xy 43.18 118.11) (xy 58.42 118.11)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "dc482d27-33b4-4d5a-b9b5-76d20f7f93fe")
+	)
+	(wire
+		(pts
 			(xy 195.58 120.65) (xy 195.58 121.92)
 		)
 		(stroke
@@ -2895,6 +3081,16 @@
 			(type default)
 		)
 		(uuid "dc572130-8e91-43b2-b903-f6181711bc17")
+	)
+	(wire
+		(pts
+			(xy 30.48 118.11) (xy 30.48 119.38)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ddf19235-9c8b-4953-833e-563a0d929ac0")
 	)
 	(wire
 		(pts
@@ -2945,6 +3141,16 @@
 			(type default)
 		)
 		(uuid "e5a23966-e520-4d9f-b729-23b2dc19d4f8")
+	)
+	(wire
+		(pts
+			(xy 43.18 82.55) (xy 59.055 82.55)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e63622b7-6aa1-4581-8935-4e96851aab97")
 	)
 	(wire
 		(pts
@@ -3096,6 +3302,26 @@
 		)
 		(uuid "fb4bf680-5424-43d2-b188-5d88b11f3bd0")
 	)
+	(wire
+		(pts
+			(xy 43.18 82.55) (xy 43.18 83.82)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ffe81596-90f5-4c84-9e95-3c2b45d173ef")
+	)
+	(wire
+		(pts
+			(xy 30.48 82.55) (xy 43.18 82.55)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ffeca261-07d7-46ef-bf95-9f1bd5acf5fc")
+	)
 	(symbol
 		(lib_id "maxlibrary:LMR33630CQRNXRQ1")
 		(at 130.81 87.63 0)
@@ -3138,17 +3364,6 @@
 				)
 			)
 		)
-		(property "MPN" "LMR33630CQRNXRQ1"
-			(at 130.81 107.95 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/lmr33630-q1.pdf"
 			(at 130.81 90.17 0)
 			(hide yes)
@@ -3162,6 +3377,17 @@
 		)
 		(property "Description" ""
 			(at 130.81 87.63 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "LMR33630CQRNXRQ1"
+			(at 130.81 107.95 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3248,7 +3474,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "100n 50V"
+		(property "Value" "100n"
 			(at 89.9668 87.503 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3260,17 +3486,6 @@
 			)
 		)
 		(property "Footprint" "maxlibrary:C_0402_1005Metric"
-			(at 87.63 86.36 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "CL05B104KB54PNC"
 			(at 87.63 86.36 0)
 			(hide yes)
 			(show_name no)
@@ -3302,7 +3517,29 @@
 				)
 			)
 		)
+		(property "MPN" "CL05B104KB54PNC"
+			(at 87.63 86.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "LCSC" "C307331"
+			(at 87.63 86.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Voltage" "50V"
 			(at 87.63 86.36 0)
 			(hide yes)
 			(show_name no)
@@ -3448,17 +3685,6 @@
 				)
 			)
 		)
-		(property "MPN" "CL05A105KA5NQNC"
-			(at 116.84 97.79 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_Samsung-Electro-Mechanics-CL05A105KA5NQNC_C52923.pdf"
 			(at 116.84 97.79 0)
 			(hide yes)
@@ -3472,6 +3698,17 @@
 		)
 		(property "Description" ""
 			(at 116.84 97.79 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CL05A105KA5NQNC"
+			(at 116.84 97.79 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3624,17 +3861,6 @@
 				)
 			)
 		)
-		(property "MPN" "FTC252012S1R5MBCA"
-			(at 158.75 85.09 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "Datasheet" "https://atta.szlcsc.com/upload/public/pdf/source/20240918/5AD8A1A0D9C2859F32750FF2CC514AFA.pdf"
 			(at 158.75 85.09 0)
 			(hide yes)
@@ -3648,6 +3874,17 @@
 		)
 		(property "Description" ""
 			(at 158.75 85.09 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "FTC252012S1R5MBCA"
+			(at 158.75 85.09 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3726,17 +3963,6 @@
 				)
 			)
 		)
-		(property "MPN" "0402WGF1003TCE"
-			(at 165.735 88.9 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2206010100_UNI-ROYAL-Uniroyal-Elec-0402WGF1003TCE_C25741.pdf"
 			(at 165.735 88.9 0)
 			(hide yes)
@@ -3750,6 +3976,17 @@
 		)
 		(property "Description" ""
 			(at 165.735 88.9 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0402WGF1003TCE"
+			(at 165.735 88.9 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3828,17 +4065,6 @@
 				)
 			)
 		)
-		(property "MPN" "FRC0402F4322TS"
-			(at 165.735 96.52 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "Datasheet" "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2308241947_FOJAN-FRC0402F4322TS_C2906870.pdf"
 			(at 165.735 96.52 0)
 			(hide yes)
@@ -3852,6 +4078,17 @@
 		)
 		(property "Description" ""
 			(at 165.735 96.52 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "FRC0402F4322TS"
+			(at 165.735 96.52 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4082,17 +4319,6 @@
 				)
 			)
 		)
-		(property "MPN" "CL21A226MAQNNNE"
-			(at 178.435 88.9 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_Samsung-Electro-Mechanics-CL21A226MAQNNNE_C45783.pdf"
 			(at 178.435 88.9 0)
 			(hide yes)
@@ -4106,6 +4332,17 @@
 		)
 		(property "Description" ""
 			(at 178.435 88.9 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CL21A226MAQNNNE"
+			(at 178.435 88.9 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4184,17 +4421,6 @@
 				)
 			)
 		)
-		(property "MPN" "CL21A226MAQNNNE"
-			(at 187.325 88.9 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_Samsung-Electro-Mechanics-CL21A226MAQNNNE_C45783.pdf"
 			(at 187.325 88.9 0)
 			(hide yes)
@@ -4208,6 +4434,17 @@
 		)
 		(property "Description" ""
 			(at 187.325 88.9 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CL21A226MAQNNNE"
+			(at 187.325 88.9 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4264,7 +4501,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "100n 50V"
+		(property "Value" "100n"
 			(at 105.2068 87.503 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4276,17 +4513,6 @@
 			)
 		)
 		(property "Footprint" "maxlibrary:C_0402_1005Metric"
-			(at 102.87 86.36 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "CL05B104KB54PNC"
 			(at 102.87 86.36 0)
 			(hide yes)
 			(show_name no)
@@ -4318,7 +4544,29 @@
 				)
 			)
 		)
+		(property "MPN" "CL05B104KB54PNC"
+			(at 102.87 86.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "LCSC" "C307331"
+			(at 102.87 86.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Voltage" "50V"
 			(at 102.87 86.36 0)
 			(hide yes)
 			(show_name no)
@@ -4388,17 +4636,6 @@
 				)
 			)
 		)
-		(property "MPN" "GDK107BBJ475KA-T"
-			(at 73.66 86.36 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "Datasheet" "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2304140030_Taiyo-Yuden-GDK107BBJ475KA-T_C841052.pdf"
 			(at 73.66 86.36 0)
 			(hide yes)
@@ -4412,6 +4649,17 @@
 		)
 		(property "Description" ""
 			(at 73.66 86.36 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "GDK107BBJ475KA-T"
+			(at 73.66 86.36 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4490,17 +4738,6 @@
 				)
 			)
 		)
-		(property "MPN" "CL05B104KB54PNC"
-			(at 146.05 81.28 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_Samsung-Electro-Mechanics-CL05B104KB54PNC_C307331.pdf"
 			(at 146.05 81.28 0)
 			(hide yes)
@@ -4514,6 +4751,17 @@
 		)
 		(property "Description" ""
 			(at 146.05 81.28 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CL05B104KB54PNC"
+			(at 146.05 81.28 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4592,17 +4840,6 @@
 				)
 			)
 		)
-		(property "MPN" "CL05B104KB54PNC"
-			(at 214.63 88.9 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_Samsung-Electro-Mechanics-CL05B104KB54PNC_C307331.pdf"
 			(at 214.63 88.9 0)
 			(hide yes)
@@ -4616,6 +4853,17 @@
 		)
 		(property "Description" ""
 			(at 214.63 88.9 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CL05B104KB54PNC"
+			(at 214.63 88.9 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4748,7 +4996,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "100n 50V"
+		(property "Value" "100n"
 			(at 89.3318 123.063 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4760,17 +5008,6 @@
 			)
 		)
 		(property "Footprint" "maxlibrary:C_0402_1005Metric"
-			(at 86.995 121.92 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "CL05B104KB54PNC"
 			(at 86.995 121.92 0)
 			(hide yes)
 			(show_name no)
@@ -4802,7 +5039,29 @@
 				)
 			)
 		)
+		(property "MPN" "CL05B104KB54PNC"
+			(at 86.995 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "LCSC" "C307331"
+			(at 86.995 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Voltage" "50V"
 			(at 86.995 121.92 0)
 			(hide yes)
 			(show_name no)
@@ -4872,17 +5131,6 @@
 				)
 			)
 		)
-		(property "MPN" "CL21A226MAQNNNE"
-			(at 196.215 88.9 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_Samsung-Electro-Mechanics-CL21A226MAQNNNE_C45783.pdf"
 			(at 196.215 88.9 0)
 			(hide yes)
@@ -4896,6 +5144,17 @@
 		)
 		(property "Description" ""
 			(at 196.215 88.9 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CL21A226MAQNNNE"
+			(at 196.215 88.9 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5050,17 +5309,6 @@
 				)
 			)
 		)
-		(property "MPN" "CL21A226MAQNNNE"
-			(at 186.69 124.46 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_Samsung-Electro-Mechanics-CL21A226MAQNNNE_C45783.pdf"
 			(at 186.69 124.46 0)
 			(hide yes)
@@ -5074,6 +5322,17 @@
 		)
 		(property "Description" ""
 			(at 186.69 124.46 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CL21A226MAQNNNE"
+			(at 186.69 124.46 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5152,17 +5411,6 @@
 				)
 			)
 		)
-		(property "MPN" "GDK107BBJ475KA-T"
-			(at 73.025 121.92 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "Datasheet" "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2304140030_Taiyo-Yuden-GDK107BBJ475KA-T_C841052.pdf"
 			(at 73.025 121.92 0)
 			(hide yes)
@@ -5176,6 +5424,17 @@
 		)
 		(property "Description" ""
 			(at 73.025 121.92 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "GDK107BBJ475KA-T"
+			(at 73.025 121.92 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5205,6 +5464,108 @@
 			(project "main_board"
 				(path "/076a0aaa-1d30-43c3-9472-1077ab32d96d/2988a8ae-f2b9-493d-9b4c-2dc93a2dd9db"
 					(reference "C15")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C_Small")
+		(at 43.18 121.92 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "1561af00-926f-4dd3-aab2-3a8a750a6c03")
+		(property "Reference" "C143"
+			(at 45.5168 120.752 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "22u 35V"
+			(at 45.5168 123.063 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_1210_3225Metric"
+			(at 43.18 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://mm.digikey.com/Volume0/opasdata/d220001/medias/docus/2556/GMK325BJ226MM-P_SS.pdf"
+			(at 43.18 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 43.18 121.92 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "GMK325BJ226MM-P"
+			(at 43.18 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C778721"
+			(at 43.18 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "09b081a3-84bd-45d1-a6fc-3f512f389f10")
+		)
+		(pin "2"
+			(uuid "054f70b8-5a15-4090-b543-65db40f2de1b")
+		)
+		(instances
+			(project "main_board"
+				(path "/076a0aaa-1d30-43c3-9472-1077ab32d96d/2988a8ae-f2b9-493d-9b4c-2dc93a2dd9db"
+					(reference "C143")
 					(unit 1)
 				)
 			)
@@ -5254,17 +5615,6 @@
 				)
 			)
 		)
-		(property "MPN" "CL05A105KA5NQNC"
-			(at 116.205 133.35 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_Samsung-Electro-Mechanics-CL05A105KA5NQNC_C52923.pdf"
 			(at 116.205 133.35 0)
 			(hide yes)
@@ -5278,6 +5628,17 @@
 		)
 		(property "Description" ""
 			(at 116.205 133.35 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CL05A105KA5NQNC"
+			(at 116.205 133.35 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5356,17 +5717,6 @@
 				)
 			)
 		)
-		(property "MPN" "FRC0402F3572TS"
-			(at 165.1 132.08 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "Datasheet" "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2308241947_FOJAN-FRC0402F3572TS_C2998133.pdf"
 			(at 165.1 132.08 0)
 			(hide yes)
@@ -5380,6 +5730,17 @@
 		)
 		(property "Description" ""
 			(at 165.1 132.08 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "FRC0402F3572TS"
+			(at 165.1 132.08 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5458,17 +5819,6 @@
 				)
 			)
 		)
-		(property "MPN" "CL05B104KB54PNC"
-			(at 224.79 88.9 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_Samsung-Electro-Mechanics-CL05B104KB54PNC_C307331.pdf"
 			(at 224.79 88.9 0)
 			(hide yes)
@@ -5482,6 +5832,17 @@
 		)
 		(property "Description" ""
 			(at 224.79 88.9 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CL05B104KB54PNC"
+			(at 224.79 88.9 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5788,17 +6149,6 @@
 				)
 			)
 		)
-		(property "MPN" "CL21A226MAQNNNE"
-			(at 195.58 124.46 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_Samsung-Electro-Mechanics-CL21A226MAQNNNE_C45783.pdf"
 			(at 195.58 124.46 0)
 			(hide yes)
@@ -5812,6 +6162,17 @@
 		)
 		(property "Description" ""
 			(at 195.58 124.46 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CL21A226MAQNNNE"
+			(at 195.58 124.46 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6042,17 +6403,6 @@
 				)
 			)
 		)
-		(property "MPN" "CL05B104KB54PNC"
-			(at 224.155 124.46 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_Samsung-Electro-Mechanics-CL05B104KB54PNC_C307331.pdf"
 			(at 224.155 124.46 0)
 			(hide yes)
@@ -6066,6 +6416,17 @@
 		)
 		(property "Description" ""
 			(at 224.155 124.46 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CL05B104KB54PNC"
+			(at 224.155 124.46 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6095,6 +6456,108 @@
 			(project "main_board"
 				(path "/076a0aaa-1d30-43c3-9472-1077ab32d96d/2988a8ae-f2b9-493d-9b4c-2dc93a2dd9db"
 					(reference "C23")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C_Small")
+		(at 43.18 86.36 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "6f9e11e6-70f6-4daa-a736-ee2457af7cb5")
+		(property "Reference" "C141"
+			(at 45.5168 85.1916 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "22u 35V"
+			(at 45.5168 87.503 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_1210_3225Metric"
+			(at 43.18 86.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://mm.digikey.com/Volume0/opasdata/d220001/medias/docus/2556/GMK325BJ226MM-P_SS.pdf"
+			(at 43.18 86.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 43.18 86.36 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "GMK325BJ226MM-P"
+			(at 43.18 86.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C778721"
+			(at 43.18 86.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "996b3f75-4dbb-4e3c-ac70-1ce3a590d7f5")
+		)
+		(pin "2"
+			(uuid "da21e1f1-eeb6-4e92-8e50-f1569919ff58")
+		)
+		(instances
+			(project "main_board"
+				(path "/076a0aaa-1d30-43c3-9472-1077ab32d96d/2988a8ae-f2b9-493d-9b4c-2dc93a2dd9db"
+					(reference "C141")
 					(unit 1)
 				)
 			)
@@ -6218,8 +6681,9 @@
 				)
 			)
 		)
-		(property "Datasheet" "" (hide yes)
+		(property "Datasheet" ""
 			(at 35.56 156.21 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6435,7 +6899,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "100n 50V"
+		(property "Value" "100n"
 			(at 104.5718 123.063 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6447,17 +6911,6 @@
 			)
 		)
 		(property "Footprint" "maxlibrary:C_0402_1005Metric"
-			(at 102.235 121.92 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "CL05B104KB54PNC"
 			(at 102.235 121.92 0)
 			(hide yes)
 			(show_name no)
@@ -6489,7 +6942,29 @@
 				)
 			)
 		)
+		(property "MPN" "CL05B104KB54PNC"
+			(at 102.235 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "LCSC" "C307331"
+			(at 102.235 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Voltage" "50V"
 			(at 102.235 121.92 0)
 			(hide yes)
 			(show_name no)
@@ -6510,6 +6985,108 @@
 			(project "main_board"
 				(path "/076a0aaa-1d30-43c3-9472-1077ab32d96d/2988a8ae-f2b9-493d-9b4c-2dc93a2dd9db"
 					(reference "C17")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C_Small")
+		(at 30.48 121.92 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "a50b9eac-f0e3-4722-8bb0-4edca0ca138f")
+		(property "Reference" "C142"
+			(at 32.8168 120.752 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "22u 35V"
+			(at 32.8168 123.063 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_1210_3225Metric"
+			(at 30.48 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://mm.digikey.com/Volume0/opasdata/d220001/medias/docus/2556/GMK325BJ226MM-P_SS.pdf"
+			(at 30.48 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 30.48 121.92 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "GMK325BJ226MM-P"
+			(at 30.48 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C778721"
+			(at 30.48 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "ffa0408a-a10d-4013-aae3-6b017e46fb6d")
+		)
+		(pin "2"
+			(uuid "a6d34c42-7468-4265-bad4-d40f09aa895b")
+		)
+		(instances
+			(project "main_board"
+				(path "/076a0aaa-1d30-43c3-9472-1077ab32d96d/2988a8ae-f2b9-493d-9b4c-2dc93a2dd9db"
+					(reference "C142")
 					(unit 1)
 				)
 			)
@@ -6560,17 +7137,6 @@
 				)
 			)
 		)
-		(property "MPN" "BLM21PG300SN1D"
-			(at 224.917 116.84 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_Murata-Electronics-BLM21PG300SN1D_C16903.pdf"
 			(at 226.695 116.84 0)
 			(hide yes)
@@ -6584,6 +7150,17 @@
 		)
 		(property "Description" ""
 			(at 226.695 116.84 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "BLM21PG300SN1D"
+			(at 224.917 116.84 90)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6660,17 +7237,6 @@
 				)
 			)
 		)
-		(property "MPN" "LMR33630CQRNXRQ1"
-			(at 130.175 143.51 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/lmr33630-q1.pdf"
 			(at 130.175 125.73 0)
 			(hide yes)
@@ -6684,6 +7250,17 @@
 		)
 		(property "Description" ""
 			(at 130.175 123.19 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "LMR33630CQRNXRQ1"
+			(at 130.175 143.51 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6792,17 +7369,6 @@
 				)
 			)
 		)
-		(property "MPN" "GDK107BBJ475KA-T"
-			(at 58.42 121.92 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "Datasheet" "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2304140030_Taiyo-Yuden-GDK107BBJ475KA-T_C841052.pdf"
 			(at 58.42 121.92 0)
 			(hide yes)
@@ -6816,6 +7382,17 @@
 		)
 		(property "Description" ""
 			(at 58.42 121.92 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "GDK107BBJ475KA-T"
+			(at 58.42 121.92 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6894,17 +7471,6 @@
 				)
 			)
 		)
-		(property "MPN" "CL05B104KB54PNC"
-			(at 213.995 124.46 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_Samsung-Electro-Mechanics-CL05B104KB54PNC_C307331.pdf"
 			(at 213.995 124.46 0)
 			(hide yes)
@@ -6918,6 +7484,17 @@
 		)
 		(property "Description" ""
 			(at 213.995 124.46 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CL05B104KB54PNC"
+			(at 213.995 124.46 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6994,17 +7571,6 @@
 				)
 			)
 		)
-		(property "MPN" "FTC252012S1R5MBCA"
-			(at 158.115 120.65 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "Datasheet" "https://atta.szlcsc.com/upload/public/pdf/source/20240918/5AD8A1A0D9C2859F32750FF2CC514AFA.pdf"
 			(at 158.115 120.65 0)
 			(hide yes)
@@ -7018,6 +7584,17 @@
 		)
 		(property "Description" ""
 			(at 158.115 120.65 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "FTC252012S1R5MBCA"
+			(at 158.115 120.65 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7047,6 +7624,108 @@
 			(project "main_board"
 				(path "/076a0aaa-1d30-43c3-9472-1077ab32d96d/2988a8ae-f2b9-493d-9b4c-2dc93a2dd9db"
 					(reference "L2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C_Small")
+		(at 30.48 86.36 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "cfa9960d-7ea7-46ca-82cf-07516f1badae")
+		(property "Reference" "C140"
+			(at 32.8168 85.1916 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "22u 35V"
+			(at 32.8168 87.503 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_1210_3225Metric"
+			(at 30.48 86.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://mm.digikey.com/Volume0/opasdata/d220001/medias/docus/2556/GMK325BJ226MM-P_SS.pdf"
+			(at 30.48 86.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 30.48 86.36 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "GMK325BJ226MM-P"
+			(at 30.48 86.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C778721"
+			(at 30.48 86.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "9f90468a-962f-47e7-823a-a71e25c8f885")
+		)
+		(pin "2"
+			(uuid "e3d068f9-2749-466c-8681-8d70cfd6120c")
+		)
+		(instances
+			(project "main_board"
+				(path "/076a0aaa-1d30-43c3-9472-1077ab32d96d/2988a8ae-f2b9-493d-9b4c-2dc93a2dd9db"
+					(reference "C140")
 					(unit 1)
 				)
 			)
@@ -7170,8 +7849,9 @@
 				)
 			)
 		)
-		(property "Datasheet" "" (hide yes)
+		(property "Datasheet" ""
 			(at 109.22 156.21 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7257,17 +7937,6 @@
 				)
 			)
 		)
-		(property "MPN" "GDK107BBJ475KA-T"
-			(at 59.055 86.36 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "Datasheet" "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2304140030_Taiyo-Yuden-GDK107BBJ475KA-T_C841052.pdf"
 			(at 59.055 86.36 0)
 			(hide yes)
@@ -7281,6 +7950,17 @@
 		)
 		(property "Description" ""
 			(at 59.055 86.36 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "GDK107BBJ475KA-T"
+			(at 59.055 86.36 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7511,17 +8191,6 @@
 				)
 			)
 		)
-		(property "MPN" "CL05B104KB54PNC"
-			(at 145.415 116.84 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_Samsung-Electro-Mechanics-CL05B104KB54PNC_C307331.pdf"
 			(at 145.415 116.84 0)
 			(hide yes)
@@ -7535,6 +8204,17 @@
 		)
 		(property "Description" ""
 			(at 145.415 116.84 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CL05B104KB54PNC"
+			(at 145.415 116.84 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7613,17 +8293,6 @@
 				)
 			)
 		)
-		(property "MPN" "CL21A226MAQNNNE"
-			(at 205.105 124.46 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_Samsung-Electro-Mechanics-CL21A226MAQNNNE_C45783.pdf"
 			(at 205.105 124.46 0)
 			(hide yes)
@@ -7637,6 +8306,17 @@
 		)
 		(property "Description" ""
 			(at 205.105 124.46 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CL21A226MAQNNNE"
+			(at 205.105 124.46 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7715,17 +8395,6 @@
 				)
 			)
 		)
-		(property "MPN" "CL21A226MAQNNNE"
-			(at 177.8 124.46 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_Samsung-Electro-Mechanics-CL21A226MAQNNNE_C45783.pdf"
 			(at 177.8 124.46 0)
 			(hide yes)
@@ -7739,6 +8408,17 @@
 		)
 		(property "Description" ""
 			(at 177.8 124.46 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CL21A226MAQNNNE"
+			(at 177.8 124.46 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7893,17 +8573,6 @@
 				)
 			)
 		)
-		(property "MPN" "0402WGF1003TCE"
-			(at 165.1 124.46 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2206010100_UNI-ROYAL-Uniroyal-Elec-0402WGF1003TCE_C25741.pdf"
 			(at 165.1 124.46 0)
 			(hide yes)
@@ -7917,6 +8586,17 @@
 		)
 		(property "Description" ""
 			(at 165.1 124.46 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0402WGF1003TCE"
+			(at 165.1 124.46 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8071,17 +8751,6 @@
 				)
 			)
 		)
-		(property "MPN" "CL21A226MAQNNNE"
-			(at 205.74 88.9 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_Samsung-Electro-Mechanics-CL21A226MAQNNNE_C45783.pdf"
 			(at 205.74 88.9 0)
 			(hide yes)
@@ -8095,6 +8764,17 @@
 		)
 		(property "Description" ""
 			(at 205.74 88.9 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CL21A226MAQNNNE"
+			(at 205.74 88.9 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8129,439 +8809,4 @@
 			)
 		)
 	)
-
-	(wire (pts (xy 27.94 82.55) (xy 30.48 82.55)) (stroke (width 0) (type default)) (uuid "390633df-c8be-4ec5-976e-b640f83ec449"))
-	(wire (pts (xy 30.48 82.55) (xy 43.18 82.55)) (stroke (width 0) (type default)) (uuid "ffeca261-07d7-46ef-bf95-9f1bd5acf5fc"))
-	(wire (pts (xy 43.18 82.55) (xy 59.055 82.55)) (stroke (width 0) (type default)) (uuid "e63622b7-6aa1-4581-8935-4e96851aab97"))
-	(wire (pts (xy 30.48 90.17) (xy 43.18 90.17)) (stroke (width 0) (type default)) (uuid "abce9b22-904f-4a35-b2f7-6726dc236c80"))
-	(wire (pts (xy 43.18 90.17) (xy 59.055 90.17)) (stroke (width 0) (type default)) (uuid "05c239db-2c84-4e0f-8b2a-326cc11b8a29"))
-	(junction (at 59.055 90.17) (diameter 0) (color 0 0 0 0) (uuid "584d2df9-0d65-449e-8015-a19ce59c7bdc"))
-	(junction (at 30.48 82.55) (diameter 0) (color 0 0 0 0) (uuid "5453961b-350a-4dd3-8222-514baef08313"))
-	(junction (at 43.18 82.55) (diameter 0) (color 0 0 0 0) (uuid "aa712317-fd66-4d2f-b6af-fdd9d75d250e"))
-	(junction (at 43.18 90.17) (diameter 0) (color 0 0 0 0) (uuid "33be0d2c-a64c-4b05-a6f9-af1ba9e0d6a9"))
-	(symbol
-		(lib_id "Device:C_Small")
-		(at 30.48 86.36 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "cfa9960d-7ea7-46ca-82cf-07516f1badae")
-		(property "Reference" "C140"
-			(at 32.8168 85.1916 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "22u 35V"
-			(at 32.8168 87.503 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Capacitor_SMD:C_1210_3225Metric"
-			(at 30.48 86.36 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "GMK325BJ226MM-P"
-			(at 30.48 86.36 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://mm.digikey.com/Volume0/opasdata/d220001/medias/docus/2556/GMK325BJ226MM-P_SS.pdf"
-			(at 30.48 86.36 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 30.48 86.36 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" "C778721"
-			(at 30.48 86.36 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "9f90468a-962f-47e7-823a-a71e25c8f885")
-		)
-		(pin "2"
-			(uuid "e3d068f9-2749-466c-8681-8d70cfd6120c")
-		)
-		(instances
-			(project "main_board"
-				(path "/076a0aaa-1d30-43c3-9472-1077ab32d96d/2988a8ae-f2b9-493d-9b4c-2dc93a2dd9db"
-					(reference "C140")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(wire (pts (xy 30.48 82.55) (xy 30.48 83.82)) (stroke (width 0) (type default)) (uuid "c1d74e71-667c-4eb6-b6d0-66e5fcc96aa0"))
-	(wire (pts (xy 30.48 88.9) (xy 30.48 90.17)) (stroke (width 0) (type default)) (uuid "d8036fdb-fd92-49f3-ab80-e1112ffd9bfc"))
-	(symbol
-		(lib_id "Device:C_Small")
-		(at 43.18 86.36 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "6f9e11e6-70f6-4daa-a736-ee2457af7cb5")
-		(property "Reference" "C141"
-			(at 45.5168 85.1916 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "22u 35V"
-			(at 45.5168 87.503 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Capacitor_SMD:C_1210_3225Metric"
-			(at 43.18 86.36 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "GMK325BJ226MM-P"
-			(at 43.18 86.36 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://mm.digikey.com/Volume0/opasdata/d220001/medias/docus/2556/GMK325BJ226MM-P_SS.pdf"
-			(at 43.18 86.36 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 43.18 86.36 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" "C778721"
-			(at 43.18 86.36 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "996b3f75-4dbb-4e3c-ac70-1ce3a590d7f5")
-		)
-		(pin "2"
-			(uuid "da21e1f1-eeb6-4e92-8e50-f1569919ff58")
-		)
-		(instances
-			(project "main_board"
-				(path "/076a0aaa-1d30-43c3-9472-1077ab32d96d/2988a8ae-f2b9-493d-9b4c-2dc93a2dd9db"
-					(reference "C141")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(wire (pts (xy 43.18 82.55) (xy 43.18 83.82)) (stroke (width 0) (type default)) (uuid "ffe81596-90f5-4c84-9e95-3c2b45d173ef"))
-	(wire (pts (xy 43.18 88.9) (xy 43.18 90.17)) (stroke (width 0) (type default)) (uuid "c2cccfb6-b84a-43f6-af97-d3c19a6f1552"))
-	(wire (pts (xy 27.94 118.11) (xy 30.48 118.11)) (stroke (width 0) (type default)) (uuid "af746f73-9007-4c9c-907a-c4f5c200c57a"))
-	(wire (pts (xy 30.48 118.11) (xy 43.18 118.11)) (stroke (width 0) (type default)) (uuid "3a90dcc9-7caa-4ffb-a381-ddb3a905eb4b"))
-	(wire (pts (xy 43.18 118.11) (xy 58.42 118.11)) (stroke (width 0) (type default)) (uuid "dc482d27-33b4-4d5a-b9b5-76d20f7f93fe"))
-	(wire (pts (xy 30.48 125.73) (xy 43.18 125.73)) (stroke (width 0) (type default)) (uuid "982ecba5-454f-4ebf-af04-96a3596bb5a0"))
-	(wire (pts (xy 43.18 125.73) (xy 58.42 125.73)) (stroke (width 0) (type default)) (uuid "c1645cf1-6c9f-4f64-9c79-f637ecf899ec"))
-	(junction (at 58.42 125.73) (diameter 0) (color 0 0 0 0) (uuid "d00af13c-b795-4490-85c5-c444f6c2f279"))
-	(junction (at 30.48 118.11) (diameter 0) (color 0 0 0 0) (uuid "c4a52d69-1f9e-41ea-acf3-d02a7693e798"))
-	(junction (at 43.18 118.11) (diameter 0) (color 0 0 0 0) (uuid "5585ba92-018e-4408-aa5b-1c38564e9235"))
-	(junction (at 43.18 125.73) (diameter 0) (color 0 0 0 0) (uuid "713f06c9-9def-4475-bd37-dc1ffaee1468"))
-	(symbol
-		(lib_id "Device:C_Small")
-		(at 30.48 121.92 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "a50b9eac-f0e3-4722-8bb0-4edca0ca138f")
-		(property "Reference" "C142"
-			(at 32.8168 120.752 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "22u 35V"
-			(at 32.8168 123.063 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Capacitor_SMD:C_1210_3225Metric"
-			(at 30.48 121.92 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "GMK325BJ226MM-P"
-			(at 30.48 121.92 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://mm.digikey.com/Volume0/opasdata/d220001/medias/docus/2556/GMK325BJ226MM-P_SS.pdf"
-			(at 30.48 121.92 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 30.48 121.92 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" "C778721"
-			(at 30.48 121.92 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "ffa0408a-a10d-4013-aae3-6b017e46fb6d")
-		)
-		(pin "2"
-			(uuid "a6d34c42-7468-4265-bad4-d40f09aa895b")
-		)
-		(instances
-			(project "main_board"
-				(path "/076a0aaa-1d30-43c3-9472-1077ab32d96d/2988a8ae-f2b9-493d-9b4c-2dc93a2dd9db"
-					(reference "C142")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(wire (pts (xy 30.48 118.11) (xy 30.48 119.38)) (stroke (width 0) (type default)) (uuid "ddf19235-9c8b-4953-833e-563a0d929ac0"))
-	(wire (pts (xy 30.48 124.46) (xy 30.48 125.73)) (stroke (width 0) (type default)) (uuid "1f25eab6-9ef0-4f55-a925-04f8a9393edc"))
-	(symbol
-		(lib_id "Device:C_Small")
-		(at 43.18 121.92 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "1561af00-926f-4dd3-aab2-3a8a750a6c03")
-		(property "Reference" "C143"
-			(at 45.5168 120.752 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "22u 35V"
-			(at 45.5168 123.063 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Capacitor_SMD:C_1210_3225Metric"
-			(at 43.18 121.92 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "GMK325BJ226MM-P"
-			(at 43.18 121.92 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://mm.digikey.com/Volume0/opasdata/d220001/medias/docus/2556/GMK325BJ226MM-P_SS.pdf"
-			(at 43.18 121.92 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 43.18 121.92 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" "C778721"
-			(at 43.18 121.92 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "09b081a3-84bd-45d1-a6fc-3f512f389f10")
-		)
-		(pin "2"
-			(uuid "054f70b8-5a15-4090-b543-65db40f2de1b")
-		)
-		(instances
-			(project "main_board"
-				(path "/076a0aaa-1d30-43c3-9472-1077ab32d96d/2988a8ae-f2b9-493d-9b4c-2dc93a2dd9db"
-					(reference "C143")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(wire (pts (xy 43.18 118.11) (xy 43.18 119.38)) (stroke (width 0) (type default)) (uuid "5c6e2760-d5f9-484a-93e2-77eb1c011a60"))
-	(wire (pts (xy 43.18 124.46) (xy 43.18 125.73)) (stroke (width 0) (type default)) (uuid "d036341e-153e-43a3-821e-64706c1082d0"))
 )

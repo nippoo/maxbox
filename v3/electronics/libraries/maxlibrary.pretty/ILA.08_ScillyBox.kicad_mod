@@ -3,34 +3,361 @@
 	(generator "pcbnew")
 	(generator_version "10.0")
 	(layer "F.Cu")
-	(descr "Taoglas SPE-16-8-050-E sections 4.2–4.6. Place at long board edge. Preserve reference layout including ground and matching connections.")
-	(property "Reference" "REF**" (at 0 -3.2 0) (layer "F.SilkS") (uuid "71ed04a2-3d65-4b59-93e2-bea8f0f383d6") (effects (font (size 1 1) (thickness 0.15))))
-	(property "Value" "ILA.08_ScillyBox" (at 0 3.2 0) (layer "F.Fab") (uuid "0a77b23a-36da-4cb2-adf1-122c68efef4b") (effects (font (size 1 1) (thickness 0.15))))
-	(property "Datasheet" "" (at 0 0 0) (layer "F.Fab") (hide yes) (uuid "6315ad71-811a-46c1-8e5d-891c76639aac") (effects (font (size 1.27 1.27))))
-	(property "Description" "" (at 0 0 0) (layer "F.Fab") (hide yes) (uuid "ca88ba29-2ef6-4bc6-90fc-bddd76d449a2") (effects (font (size 1.27 1.27))))
+	(descr "Taoglas ILA.08, SPE-16-8-050-E 4.2-4.7. Edge at Y=-1.82 mm. Pair with C_0402_ILA08 at (5.85,-1.10) and (4.50,2.85).")
+	(property "Reference" "REF**"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(uuid "71ed04a2-3d65-4b59-93e2-bea8f0f383d6")
+		(effects
+			(font
+				(size 0.65 0.65)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "Value" "ILA.08_ScillyBox"
+		(at 0 2.8 0)
+		(layer "F.Fab")
+		(uuid "0a77b23a-36da-4cb2-adf1-122c68efef4b")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" "https://www.taoglas.com/datasheets/ILA.08.pdf"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "6315ad71-811a-46c1-8e5d-891c76639aac")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "ca88ba29-2ef6-4bc6-90fc-bddd76d449a2")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
 	(attr smd)
 	(duplicate_pad_numbers_are_jumpers no)
-	(fp_rect (start -2.5 -1.5) (end 2.5 1.5) (stroke (width 0.1) (type default)) (fill no) (layer "F.Fab") (uuid "bdfe4da6-6d1e-4c1c-8216-10c2ffeb63f7"))
-	(pad "" smd rect (at -2.5 -0.94) (size 0.6 0.875) (layers "F.Paste") (uuid "ae19b38c-5307-411c-8d5e-858a114d69aa"))
-	(pad "" smd rect (at -2.5 -0.94) (size 1 1.45) (layers "F.Mask") (uuid "55a23268-282b-41e9-bea8-ae8dbb2b6e45"))
-	(pad "" smd rect (at -2.5 0.94) (size 0.6 0.875) (layers "F.Paste") (uuid "12bca01d-0313-4e01-a342-eb4afc901524"))
-	(pad "" smd rect (at -2.5 0.94) (size 1 1.45) (layers "F.Mask") (uuid "19f6da88-52f2-41c5-b0c1-646e76c3dcf3"))
-	(pad "" smd rect (at 0 0) (size 0.75 1.5) (layers "F.Paste") (uuid "03401f59-dcc6-4014-9f9f-7cf42fbb5ed3"))
-	(pad "" smd rect (at 0 0) (size 1.2 2.2) (layers "F.Mask") (uuid "514a94c3-7c6f-4685-83ed-1879ed6168b9"))
-	(pad "" smd rect (at 2.5 0) (size 0.6 2.25) (layers "F.Paste") (uuid "0c555fc7-e62a-4477-a386-4262331d3f89"))
-	(pad "" smd rect (at 2.5 0) (size 1 3.2) (layers "F.Mask") (uuid "a916aed9-ba13-42a0-97ca-303db5cbe6d1"))
-	(pad "1" smd custom (at -2.546667 0.613333) (size 0.1 0.1) (layers "F.Cu") (options (clearance outline) (anchor circle)) (primitives (gr_poly (pts (xy -0.493333 -0.4) (xy 0.613333 -0.4) (xy 0.613333 0.146667) (xy 0.213333 0.386667) (xy 0.213333 1.68) (xy 0.218466 1.758316) (xy 0.233778 1.835291) (xy 0.259006 1.90961) (xy 0.293718 1.98) (xy 0.337321 2.045257) (xy 0.389069 2.104264) (xy 0.448076 2.156012) (xy 0.513333 2.199615) (xy 0.583723 2.234328) (xy 0.658042 2.259555) (xy 0.735018 2.274867) (xy 0.813333 2.28) (xy 5.72 2.28) (xy 5.72 2.68) (xy 0.506667 2.68) (xy 0.37614 2.671445) (xy 0.247848 2.645926) (xy 0.123983 2.60388) (xy 0.006667 2.546025) (xy -0.102095 2.473353) (xy -0.20044 2.387107) (xy -0.286687 2.288761) (xy -0.359359 2.18) (xy -0.417213 2.062683) (xy -0.459259 1.938819) (xy -0.484778 1.810526) (xy -0.493333 1.68)) (width 0) (fill yes))) (uuid "5e78e0d4-6d12-43cc-8cc9-4f94022b787b"))
-	(pad "2" smd custom (at -2.5 -0.84) (size 0.1 0.1) (layers "F.Cu") (options (clearance outline) (anchor circle)) (primitives (gr_poly (pts (xy -0.55 -0.66) (xy 0.55 -0.66) (xy 0.55 0.66) (xy -0.55 0.66)) (width 0) (fill yes))) (uuid "8e18cf37-c76d-4206-a74d-31167fab2d2e"))
-	(pad "3" smd rect (at 0 0) (size 1 1.6) (layers "F.Cu") (uuid "5689ed04-8a21-4b47-a46e-5036cbb383c2"))
-	(pad "4" smd custom (at 2.5 0) (size 0.1 0.1) (layers "F.Cu") (options (clearance outline) (anchor circle)) (primitives (gr_poly (pts (xy -0.4 -1.5) (xy 3.2 -1.5) (xy 3.2 3.3) (xy 2.2 3.3) (xy 2.2 -0.5) (xy 0.4 -0.5) (xy 0.4 1.5) (xy -0.4 1.5)) (width 0) (fill yes))) (uuid "bd892597-0909-450b-a201-4d38121dc279"))
-	(zone (layers "F.Cu" "B.Cu" "In1.Cu" "In2.Cu" "In3.Cu" "In4.Cu" "In5.Cu" "In6.Cu" "In7.Cu" "In8.Cu" "In9.Cu" "In10.Cu" "In11.Cu" "In12.Cu" "In13.Cu" "In14.Cu" "In15.Cu" "In16.Cu" "In17.Cu" "In18.Cu" "In19.Cu" "In20.Cu" "In21.Cu" "In22.Cu" "In23.Cu" "In24.Cu" "In25.Cu" "In26.Cu" "In27.Cu" "In28.Cu" "In29.Cu" "In30.Cu") (uuid "9f33f6e8-5ac6-439b-8cb9-61f3cc861f0c") (name "ILA.08 | component clearance") (hatch edge 0.6) (connect_pads (clearance 0)) (min_thickness 0.1) (keepout (tracks allowed) (vias allowed) (pads allowed) (copperpour allowed) (footprints allowed)) (placement (enabled no) (sheetname "")) (fill (thermal_gap 0.5) (thermal_bridge_width 0.5) (island_removal_mode 0)) (polygon (pts (xy -12.5 -1.82) (xy 12.5 -1.82) (xy 12.5 11.5) (xy -12.5 11.5))))
-	(zone (layers "F.Cu" "B.Cu" "In1.Cu" "In2.Cu" "In3.Cu" "In4.Cu" "In5.Cu" "In6.Cu" "In7.Cu" "In8.Cu" "In9.Cu" "In10.Cu" "In11.Cu" "In12.Cu" "In13.Cu" "In14.Cu" "In15.Cu" "In16.Cu" "In17.Cu" "In18.Cu" "In19.Cu" "In20.Cu" "In21.Cu" "In22.Cu" "In23.Cu" "In24.Cu" "In25.Cu" "In26.Cu" "In27.Cu" "In28.Cu" "In29.Cu" "In30.Cu") (uuid "7a9e5075-af25-4868-b6e7-5c236a5f40c1") (name "ILA.08 | Taoglas figure 4.5") (hatch edge 0.6) (connect_pads (clearance 0)) (min_thickness 0.1) (keepout (tracks allowed) (vias not_allowed) (pads allowed) (copperpour not_allowed) (footprints allowed)) (placement (enabled no) (sheetname "")) (fill (thermal_gap 0.5) (thermal_bridge_width 0.5) (island_removal_mode 0)) (polygon (pts (xy -1.9500000 -1.8200000) (xy 9.4000000 -1.8200000) (xy 9.4000000 4.9800000) (xy 5.6900000 4.9800000) (xy 5.6900000 3.8600000) (xy 4.6900000 3.8600000) (xy 4.6900000 4.9800000) (xy -5.8700000 4.9800000) (xy -5.8700000 0.1800000) (xy -3.0500000 0.1800000) (xy -3.0500000 -0.1800000) (xy -1.9500000 -0.1800000))))
+	(fp_line
+		(start -2.5 1.75)
+		(end 2.5 1.75)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "70567906-8a26-4498-80b5-df7fb5f4304c")
+	)
+	(fp_line
+		(start -3.25 -1.75)
+		(end 3.25 -1.75)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "19d6c030-d643-420c-a94f-da3f02ba6e51")
+	)
+	(fp_line
+		(start -3.25 1.75)
+		(end -3.25 -1.75)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "9543a3d3-3daf-4665-89c1-3dc087703519")
+	)
+	(fp_line
+		(start 3.25 -1.75)
+		(end 3.25 1.75)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "c5255941-137b-4ad4-9bde-8a163e32520d")
+	)
+	(fp_line
+		(start 3.25 1.75)
+		(end -3.25 1.75)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "cf708195-ed3b-4ec9-9ac1-109ae4c7723f")
+	)
+	(fp_rect
+		(start -2.5 -1.5)
+		(end 2.5 1.5)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "bdfe4da6-6d1e-4c1c-8216-10c2ffeb63f7")
+	)
+	(pad "" smd rect
+		(at -2.5 -0.875)
+		(size 1 1.45)
+		(layers "F.Mask")
+		(uuid "55a23268-282b-41e9-bea8-ae8dbb2b6e45")
+	)
+	(pad "" smd rect
+		(at -2.5 -0.6875)
+		(size 0.6 0.875)
+		(layers "F.Paste")
+		(uuid "ae19b38c-5307-411c-8d5e-858a114d69aa")
+	)
+	(pad "" smd rect
+		(at -2.5 0.6875)
+		(size 0.6 0.875)
+		(layers "F.Paste")
+		(uuid "12bca01d-0313-4e01-a342-eb4afc901524")
+	)
+	(pad "" smd rect
+		(at -2.5 0.875)
+		(size 1 1.45)
+		(layers "F.Mask")
+		(uuid "19f6da88-52f2-41c5-b0c1-646e76c3dcf3")
+	)
+	(pad "" smd rect
+		(at 0 0)
+		(size 0.75 1.5)
+		(layers "F.Paste")
+		(uuid "03401f59-dcc6-4014-9f9f-7cf42fbb5ed3")
+	)
+	(pad "" smd rect
+		(at 0 0)
+		(size 1.2 2.2)
+		(layers "F.Mask")
+		(uuid "514a94c3-7c6f-4685-83ed-1879ed6168b9")
+	)
+	(pad "" smd rect
+		(at 2.5 0)
+		(size 0.6 2.25)
+		(layers "F.Paste")
+		(uuid "0c555fc7-e62a-4477-a386-4262331d3f89")
+	)
+	(pad "" smd rect
+		(at 2.5 0)
+		(size 1 3.2)
+		(layers "F.Mask")
+		(uuid "a916aed9-ba13-42a0-97ca-303db5cbe6d1")
+	)
+	(pad "1" smd custom
+		(at -2.5 0.875)
+		(size 0.1 0.1)
+		(layers "F.Cu")
+		(options
+			(clearance outline)
+			(anchor circle)
+		)
+		(primitives
+			(gr_poly
+				(pts
+					(xy -1.5 0.275) (xy -0.4 0.275) (xy -0.4 -0.625) (xy 0.4 -0.625) (xy 0.4 0.58749) (xy 0.402138 0.616907)
+					(xy 0.405143 0.646248) (xy 0.409011 0.675488) (xy 0.41374 0.704601) (xy 0.419326 0.733562) (xy 0.425763 0.762345)
+					(xy 0.433047 0.790926) (xy 0.44117 0.81928) (xy 0.450126 0.847382) (xy 0.459907 0.875208) (xy 0.470504 0.902733)
+					(xy 0.481908 0.929934) (xy 0.494109 0.956786) (xy 0.507097 0.983267) (xy 0.520861 1.009354) (xy 0.535388 1.035023)
+					(xy 0.550665 1.060252) (xy 0.56668 1.08502) (xy 0.583418 1.109305) (xy 0.600865 1.133086) (xy 0.619006 1.156342)
+					(xy 0.637825 1.179053) (xy 0.657306 1.201199) (xy 0.677431 1.222761) (xy 0.698183 1.243719) (xy 0.719544 1.264057)
+					(xy 0.741496 1.283756) (xy 0.76402 1.302799) (xy 0.787095 1.321169) (xy 0.810701 1.338851) (xy 0.834819 1.355829)
+					(xy 0.859428 1.372089) (xy 0.884505 1.387615) (xy 0.910029 1.402396) (xy 0.935977 1.416417) (xy 0.962328 1.429666)
+					(xy 0.989059 1.442133) (xy 1.016145 1.453806) (xy 1.043564 1.464676) (xy 1.071291 1.474731) (xy 1.099303 1.483965)
+					(xy 1.127575 1.492369) (xy 1.156083 1.499935) (xy 1.184801 1.506657) (xy 1.213705 1.51253) (xy 1.24277 1.517547)
+					(xy 1.27197 1.521705) (xy 1.30128 1.525) (xy 6.75 1.525) (xy 6.75 2.425) (xy 1.19 2.425) (xy 1.139102 2.423578)
+					(xy 1.088275 2.420538) (xy 1.037571 2.415881) (xy 0.98704 2.409614) (xy 0.936734 2.401742) (xy 0.886705 2.392273)
+					(xy 0.837002 2.381217) (xy 0.787676 2.368585) (xy 0.738776 2.35439) (xy 0.690354 2.338646) (xy 0.642457 2.32137)
+					(xy 0.595133 2.302578) (xy 0.548432 2.28229) (xy 0.5024 2.260526) (xy 0.457084 2.237308) (xy 0.412529 2.21266)
+					(xy 0.368781 2.186607) (xy 0.325885 2.159175) (xy 0.283883 2.130392) (xy 0.242818 2.100287) (xy 0.202732 2.068891)
+					(xy 0.163665 2.036235) (xy 0.125657 2.002352) (xy 0.088747 1.967278) (xy 0.052971 1.931046) (xy 0.018366 1.893695)
+					(xy -0.015033 1.855261) (xy -0.047192 1.815784) (xy -0.078078 1.775304) (xy -0.107661 1.733861)
+					(xy -0.13591 1.691498) (xy -0.162797 1.648258) (xy -0.188294 1.604184) (xy -0.212376 1.559321)
+					(xy -0.235018 1.513715) (xy -0.256198 1.467411) (xy -0.275894 1.420457) (xy -0.294085 1.372899)
+					(xy -0.310754 1.324787) (xy -0.325884 1.276169) (xy -0.339459 1.227094) (xy -0.351465 1.177612)
+					(xy -0.361892 1.127773) (xy -0.370726 1.077628) (xy -0.377961 1.027227) (xy -0.383589 0.976621)
+					(xy -0.387603 0.925861) (xy -0.39 0.875) (xy -1.5 0.875)
+				)
+				(width 0)
+				(fill yes)
+			)
+		)
+		(uuid "5e78e0d4-6d12-43cc-8cc9-4f94022b787b")
+	)
+	(pad "2" smd custom
+		(at -2.5 -0.875)
+		(size 0.1 0.1)
+		(layers "F.Cu")
+		(zone_connect 2)
+		(options
+			(clearance outline)
+			(anchor circle)
+		)
+		(primitives
+			(gr_poly
+				(pts
+					(xy -1.5 -0.625) (xy 0.4 -0.625) (xy 0.4 0.625) (xy -0.4 0.625) (xy -0.4 0.375) (xy -1.5 0.375)
+				)
+				(width 0)
+				(fill yes)
+			)
+		)
+		(uuid "8e18cf37-c76d-4206-a74d-31167fab2d2e")
+	)
+	(pad "3" smd rect
+		(at 0 0)
+		(size 1 2)
+		(layers "F.Cu")
+		(uuid "5689ed04-8a21-4b47-a46e-5036cbb383c2")
+	)
+	(pad "4" smd custom
+		(at 2.5 0)
+		(size 0.1 0.1)
+		(layers "F.Cu")
+		(options
+			(clearance outline)
+			(anchor circle)
+		)
+		(primitives
+			(gr_poly
+				(pts
+					(xy -0.4 -1.5) (xy 3.2 -1.5) (xy 3.2 3.3) (xy 2.2 3.3) (xy 2.2 -0.5) (xy 0.4 -0.5) (xy 0.4 1.5)
+					(xy -0.4 1.5)
+				)
+				(width 0)
+				(fill yes)
+			)
+		)
+		(uuid "bd892597-0909-450b-a201-4d38121dc279")
+	)
+	(zone
+		(layer "F.Cu")
+		(uuid "7a9e5075-af25-4868-b6e7-5c236a5f40c1")
+		(name "ILA.08 | Taoglas figure 4.5")
+		(hatch edge 0.6)
+		(connect_pads
+			(clearance 0)
+		)
+		(min_thickness 0.1)
+		(keepout
+			(tracks allowed)
+			(vias not_allowed)
+			(pads allowed)
+			(copperpour not_allowed)
+			(footprints allowed)
+		)
+		(placement
+			(enabled no)
+			(sheetname "")
+		)
+		(fill
+			(thermal_gap 0.5)
+			(thermal_bridge_width 0.5)
+			(island_removal_mode 0)
+		)
+		(polygon
+			(pts
+				(xy -4 -1.82) (xy 6 -1.82) (xy 6 8.5) (xy -4 8.5)
+			)
+		)
+	)
+	(zone
+		(layers "F.Cu" "B.Cu" "In1.Cu" "In2.Cu" "In3.Cu" "In4.Cu" "In5.Cu" "In6.Cu"
+			"In7.Cu" "In8.Cu" "In9.Cu" "In10.Cu" "In11.Cu" "In12.Cu" "In13.Cu" "In14.Cu"
+			"In15.Cu" "In16.Cu" "In17.Cu" "In18.Cu" "In19.Cu" "In20.Cu" "In21.Cu"
+			"In22.Cu" "In23.Cu" "In24.Cu" "In25.Cu" "In26.Cu" "In27.Cu" "In28.Cu"
+			"In29.Cu" "In30.Cu"
+		)
+		(uuid "9f33f6e8-5ac6-439b-8cb9-61f3cc861f0c")
+		(name "ILA.08 | component clearance")
+		(hatch edge 0.6)
+		(connect_pads
+			(clearance 0)
+		)
+		(min_thickness 0.1)
+		(keepout
+			(tracks allowed)
+			(vias allowed)
+			(pads allowed)
+			(copperpour allowed)
+			(footprints allowed)
+		)
+		(placement
+			(enabled no)
+			(sheetname "")
+		)
+		(fill
+			(thermal_gap 0.5)
+			(thermal_bridge_width 0.5)
+			(island_removal_mode 0)
+		)
+		(polygon
+			(pts
+				(xy -12.5 -1.82) (xy 12.5 -1.82) (xy 12.5 11.5) (xy -12.5 11.5)
+			)
+		)
+	)
+	(zone
+		(layers "B.Cu" "In1.Cu" "In2.Cu" "In3.Cu" "In4.Cu" "In5.Cu" "In6.Cu" "In7.Cu"
+			"In8.Cu" "In9.Cu" "In10.Cu" "In11.Cu" "In12.Cu" "In13.Cu" "In14.Cu" "In15.Cu"
+			"In16.Cu" "In17.Cu" "In18.Cu" "In19.Cu" "In20.Cu" "In21.Cu" "In22.Cu"
+			"In23.Cu" "In24.Cu" "In25.Cu" "In26.Cu" "In27.Cu" "In28.Cu" "In29.Cu"
+			"In30.Cu"
+		)
+		(uuid "ead9cfb9-aec6-591a-a2d8-ffa2f08270bf")
+		(name "ILA.08 | lower copper exclusion")
+		(hatch edge 0.6)
+		(connect_pads
+			(clearance 0)
+		)
+		(min_thickness 0.1)
+		(keepout
+			(tracks not_allowed)
+			(vias not_allowed)
+			(pads not_allowed)
+			(copperpour not_allowed)
+			(footprints allowed)
+		)
+		(placement
+			(enabled no)
+			(sheetname "")
+		)
+		(fill
+			(thermal_gap 0.5)
+			(thermal_bridge_width 0.5)
+			(island_removal_mode 0)
+		)
+		(polygon
+			(pts
+				(xy -4 -1.82) (xy 6 -1.82) (xy 6 8.5) (xy -4 8.5)
+			)
+		)
+	)
 	(embedded_fonts no)
-	(model "${KIPRJMOD}/../libraries/maxlibrary.3dshapes/ILA.08.step" (offset (xyz 0 0 0)) (scale (xyz 1 1 1)) (rotate (xyz 0 0 0)))
-	(fp_line (start 3.25 -1.92) (end 3.25 1.92) (stroke (width 0.05) (type solid)) (layer "F.CrtYd"))
-	(fp_line (start 3.25 1.92) (end -3.25 1.92) (stroke (width 0.05) (type solid)) (layer "F.CrtYd"))
-	(fp_line (start -3.25 1.92) (end -3.25 -1.92) (stroke (width 0.05) (type solid)) (layer "F.CrtYd"))
-	(fp_line (start -3.25 -1.92) (end 3.25 -1.92) (stroke (width 0.05) (type solid)) (layer "F.CrtYd"))
-	(fp_poly (pts (xy -3.24667 0.61333) (xy -3.72667 0.35413) (xy -3.72667 0.87253)) (stroke (width 0) (type solid)) (fill yes) (layer "F.SilkS"))
-	(fp_line (start 1.73998 1.62) (end -1.739 1.62) (stroke (width 0.12) (type solid)) (layer "F.SilkS"))
+	(model "${KIPRJMOD}/../libraries/maxlibrary.3dshapes/ILA.08_Web.step"
+		(offset
+			(xyz 0 0 0.26)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 180 0 0)
+		)
+	)
 )

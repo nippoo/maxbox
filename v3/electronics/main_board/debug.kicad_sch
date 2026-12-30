@@ -1301,6 +1301,17 @@
 		)
 		(uuid "3c6ab905-596c-4bcc-8a88-a07e27f1232b")
 	)
+	(text "J3 pin 2: bench power input (nominal 12 V, 16 V max). UART pins: 3.3 V."
+		(exclude_from_sim no)
+		(at 169 69 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "6f140a66-9430-4788-9fe0-afa8b6d63cd5")
+	)
 	(text "Tag-Connect debug/programming"
 		(exclude_from_sim no)
 		(at 170.307 77.343 0)
@@ -1378,7 +1389,16 @@
 		)
 		(uuid "bd7e5b5b-a32c-454c-bb78-c359e1225773")
 	)
-
+	(wire
+		(pts
+			(xy 189.23 83.185) (xy 193.675 83.185)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c0dbcae7-4898-486e-9651-ee4aa4b5a0bc")
+	)
 	(wire
 		(pts
 			(xy 201.93 109.22) (xy 212.725 109.22)
@@ -1388,6 +1408,80 @@
 			(type default)
 		)
 		(uuid "d652acaa-5886-4386-a520-98b08dd48c75")
+	)
+	(wire
+		(pts
+			(xy 208.28 83.185) (xy 208.28 87.63)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d6a69254-f0fa-4881-8813-e418f042b3af")
+	)
+	(wire
+		(pts
+			(xy 189.23 87.63) (xy 189.23 83.185)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ee903881-8905-470f-9b5a-d404b3cef275")
+	)
+	(wire
+		(pts
+			(xy 201.295 83.185) (xy 208.28 83.185)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f6cfa4f3-cffd-4e84-be5e-3ed8cd104580")
+	)
+	(global_label "ESP-USB-D+"
+		(shape passive)
+		(at 198.12 187.96 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "086b6f0a-fb4d-4f26-8c0b-b1686e90e60e")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 198.12 187.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "SIM_NETLIGHT"
+		(shape passive)
+		(at 198.12 191.77 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "1756bc9d-c9b4-4d76-b718-b29095260dce")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 198.12 191.77 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 	)
 	(global_label "ESP32_PROG"
 		(shape input)
@@ -1458,6 +1552,28 @@
 			)
 		)
 	)
+	(global_label "ESP-USB-D-"
+		(shape passive)
+		(at 198.12 184.15 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "867ed73d-27f6-4e95-9256-3ea3e88c9280")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 198.12 184.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
 	(global_label "TXD"
 		(shape input)
 		(at 189.23 113.03 180)
@@ -1487,9 +1603,9 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "06038320-b13d-4e57-a473-28edb0c1bf14")
@@ -1565,9 +1681,9 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(uuid "2a42a1f2-d78d-4afc-b120-f383411b8df9")
 		(property "Reference" "TP5"
@@ -1713,6 +1829,162 @@
 		)
 	)
 	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 198.12 184.15 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files no)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "3a20ec21-83d9-4bf1-9e68-b4a0ec7f25c6")
+		(property "Reference" "TP12"
+			(at 203.835 184.785 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" ""
+			(at 205.105 186.055 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
+			(at 198.12 189.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 198.12 189.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 198.12 184.15 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "c5607fee-b245-4804-a814-ed06429cc905")
+		)
+		(instances
+			(project "main_board"
+				(path "/076a0aaa-1d30-43c3-9472-1077ab32d96d/c1ecbdc9-c1b2-4860-bb5c-7af774b94e1a"
+					(reference "TP12")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 198.12 187.96 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files no)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "3b60a74c-b25f-455f-b1f0-0055c66ec8db")
+		(property "Reference" "TP13"
+			(at 203.835 188.595 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" ""
+			(at 205.105 189.865 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
+			(at 198.12 193.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 198.12 193.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 198.12 187.96 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "d379ee33-498a-454d-81be-5c813e153648")
+		)
+		(instances
+			(project "main_board"
+				(path "/076a0aaa-1d30-43c3-9472-1077ab32d96d/c1ecbdc9-c1b2-4860-bb5c-7af774b94e1a"
+					(reference "TP13")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:D_Schottky")
 		(at 197.485 90.805 180)
 		(unit 1)
@@ -1754,17 +2026,6 @@
 				)
 			)
 		)
-		(property "MPN" "SS34"
-			(at 197.485 90.805 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_1912111437_LGE-SS34_C432300.pdf"
 			(at 197.485 90.805 0)
 			(hide yes)
@@ -1778,6 +2039,17 @@
 		)
 		(property "Description" ""
 			(at 197.485 90.805 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "SS34"
+			(at 197.485 90.805 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1889,14 +2161,114 @@
 		)
 	)
 	(symbol
-		(lib_id "Connector:TestPoint")
-		(at 198.12 172.72 270)
+		(lib_id "Device:D_Schottky")
+		(at 197.485 83.185 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
+		(dnp no)
+		(uuid "52936fd1-f8db-401e-8f48-37eb55e40cf0")
+		(property "Reference" "D26"
+			(at 193.675 81.915 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "SS34"
+			(at 203.835 81.915 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "maxlibrary:D_SMA"
+			(at 197.485 83.185 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_1912111437_LGE-SS34_C432300.pdf"
+			(at 197.485 83.185 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 197.485 83.185 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "SS34"
+			(at 197.485 83.185 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C432300"
+			(at 197.485 83.185 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "50f48a27-028e-47f8-929b-dd1245d96aa0")
+		)
+		(pin "2"
+			(uuid "ba8a9763-e613-4a40-8994-ffd0a057dd88")
+		)
+		(instances
+			(project "main_board"
+				(path "/076a0aaa-1d30-43c3-9472-1077ab32d96d/c1ecbdc9-c1b2-4860-bb5c-7af774b94e1a"
+					(reference "D26")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 198.12 172.72 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files no)
 		(dnp no)
 		(uuid "566c6628-2084-44b5-90d1-5a3230f41382")
 		(property "Reference" "TP4"
@@ -1971,9 +2343,9 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(uuid "57dcfedb-ba53-4cf5-a65d-96ac8a4a841a")
 		(property "Reference" "TP2"
@@ -2238,8 +2610,9 @@
 				)
 			)
 		)
-		(property "Datasheet" "" (hide yes)
+		(property "Datasheet" ""
 			(at 212.725 109.22 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2282,14 +2655,100 @@
 		)
 	)
 	(symbol
-		(lib_id "maxlibrary:TC2030-IDC-NL_ESP")
-		(at 195.58 113.03 0)
+		(lib_id "power:PWR_FLAG")
+		(at 208.28 83.185 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
+		(dnp no)
+		(uuid "82b9dd1e-391a-4c58-b65c-32401fefc922")
+		(property "Reference" "#FLG0601"
+			(at 208.28 78.105 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PWR_FLAG"
+			(at 208.28 80.105 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 208.28 78.105 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 208.28 83.185 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 208.28 83.185 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" ""
+			(at 208.28 78.105 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "5916b179-c59a-4c16-9616-ce70c437f29c")
+		)
+		(instances
+			(project "main_board"
+				(path "/076a0aaa-1d30-43c3-9472-1077ab32d96d/c1ecbdc9-c1b2-4860-bb5c-7af774b94e1a"
+					(reference "#FLG0601")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "maxlibrary:TC2030-IDC-NL_ESP")
+		(at 195.58 113.03 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files no)
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "9befcc82-78b4-4491-a7e7-e9a543cbaa34")
@@ -2614,6 +3073,84 @@
 		)
 	)
 	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 198.12 191.77 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files no)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "c71e5b90-40c2-43c5-a5c4-f11d4990e53b")
+		(property "Reference" "TP14"
+			(at 203.835 192.405 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" ""
+			(at 205.105 193.675 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
+			(at 198.12 196.85 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 198.12 196.85 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 198.12 191.77 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "c0c23dfb-1407-4427-8685-71d7b8f023c8")
+		)
+		(instances
+			(project "main_board"
+				(path "/076a0aaa-1d30-43c3-9472-1077ab32d96d/c1ecbdc9-c1b2-4860-bb5c-7af774b94e1a"
+					(reference "TP14")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:+3V8")
 		(at 198.12 170.18 90)
 		(unit 1)
@@ -2847,9 +3384,9 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "f7032c1c-84a0-44ab-bc0f-131132ae6174")
@@ -2919,434 +3456,4 @@
 			)
 		)
 	)
-
-	(symbol
-		(lib_id "Device:D_Schottky")
-		(at 197.485 83.185 180)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "52936fd1-f8db-401e-8f48-37eb55e40cf0")
-		(property "Reference" "D26"
-			(at 193.675 81.915 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "SS34"
-			(at 203.835 81.915 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "maxlibrary:D_SMA"
-			(at 197.485 83.185 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "SS34"
-			(at 197.485 83.185 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_1912111437_LGE-SS34_C432300.pdf"
-			(at 197.485 83.185 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 197.485 83.185 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" "C432300"
-			(at 197.485 83.185 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "50f48a27-028e-47f8-929b-dd1245d96aa0")
-		)
-		(pin "2"
-			(uuid "ba8a9763-e613-4a40-8994-ffd0a057dd88")
-		)
-		(instances
-			(project "main_board"
-				(path "/076a0aaa-1d30-43c3-9472-1077ab32d96d/c1ecbdc9-c1b2-4860-bb5c-7af774b94e1a"
-					(reference "D26")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(wire (pts (xy 189.23 87.63) (xy 189.23 83.185)) (stroke (width 0) (type default)) (uuid "ee903881-8905-470f-9b5a-d404b3cef275"))
-	(wire (pts (xy 189.23 83.185) (xy 193.675 83.185)) (stroke (width 0) (type default)) (uuid "c0dbcae7-4898-486e-9651-ee4aa4b5a0bc"))
-	(wire (pts (xy 201.295 83.185) (xy 208.28 83.185)) (stroke (width 0) (type default)) (uuid "f6cfa4f3-cffd-4e84-be5e-3ed8cd104580"))
-	(wire (pts (xy 208.28 83.185) (xy 208.28 87.63)) (stroke (width 0) (type default)) (uuid "d6a69254-f0fa-4881-8813-e418f042b3af"))
-	(text "J3 pin 2: bench power input (nominal 12 V, 16 V max). UART pins: 3.3 V." (exclude_from_sim no) (at 169 69 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "6f140a66-9430-4788-9fe0-afa8b6d63cd5"))
-
-	(symbol
-		(lib_id "power:PWR_FLAG")
-		(at 208.28 83.185 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "82b9dd1e-391a-4c58-b65c-32401fefc922")
-		(property "Reference" "#FLG0601"
-			(at 208.28 78.105 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "PWR_FLAG"
-			(at 208.28 80.105 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 208.28 78.105 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "Datasheet" "" (hide yes)
-			(at 208.28 83.185 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 208.28 83.185 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" ""
-			(at 208.28 78.105 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "5916b179-c59a-4c16-9616-ce70c437f29c")
-		)
-		(instances
-			(project "main_board"
-				(path "/076a0aaa-1d30-43c3-9472-1077ab32d96d/c1ecbdc9-c1b2-4860-bb5c-7af774b94e1a"
-					(reference "#FLG0601")
-					(unit 1)
-				)
-			)
-		)
-	)
-
-	(symbol
-		(lib_id "Connector:TestPoint")
-		(at 198.12 184.15 270)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board yes)
-		(in_pos_files no)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "3a20ec21-83d9-4bf1-9e68-b4a0ec7f25c6")
-		(property "Reference" "TP12"
-			(at 203.835 184.785 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" ""
-			(at 205.105 186.055 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
-			(at 198.12 189.23 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 198.12 189.23 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 198.12 184.15 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "c5607fee-b245-4804-a814-ed06429cc905")
-		)
-		(instances
-			(project "main_board"
-				(path "/076a0aaa-1d30-43c3-9472-1077ab32d96d/c1ecbdc9-c1b2-4860-bb5c-7af774b94e1a"
-					(reference "TP12")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(global_label "ESP-USB-D-" (shape passive) (at 198.12 184.15 180) (effects (font (size 1.27 1.27)) (justify right)) (uuid "867ed73d-27f6-4e95-9256-3ea3e88c9280"))
-	(symbol
-		(lib_id "Connector:TestPoint")
-		(at 198.12 187.96 270)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board yes)
-		(in_pos_files no)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "3b60a74c-b25f-455f-b1f0-0055c66ec8db")
-		(property "Reference" "TP13"
-			(at 203.835 188.595 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" ""
-			(at 205.105 189.865 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
-			(at 198.12 193.04 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 198.12 193.04 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 198.12 187.96 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "d379ee33-498a-454d-81be-5c813e153648")
-		)
-		(instances
-			(project "main_board"
-				(path "/076a0aaa-1d30-43c3-9472-1077ab32d96d/c1ecbdc9-c1b2-4860-bb5c-7af774b94e1a"
-					(reference "TP13")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(global_label "ESP-USB-D+" (shape passive) (at 198.12 187.96 180) (effects (font (size 1.27 1.27)) (justify right)) (uuid "086b6f0a-fb4d-4f26-8c0b-b1686e90e60e"))
-	(symbol
-		(lib_id "Connector:TestPoint")
-		(at 198.12 191.77 270)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board yes)
-		(in_pos_files no)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "c71e5b90-40c2-43c5-a5c4-f11d4990e53b")
-		(property "Reference" "TP14"
-			(at 203.835 192.405 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" ""
-			(at 205.105 193.675 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
-			(at 198.12 196.85 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 198.12 196.85 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 198.12 191.77 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "c0c23dfb-1407-4427-8685-71d7b8f023c8")
-		)
-		(instances
-			(project "main_board"
-				(path "/076a0aaa-1d30-43c3-9472-1077ab32d96d/c1ecbdc9-c1b2-4860-bb5c-7af774b94e1a"
-					(reference "TP14")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(global_label "SIM_NETLIGHT" (shape passive) (at 198.12 191.77 180) (effects (font (size 1.27 1.27)) (justify right)) (uuid "1756bc9d-c9b4-4d76-b718-b29095260dce"))
 )

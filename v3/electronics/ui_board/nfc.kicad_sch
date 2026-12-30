@@ -5390,7 +5390,7 @@
 				)
 			)
 		)
-		(property "Sourcing" "NXP PCA9412AUKZ - consigned"
+		(property "LCSC" "C5191805"
 			(at 82.55 248.92 0)
 			(hide yes)
 			(show_name no)
@@ -7427,7 +7427,7 @@
 				)
 			)
 		)
-		(property "MPN" "VJ0402D180GXAAC"
+		(property "MPN" "GCQ1555C1H180FB01D"
 			(at 40.64 149.86 0)
 			(hide yes)
 			(show_name no)
@@ -7438,7 +7438,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2304140030_Vishay-Intertech-VJ0402D180GXAAC_C2390375.pdf" (hide yes)
+		(property "Datasheet" "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8590000882059816960" (hide yes)
 			(at 40.64 149.86 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7458,7 +7458,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C2390375"
+		(property "LCSC" "C2250960"
 			(at 40.64 149.86 0)
 			(hide yes)
 			(show_name no)
@@ -7987,9 +7987,9 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(uuid "7a74402a-4166-44a0-95ba-3978f748a72f")
 		(property "Reference" "AE1"
@@ -8745,7 +8745,7 @@
 				)
 			)
 		)
-		(property "MPN" "VJ0402D180GXAAC"
+		(property "MPN" "GCQ1555C1H180FB01D"
 			(at 78.74 149.86 0)
 			(hide yes)
 			(show_name no)
@@ -8756,7 +8756,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2304140030_Vishay-Intertech-VJ0402D180GXAAC_C2390375.pdf" (hide yes)
+		(property "Datasheet" "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8590000882059816960" (hide yes)
 			(at 78.74 149.86 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8776,7 +8776,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C2390375"
+		(property "LCSC" "C2250960"
 			(at 78.74 149.86 0)
 			(hide yes)
 			(show_name no)
@@ -10700,7 +10700,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "maxlibrary:C_0402_1005Metric"
+		(property "Footprint" "maxlibrary:C_0603_1608Metric_GQM18"
 			(at 248.92 165.1 0)
 			(hide yes)
 			(show_name no)
@@ -10711,7 +10711,7 @@
 				)
 			)
 		)
-		(property "MPN" "CBR04C510F1GAC"
+		(property "MPN" "GQM1875C2E510FB12D"
 			(at 248.92 165.1 0)
 			(hide yes)
 			(show_name no)
@@ -10722,7 +10722,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2401181625_KEMET-CBR04C510F1GAC_C3893805.pdf" (hide yes)
+		(property "Datasheet" "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8600571764971606016" (hide yes)
 			(at 248.92 165.1 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10742,7 +10742,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C3893805"
+		(property "LCSC" "C17504198"
 			(at 248.92 165.1 0)
 			(hide yes)
 			(show_name no)
@@ -11187,7 +11187,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C2167532"
+		(property "LCSC" "C59461"
 			(at 116.84 252.73 0)
 			(hide yes)
 			(show_name no)
@@ -11198,7 +11198,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2304140030_TDK-C1608X5R0J226M080AC_C2167532.pdf" (hide yes)
+		(property "Datasheet" "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8555544417670705152" (hide yes)
 			(at 116.84 252.73 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11218,7 +11218,7 @@
 				)
 			)
 		)
-		(property "MPN" "C1608X5R0J226M080AC"
+		(property "MPN" "CL10A226MQ8NRNC"
 			(at 116.84 252.73 0)
 			(hide yes)
 			(show_name no)
